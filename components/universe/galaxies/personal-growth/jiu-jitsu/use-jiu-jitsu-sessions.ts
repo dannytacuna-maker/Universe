@@ -1,7 +1,11 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 
+import {
+  getTrainingPreferences,
+  subscribeTrainingPreferences,
+} from "@/lib/training-preferences";
 import { subscribeToMissionDataChanges } from "@/lib/mission-record-sync";
 
 import { deriveJiuJitsuProgress } from "./jiu-jitsu-progress";
@@ -21,6 +25,11 @@ export function useJiuJitsuSessions() {
   const [sessions, setSessions] = useState<readonly JiuJitsuSession[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [storageError, setStorageError] = useState<string | null>(null);
+  const preferences = useSyncExternalStore(
+    subscribeTrainingPreferences,
+    getTrainingPreferences,
+    getTrainingPreferences,
+  );
 
   useEffect(() => {
     let isCurrent = true;
@@ -89,7 +98,15 @@ export function useJiuJitsuSessions() {
     setStorageError(null);
   }, []);
 
-  const progress = useMemo(() => deriveJiuJitsuProgress(sessions), [sessions]);
+  const progress = useMemo(
+    () =>
+      deriveJiuJitsuProgress(
+        sessions,
+        new Date(),
+        preferences.jiuJitsuWeeklyTarget,
+      ),
+    [preferences.jiuJitsuWeeklyTarget, sessions],
+  );
 
   return {
     addSession,

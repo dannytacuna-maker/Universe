@@ -1,0 +1,249 @@
+{
+  "id": "asmr_press",
+  "title": "Ranking Most Satisfying Hydraulic Press ASMR",
+  "youtube_title": "Ranking Most Satisfying Hydraulic Press ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Press",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 56.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 4.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Ceramic tiger",
+      "emoji": "🐯",
+      "duration": 11.0,
+      "src_start": 244.0,
+      "file": "clips/asmr_press/hpc_real_diamond.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "69fr5bNiEfc",
+        "title": "Crushing Real Diamond with Hydraulic Press",
+        "page_url": "https://www.youtube.com/watch?v=69fr5bNiEfc",
+        "uploader": "Hydraulic Press Channel",
+        "channel_id": "UCcMDMoNu66_1Hwi5-MeiQgw",
+        "view_count": 11872091,
+        "upload_date": "20160514",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.75,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Giant sapphire",
+      "emoji": "💎",
+      "duration": 11.0,
+      "src_start": 110.0,
+      "file": "clips/asmr_press/giant_sapphire.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "4nP7FUNs6Ss",
+        "title": "Can Hydraulic Press Crush GIANT Sapphire? Almost Hard as Diamond!",
+        "page_url": "https://www.youtube.com/watch?v=4nP7FUNs6Ss",
+        "uploader": "Hydraulic Press Channel",
+        "channel_id": "UCcMDMoNu66_1Hwi5-MeiQgw",
+        "view_count": 113355,
+        "upload_date": "20231118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Ice block crack",
+      "emoji": "❄️",
+      "duration": 11.0,
+      "src_start": 37.0,
+      "file": "clips/asmr_press/huge_ice.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "ur5drElvAns",
+        "title": "Crushing huge block of ice with hydraulic press",
+        "page_url": "https://www.youtube.com/watch?v=ur5drElvAns",
+        "uploader": "Hydraulic Press Channel",
+        "channel_id": "UCcMDMoNu66_1Hwi5-MeiQgw",
+        "view_count": 399120,
+        "upload_date": "20170203",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 9.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Rubber band ball",
+      "emoji": "🟡",
+      "duration": 11.0,
+      "src_start": 18.5,
+      "file": "clips/asmr_press/rubber_band_ball.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "omQyYHip0wI",
+        "title": "Rubber Band Ball vs 500 Ton Hydraulic Press",
+        "page_url": "https://www.youtube.com/watch?v=omQyYHip0wI",
+        "uploader": "Hydraulic Power Press",
+        "channel_id": "UCM8Sd02RQcF9OmcNCRMye4w",
+        "view_count": 38618,
+        "upload_date": "20160610",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "Super bouncing ball",
+      "emoji": "🔴",
+      "duration": 11.0,
+      "src_start": 34.0,
+      "file": "clips/asmr_press/bouncing_ball.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "freeze_end": 0.0,
+      "source": {
+        "provider": "YouTube",
+        "id": "NXF5oaQVL2A",
+        "title": "Bouncing Ball vs Hydraulic Press",
+        "page_url": "https://www.youtube.com/watch?v=NXF5oaQVL2A",
+        "uploader": "Hydraulic Press VS",
+        "channel_id": "UCQiKgvcIIfd2WkbCgO4EelQ",
+        "view_count": 2427038,
+        "upload_date": "20160407",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

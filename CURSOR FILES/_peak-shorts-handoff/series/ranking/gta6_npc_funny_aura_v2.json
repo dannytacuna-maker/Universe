@@ -1,0 +1,198 @@
+{
+  "id": "gta6_npc_funny_aura_v2",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": [
+    19.0,
+    23.0
+  ],
+  "hard_max_duration": 25.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Funniest GTA 6 NPC Moments",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "NPC Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Funniest GTA 6 NPC Moments",
+  "youtube_description": "Ranking Funniest GTA 6 NPC Moments\n\nClips are from player gameplay and streamers only. No official trailers or leaks.\n\nSources:\n5. Speedy Boykins - https://www.youtube.com/watch?v=3ZzZXhM_i2Q\n4. Slowmo Ninja - https://www.youtube.com/watch?v=PPQhQ3TuNVs\n3. Slowmo Ninja - https://www.youtube.com/watch?v=ZgKMbYL3fTc\n2. Slowmo Ninja - https://www.youtube.com/watch?v=ZgKMbYL3fTc\n1. Player gameplay clip provided by Daniel (no public source URL found)\n\n#GTA6 #GTA6NPC #PeakShorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6NPC",
+    "#FunnyNPC",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Steals the food",
+      "emoji": "",
+      "file": "clips/gta6_npc_v2/compiled/r5_beggar.mp4",
+      "src_start": 0.0,
+      "duration": 4.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "3ZzZXhM_i2Q",
+        "title": "iShowSpeed's Food Gets STOLEN By A Beggar In GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=3ZzZXhM_i2Q",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 588194,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Knocks you back",
+      "emoji": "",
+      "file": "clips/gta6_npc_v2/compiled/r4_knockback.mp4",
+      "src_start": 0.0,
+      "duration": 4.2,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "PPQhQ3TuNVs",
+        "title": "GTA 6 Feminist Beats Up The Main Character",
+        "page_url": "https://www.youtube.com/watch?v=PPQhQ3TuNVs",
+        "uploader": "Slowmo Ninja",
+        "channel_id": "UCTJjz1f4ahQhoFueiFm1i6Q",
+        "view_count": 24,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Takes him down",
+      "emoji": "",
+      "file": "clips/gta6_npc_v2/compiled/r3_takes_down.mp4",
+      "src_start": 0.0,
+      "duration": 4.8,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ZgKMbYL3fTc",
+        "title": "GTA 6 Hitting NPCs With a Volleyball Physics & Reaction Test",
+        "page_url": "https://www.youtube.com/watch?v=ZgKMbYL3fTc",
+        "uploader": "Slowmo Ninja",
+        "channel_id": "UCTJjz1f4ahQhoFueiFm1i6Q",
+        "view_count": 13,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Drops him",
+      "emoji": "",
+      "file": "clips/gta6_npc_v2/compiled/r2_drops_him.mp4",
+      "src_start": 0.0,
+      "duration": 4.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ZgKMbYL3fTc",
+        "title": "GTA 6 Hitting NPCs With a Volleyball Physics & Reaction Test",
+        "page_url": "https://www.youtube.com/watch?v=ZgKMbYL3fTc",
+        "uploader": "Slowmo Ninja",
+        "channel_id": "UCTJjz1f4ahQhoFueiFm1i6Q",
+        "view_count": 13,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Hits the head",
+      "emoji": "",
+      "file": "clips/gta6_npc_v2/compiled/r1_hits_head.mp4",
+      "src_start": 0.0,
+      "duration": 5.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "Local recording",
+        "license": "Provided by Daniel",
+        "attribution_required": false,
+        "id": "daniel_npc_clip",
+        "title": "GTA 6 volleyball hits NPC in the driveway (clip provided by Daniel)",
+        "page_url": "",
+        "uploader": "Daniel",
+        "channel_id": "",
+        "view_count": 0,
+        "upload_date": "20261121",
+        "resolution": "816x574",
+        "notes": "No public source URL found. Trim 0:00-0:05. Minimap and top-left icon cropped."
+      }
+    }
+  ]
+}

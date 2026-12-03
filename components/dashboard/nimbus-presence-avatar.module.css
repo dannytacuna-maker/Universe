@@ -1,0 +1,15 @@
+.root {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.orbs {
+  position: absolute;
+  right: -0.15rem;
+  bottom: -0.1rem;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}

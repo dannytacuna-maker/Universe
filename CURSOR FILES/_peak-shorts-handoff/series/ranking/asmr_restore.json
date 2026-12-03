@@ -1,0 +1,262 @@
+{
+  "id": "asmr_restore",
+  "title": "Ranking Most Satisfying Restoration ASMR",
+  "youtube_title": "Ranking Most Satisfying Restoration ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Restoration",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 56.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Rusty start",
+      "emoji": "🟤",
+      "duration": 11.0,
+      "src_start": 24.0,
+      "focus_x": 0.48,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_restore/scissors_restore.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "AtsnQcwibvc",
+        "title": "Scissors Restoration [Decay Stopped - Black Scissors]",
+        "page_url": "https://www.youtube.com/watch?v=AtsnQcwibvc",
+        "uploader": "Forgotten Shine Restoration",
+        "channel_id": "UCwBnXlOxxt2MC5tZhyr2JQw",
+        "view_count": 12043221,
+        "upload_date": "20220128",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 5,
+      "punchline": "Rust print",
+      "emoji": "🖐️",
+      "duration": 10.5,
+      "src_start": 191.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_restore/scissors_restore.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "AtsnQcwibvc",
+        "title": "Scissors Restoration [Decay Stopped - Black Scissors]",
+        "page_url": "https://www.youtube.com/watch?v=AtsnQcwibvc",
+        "uploader": "Forgotten Shine Restoration",
+        "channel_id": "UCwBnXlOxxt2MC5tZhyr2JQw",
+        "view_count": 12043221,
+        "upload_date": "20220128",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 3,
+      "punchline": "Blade work",
+      "emoji": "🔧",
+      "duration": 11.0,
+      "src_start": 305.0,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_restore/scissors_restore.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "AtsnQcwibvc",
+        "title": "Scissors Restoration [Decay Stopped - Black Scissors]",
+        "page_url": "https://www.youtube.com/watch?v=AtsnQcwibvc",
+        "uploader": "Forgotten Shine Restoration",
+        "channel_id": "UCwBnXlOxxt2MC5tZhyr2JQw",
+        "view_count": 12043221,
+        "upload_date": "20220128",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 2,
+      "punchline": "Coming together",
+      "emoji": "🧲",
+      "duration": 11.0,
+      "src_start": 887.0,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 8.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_restore/scissors_restore.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "AtsnQcwibvc",
+        "title": "Scissors Restoration [Decay Stopped - Black Scissors]",
+        "page_url": "https://www.youtube.com/watch?v=AtsnQcwibvc",
+        "uploader": "Forgotten Shine Restoration",
+        "channel_id": "UCwBnXlOxxt2MC5tZhyr2JQw",
+        "view_count": 12043221,
+        "upload_date": "20220128",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 1,
+      "punchline": "First cut",
+      "emoji": "✂️",
+      "duration": 10.5,
+      "src_start": 929.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_restore/scissors_restore.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "AtsnQcwibvc",
+        "title": "Scissors Restoration [Decay Stopped - Black Scissors]",
+        "page_url": "https://www.youtube.com/watch?v=AtsnQcwibvc",
+        "uploader": "Forgotten Shine Restoration",
+        "channel_id": "UCwBnXlOxxt2MC5tZhyr2JQw",
+        "view_count": 12043221,
+        "upload_date": "20220128",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 2.0,
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 10.5,
+          "volume": 0.42
+        },
+        {
+          "name": "aura",
+          "at": 10.55,
+          "volume": 0.32,
+          "align": false
+        }
+      ],
+      "flash": 0,
+      "flash_at": []
+    }
+  ]
+}

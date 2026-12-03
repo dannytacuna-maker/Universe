@@ -1,0 +1,227 @@
+{
+  "id": "bunnies",
+  "style": "ref_hardcut",
+  "title": "Ranking Funniest Bunny Moments",
+  "title_emoji": "🐰",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Bunny",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.0,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#animals",
+    "#bunnies",
+    "#rabbits"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Lawn party",
+      "emoji": "🤸",
+      "file": "clips/bunnies/jumping_bunnies.mp4",
+      "src_start": 32.0,
+      "duration": 6.0,
+      "focus_x": 0.48,
+      "focus_y": 0.55,
+      "zoom": 1.08,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "RlveKVGw0fY",
+        "title": "Jumping bunnies",
+        "page_url": "https://www.youtube.com/watch?v=RlveKVGw0fY",
+        "uploader": "Brandon Crain",
+        "channel_id": "UCDmHvPHXFJpAbeYJwGRovyA",
+        "view_count": 726941,
+        "upload_date": "20140702",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Basket jailbreak",
+      "emoji": "🧺",
+      "file": "clips/bunnies/laundry_jump.mp4",
+      "src_start": 20.0,
+      "duration": 6.8,
+      "focus_x": 0.55,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 3.6,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 3.6,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "NofzNCx-mQM",
+        "title": "MINI BABY BUNNY JUMPS OUT OF LAUNDRY BASKET!",
+        "page_url": "https://www.youtube.com/watch?v=NofzNCx-mQM",
+        "uploader": "Steven Chinchilla",
+        "channel_id": "UCG4XKd5cpH8wWu59EiYvFFA",
+        "view_count": 2415981,
+        "upload_date": "20130507",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Vacuum beef",
+      "emoji": "😤",
+      "file": "clips/bunnies/grumpy_bunny.mp4",
+      "src_start": 19.5,
+      "duration": 6.6,
+      "focus_x": 0.48,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 2.2,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "tAknJFNai3Y",
+        "title": "Grumpy bunny",
+        "page_url": "https://www.youtube.com/watch?v=tAknJFNai3Y",
+        "uploader": "opotato mypotato",
+        "channel_id": "UCBQ7uSkYpiWCzcT7AxpL9DA",
+        "view_count": 4729671,
+        "upload_date": "20160315",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Lil achoo",
+      "emoji": "🤧",
+      "file": "clips/bunnies/bunny_sneeze.mp4",
+      "src_start": 6.2,
+      "duration": 6.6,
+      "focus_x": 0.52,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 0.6,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "VKpn1tGa9zE",
+        "title": "The Cutest Sneeze in the world.",
+        "page_url": "https://www.youtube.com/watch?v=VKpn1tGa9zE",
+        "uploader": "Pet Theory",
+        "channel_id": "UCRORnIfELvclyrfTvl4dLTg",
+        "view_count": 8758522,
+        "upload_date": "20170829",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "The honk",
+      "emoji": "📢",
+      "file": "clips/bunnies/honking_rabbit.mp4",
+      "src_start": 4.0,
+      "duration": 7.0,
+      "focus_x": 0.55,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 1.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "9d8JViSZ9vY",
+        "title": "Happy Honking rabbit noise",
+        "page_url": "https://www.youtube.com/watch?v=9d8JViSZ9vY",
+        "uploader": "Sarah Hare",
+        "channel_id": "UCa8oPk9DjCnjuJ5QSPVNvCQ",
+        "view_count": 4197539,
+        "upload_date": "20160609",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

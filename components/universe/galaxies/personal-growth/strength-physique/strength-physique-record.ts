@@ -40,7 +40,8 @@ export type NewBodyWeightEntry = Readonly<
   Pick<BodyWeightEntry, "measuredOn" | "weightKg">
 >;
 
-export type StrengthTrainingFocus = "custom" | "legs" | "pull" | "push";
+/** Focus id from the member’s training preferences (e.g. push, pull, upper). */
+export type StrengthTrainingFocus = string;
 
 export type StrengthExerciseEntry = Readonly<{
   id: string;
@@ -59,6 +60,7 @@ export type StrengthTrainingSession = Readonly<{
   notes: string;
   occurredOn: string;
   perceivedExertion: number | null;
+  photoDataUrl: string | null;
   physiqueNotes: string;
   recoveryWork: boolean;
   reflection: string;

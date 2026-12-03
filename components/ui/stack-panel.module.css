@@ -1,0 +1,204 @@
+.panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 15.5rem;
+  max-height: inherit;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 2.75rem;
+  padding-inline: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.back {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  max-width: 30%;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.35rem 0.45rem 0.35rem 0.2rem;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.back:hover {
+  background: var(--nav-hover);
+  color: var(--ink);
+}
+
+.title {
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  width: fit-content;
+  max-width: 55%;
+  margin-inline: auto;
+  overflow: hidden;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  translate: 0 -50%;
+  transform-origin: left center;
+}
+
+.body {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: calc(min(22rem, 100dvh - 2rem) - 2.75rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.4rem 0.5rem 0.7rem;
+  background: var(--panel);
+}
+
+.sectionTitle {
+  margin: 0 0 0.35rem;
+  padding-inline: 0.65rem;
+  color: var(--soft);
+  font-size: var(--text-xs);
+  font-weight: 500;
+}
+
+.sectionList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--muted);
+}
+
+.sectionList li + li {
+  border-top: 1px solid var(--line);
+}
+
+.sectionFooter {
+  margin: 0.4rem 0 0;
+  padding-inline: 0.65rem;
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+}
+
+.row {
+  display: flex;
+  width: 100%;
+  min-height: 2.6rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.7rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.rowStatic {
+  cursor: default;
+}
+
+.row:hover:not(.rowStatic),
+.row:focus-visible:not(.rowStatic) {
+  background: var(--nav-hover);
+  outline: none;
+}
+
+.rowLabel {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowLabelDanger {
+  color: var(--danger);
+}
+
+.rowDetail {
+  max-width: 45%;
+  flex: 0 0 auto;
+  overflow: hidden;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chevron,
+.check {
+  flex: 0 0 auto;
+  color: var(--ink-muted);
+}
+
+.checkHidden {
+  visibility: hidden;
+}
+
+.toggle {
+  position: relative;
+  width: 2.15rem;
+  height: 1.3rem;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: var(--line-strong);
+  transition: background-color 200ms var(--ease-out);
+}
+
+.toggleOn {
+  background: var(--primary);
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.18);
+  transition: transform 200ms var(--ease-out);
+}
+
+.toggleOn .toggleThumb {
+  transform: translateX(0.85rem);
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  pointer-events: none;
+}

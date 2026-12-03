@@ -1,0 +1,325 @@
+{
+  "id": "cats",
+  "title": "Ranking Funniest Cat Moments",
+  "youtube_title": "Ranking Funniest Cat Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Cat",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 55.5,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#cats",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Sibling rivalry",
+      "emoji": "😾",
+      "duration": 11.0,
+      "src_start": 14.0,
+      "focus_x": 0.48,
+      "focus_y": 0.58,
+      "zoom": 1.0,
+      "punch_at": 7.55,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.58,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 1.2,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 7.55,
+          "volume": 0.72
+        },
+        {
+          "name": "laugh_meme",
+          "at": 7.7,
+          "volume": 0.46,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/cats/kitten_surprise.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "YLDbGqJ2KYk",
+        "title": "Kitten Surprise! (How to Break Up a Cat Fight!) THE ORIGINAL!",
+        "page_url": "https://www.youtube.com/watch?v=YLDbGqJ2KYk",
+        "uploader": "KAI",
+        "channel_id": "UCRAPFzv_A0Pb3OyjvPObM-g",
+        "view_count": 32467057,
+        "upload_date": "20070809",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "640x480"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "Personal space",
+      "emoji": "🦜",
+      "duration": 11.0,
+      "src_start": 28.0,
+      "focus_x": 0.52,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 9.8,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 0.8,
+          "volume": 0.52,
+          "align": false
+        },
+        {
+          "name": "bruh",
+          "at": 9.8,
+          "volume": 0.66
+        },
+        {
+          "name": "vine_boom",
+          "at": 9.8,
+          "volume": 0.7
+        }
+      ],
+      "punches": [],
+      "file": "clips/cats/parrot_annoys_cat.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "NOpS4qGILyY",
+        "title": "Parrot annoys cat",
+        "page_url": "https://www.youtube.com/watch?v=NOpS4qGILyY",
+        "uploader": "Piotr the Phrog",
+        "channel_id": "UCpr7NdIJALAZYFVBsYqR8vg",
+        "view_count": 18523506,
+        "upload_date": "20121025",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "Don't you dare",
+      "emoji": "😏",
+      "duration": 9.5,
+      "src_start": 0.4,
+      "focus_x": 0.58,
+      "focus_y": 0.62,
+      "zoom": 1.0,
+      "punch_at": 8.1,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "focus_out_y": 0.62,
+      "punch_anchor_y": 0.68,
+      "sfx": [
+        {
+          "name": "oh_no",
+          "at": 6.3,
+          "volume": 0.55,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 8.1,
+          "volume": 0.76
+        },
+        {
+          "name": "goofy_laugh",
+          "at": 8.2,
+          "volume": 0.46,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/cats/ragdoll_innocent.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "82qchBakjGo",
+        "title": "This Ragdoll cat is so innocent. #rumi  #funny  #comedy  #cat  #ragdolls",
+        "page_url": "https://www.youtube.com/watch?v=82qchBakjGo",
+        "uploader": "MarsSky",
+        "channel_id": "UCkpL6W--QGzb1Ew_0LLBxtA",
+        "view_count": 296102524,
+        "upload_date": "20260319",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "608x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Bath time",
+      "emoji": "🛁",
+      "duration": 11.0,
+      "src_start": 2.7,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 6.3,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.42,
+      "sfx": [
+        {
+          "name": "vine_dramatic",
+          "at": 6.3,
+          "volume": 0.58
+        },
+        {
+          "name": "vine_boom",
+          "at": 6.3,
+          "volume": 0.7
+        },
+        {
+          "name": "laugh_meme",
+          "at": 8.3,
+          "volume": 0.48,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/cats/sonya_bath.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "5jqHZTz-2PM",
+        "title": "Bath time 🛁 #cat #cats",
+        "page_url": "https://www.youtube.com/watch?v=5jqHZTz-2PM",
+        "uploader": "Sonyakisa8 TT",
+        "channel_id": "UCS56r87Y7q1SrAB-42brE-w",
+        "view_count": 148677032,
+        "upload_date": "20230817",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "608x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "Parkour",
+      "emoji": "💥",
+      "duration": 11.0,
+      "src_start": 5.0,
+      "focus_x": 0.42,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 4.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "freeze_end": 2.0,
+      "focus_out_y": 0.48,
+      "punch_anchor_y": 0.45,
+      "sfx": [
+        {
+          "name": "oh_no",
+          "at": 4.1,
+          "volume": 0.55,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.5,
+          "volume": 0.8
+        },
+        {
+          "name": "emotional_damage",
+          "at": 5.5,
+          "volume": 0.6,
+          "align": false
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "record_scratch",
+          "at": 11.0,
+          "volume": 0.7
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 11.0,
+          "volume": 0.58
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 11.1,
+          "volume": 0.46,
+          "align": false
+        },
+        {
+          "name": "short_boom",
+          "at": 11.6,
+          "volume": 0.55
+        }
+      ],
+      "punches": [],
+      "file": "clips/cats/waffles_jump.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "5d7aruKYkKs",
+        "title": "Waffles The Terrible - Funny Cat Fails Epic Jump",
+        "page_url": "https://www.youtube.com/watch?v=5d7aruKYkKs",
+        "uploader": "Heavy Haul TV",
+        "channel_id": "UCU_f7gKmWBrS3BG6SuhCSPw",
+        "view_count": 10548837,
+        "upload_date": "20131215",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

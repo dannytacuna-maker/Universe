@@ -1,0 +1,213 @@
+{
+  "id": "gta6_streamers_v2",
+  "style": "ref_hardcut",
+  "title": "Ranking GTA 6 Streamer Reactions",
+  "title_emoji": "🎥",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "GTA 6",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Streamer",
+        "color": "cyan"
+      },
+      {
+        "text": " Reactions",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "play_order": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 52.0,
+  "hard_max_duration": 54.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#streamers",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "What is going on",
+      "emoji": "🤯",
+      "file": "clips/gta6_v2/xqc_what.mp4",
+      "src_start": 46.0,
+      "duration": 12.0,
+      "focus_x": 0.45,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 8.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "wMsR4TJe1T8",
+        "title": "Literally WHAT is GOING ON in GTA 6?? | xQc GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=wMsR4TJe1T8",
+        "uploader": "xQc Clips",
+        "channel_id": "UCGmOuk25_FgwkH2HRAJIfqQ",
+        "view_count": 172664,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Chinese radio",
+      "emoji": "📻",
+      "file": "clips/gta6_v2/xqc_radio.mp4",
+      "src_start": 14.0,
+      "duration": 12.0,
+      "focus_x": 0.42,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 6.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "-0H6NlBUPH4",
+        "title": "xQc is in LOVE with this CHINESE RADIO CHANNEL in GTA 6 | xQc GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=-0H6NlBUPH4",
+        "uploader": "xQc Clips",
+        "channel_id": "UCGmOuk25_FgwkH2HRAJIfqQ",
+        "view_count": 207224,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "In-game Instagram",
+      "emoji": "📱",
+      "file": "clips/gta6_v2/speed_doomscroll.mp4",
+      "src_start": 3.0,
+      "duration": 12.0,
+      "focus_x": 0.62,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 6.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "3DRp6pNBldU",
+        "title": "iShowSpeed DOOMSCROLLS On GTA 6's Version Of Instagram",
+        "page_url": "https://www.youtube.com/watch?v=3DRp6pNBldU",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 440553,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Hulk in a barn",
+      "emoji": "💪",
+      "file": "clips/gta6_v2/speed_hulk.mp4",
+      "src_start": 80.0,
+      "duration": 16.0,
+      "focus_x": 0.55,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 10.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 10.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "JEaW9KnTijQ",
+        "title": "iShowSpeed Finds A HULK-LIKE MONSTER In GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=JEaW9KnTijQ",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 1493194,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

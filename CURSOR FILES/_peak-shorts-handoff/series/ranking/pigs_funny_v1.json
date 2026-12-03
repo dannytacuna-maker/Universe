@@ -1,0 +1,232 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 58.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.05,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "pigs_funny_v1",
+  "title": "Ranking the Top 5 Funniest Pig Moments",
+  "title_emoji": "🐷",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Funniest ",
+        "color": "white"
+      },
+      {
+        "text": "Pig",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Funniest Pig Moments",
+  "youtube_description": "Ranking the Top 5 Funniest Pig Moments\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#pigs",
+    "#animals",
+    "#funny",
+    "#cute"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Pops out of chips",
+      "emoji": "🪵",
+      "file": "clips/pigs/baby_pig_wake.mp4",
+      "src_start": 8.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 11.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "gmO-PND3Bhs",
+        "title": "Baby Pig Waking Up",
+        "page_url": "https://www.youtube.com/watch?v=gmO-PND3Bhs",
+        "uploader": "Waggle TV",
+        "channel_id": "UChl6CG-V7LgqhfwkvbHH67Q",
+        "view_count": 1148733,
+        "upload_date": "20151113",
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Cookie to the snout",
+      "emoji": "🍪",
+      "file": "clips/pigs/pig_cookie.mp4",
+      "src_start": 40.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 8.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "6zbsUtQL4nY",
+        "title": "Sleeping Pig Wakes Up for a Cookie!",
+        "page_url": "https://www.youtube.com/watch?v=6zbsUtQL4nY",
+        "uploader": "prissy and bomber",
+        "channel_id": "UCoZjwAVCqs2utcLgLaFcAmQ",
+        "view_count": 15181674,
+        "upload_date": "20130126",
+        "resolution": "1440x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Piglet laugh",
+      "emoji": "😂",
+      "file": "clips/pigs/piglet_laugh.mp4",
+      "src_start": 0.6,
+      "duration": 10.2,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 7.5,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "G4pM-ulI_Tw",
+        "title": "Cute piglet laughing  😍",
+        "page_url": "https://www.youtube.com/watch?v=G4pM-ulI_Tw",
+        "uploader": "JUPITER & CEPHEUS",
+        "channel_id": "UC9jXBPU0MXZftxxqyJ5LVpw",
+        "view_count": 2242746,
+        "upload_date": "20231117",
+        "resolution": "608x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Held and squealing",
+      "emoji": "📢",
+      "file": "clips/pigs/squealing_pet.mp4",
+      "src_start": 2.0,
+      "duration": 12.5,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 8.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ZOQu3yAfhFs",
+        "title": "Petting a Squealing #Piglet #pigs",
+        "page_url": "https://www.youtube.com/watch?v=ZOQu3yAfhFs",
+        "uploader": "The Ohse Homestead",
+        "channel_id": "UCKZ9aEldpVw2fGLOvSsqNLQ",
+        "view_count": 506010,
+        "upload_date": "20230529",
+        "resolution": "608x1080"
+      }
+    }
+  ]
+}

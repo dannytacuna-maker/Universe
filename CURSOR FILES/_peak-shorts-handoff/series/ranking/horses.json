@@ -1,0 +1,249 @@
+{
+  "id": "horses",
+  "title": "Ranking Funniest Horse Moments",
+  "youtube_title": "Ranking Funniest Horse Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Horse",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#horses",
+    "#animals"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Riders in the creek",
+      "emoji": "🌊",
+      "duration": 11.0,
+      "src_start": 66.0,
+      "file": "clips/horses/into_stream.mp4",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 8.5,
+          "volume": 0.62
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "gX6aLPYjJjY",
+        "title": "Horse Sends Riders into Stream || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=gX6aLPYjJjY",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 798949,
+        "upload_date": "20190701",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.52,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "It just keeps going",
+      "emoji": "🐴",
+      "duration": 11.0,
+      "src_start": 2.0,
+      "file": "clips/horses/neverending_fart.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 3.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "qj7nHyzyyU0",
+        "title": "Wild never ending horse fart",
+        "page_url": "https://www.youtube.com/watch?v=qj7nHyzyyU0",
+        "uploader": "EpicBattle",
+        "channel_id": "UCbqWRQBox47-M7SfQ83nafQ",
+        "view_count": 1034135,
+        "upload_date": "20230921",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "A dusty sendoff",
+      "emoji": "💨",
+      "duration": 11.0,
+      "src_start": 38.0,
+      "file": "clips/horses/passing_gas.mp4",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 6.0,
+          "volume": 0.62
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "jMyL0HdXPuc",
+        "title": "Horse Passing Gas",
+        "page_url": "https://www.youtube.com/watch?v=jMyL0HdXPuc",
+        "uploader": "Lin Files",
+        "channel_id": "UCzBUwwLdilY1vFosT6MpQiw",
+        "view_count": 18946456,
+        "upload_date": "20120529",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1440x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Tiny horse, big chase",
+      "emoji": "🏃",
+      "duration": 11.0,
+      "src_start": 0.0,
+      "file": "clips/horses/baby_mini_chase.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 4.0,
+          "volume": 0.48
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "MkMOpb3HVxM",
+        "title": "Baby miniature horse chasing me",
+        "page_url": "https://www.youtube.com/watch?v=MkMOpb3HVxM",
+        "uploader": "Animal Guy",
+        "channel_id": "UCnGF5g7fujzrX-9Mq0GwL1A",
+        "view_count": 49212002,
+        "upload_date": "20160502",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "The tree kick",
+      "emoji": "🌲",
+      "duration": 11.0,
+      "src_start": 10.5,
+      "file": "clips/horses/kicks_tree.mp4",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 5.5,
+          "volume": 0.68
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "KCzwyFHSMdY",
+        "title": "Horse kicks tree, farts on dogs then runs away.",
+        "page_url": "https://www.youtube.com/watch?v=KCzwyFHSMdY",
+        "uploader": "Yukon",
+        "channel_id": "UCi-hH5Rnbvim3hJrzaujlkg",
+        "view_count": 86505587,
+        "upload_date": "20211021",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

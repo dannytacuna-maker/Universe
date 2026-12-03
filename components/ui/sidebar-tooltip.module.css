@@ -1,0 +1,131 @@
+.wrap {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+}
+
+.wrap[data-inline="true"] {
+  display: inline-flex;
+  width: auto;
+}
+
+/*
+  StatSnap tooltip chrome:
+  - 12px type, px-3 py-1.5
+  - first open: 400ms delay + fade/scale
+  - neighbour open: instant (data-instant), no re-perform
+*/
+.tip {
+  --tip-ease: var(--ease-out-strong, var(--ease-out));
+
+  position: fixed;
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  width: max-content;
+  max-width: 16rem;
+  padding: 0.375rem 0.75rem;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--bg-tooltip);
+  color: var(--fg-on-tooltip);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1.25;
+  white-space: nowrap;
+  box-shadow: var(--shadow-tooltip);
+  pointer-events: none;
+  transform: translateY(-50%) scale(0.99);
+  opacity: 0;
+  transform-origin: left center;
+  transition:
+    opacity 200ms var(--tip-ease),
+    transform 200ms var(--tip-ease);
+}
+
+.tip[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+}
+
+.tip[data-side="bottom"] {
+  transform: translate(-50%, 0) scale(0.99);
+  transform-origin: top center;
+}
+
+.tip[data-side="bottom"][data-visible="true"] {
+  transform: translate(-50%, 0) scale(1);
+}
+
+.tip[data-side="bottom"]::before {
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.tip[data-side="left"] {
+  transform: translate(-100%, -50%) scale(0.99);
+  transform-origin: right center;
+}
+
+.tip[data-side="left"][data-visible="true"] {
+  transform: translate(-100%, -50%) scale(1);
+}
+
+.tip[data-side="left"]::before {
+  left: auto;
+  right: -3px;
+}
+
+.tip[data-instant="true"] {
+  transition-duration: 0ms;
+}
+
+.tip[data-instant="true"][data-visible="false"] {
+  transition-duration: 50ms;
+}
+
+.tip::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  background: var(--bg-tooltip);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.15rem;
+  margin-left: 0.125rem;
+  padding: 0.15rem 0.3rem;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--fg-on-tooltip) 15%, transparent);
+  color: var(--fg-on-tooltip-muted);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .tip {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tip {
+    transition: opacity 80ms linear;
+    transform: translateY(-50%);
+  }
+
+  .tip[data-visible="true"] {
+    transform: translateY(-50%);
+  }
+}

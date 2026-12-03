@@ -1,0 +1,3 @@
+# Peak Shorts pinned comments (runs daily ~22:00 Europe/Madrid)
+
+Find every Peak Shorts video that is now public but has no pinned comment from the channel yet (data/uploads.json, data/upload_queue.json, plus the live channel; record in data/pinned_comments.json so nothing is done twice). Currently done in a browser on YouTube/Studio as Peak Shorts, because the YouTube API cannot pin comments. If Peak Shorts already commented on a video, pin that comment and never post a duplicate. Otherwise post a short, friendly question about the video's topic (e.g. "Which one deserves #1? Drop your pick below 👇") and pin it. Never comment as @danielacuna3361 or UCgp50c487-dAG6Kk1eBpLHw. No em-dashes, and don't reply to other people's comments.

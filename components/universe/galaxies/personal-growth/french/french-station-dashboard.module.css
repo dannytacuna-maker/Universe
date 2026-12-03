@@ -1,228 +1,25 @@
-.station {
-  position: absolute;
-  top: 55%;
-  left: 50%;
-  z-index: 17;
+.launch {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(13.5rem, 0.42fr);
-  width: min(49rem, calc(100% - 2rem));
-  overflow: hidden;
-  color: #edf6ff;
-  background:
-    linear-gradient(125deg, rgb(4 12 25 / 95%), rgb(7 18 37 / 86%)),
-    radial-gradient(circle at 80% 14%, rgb(99 158 221 / 18%), transparent 38%);
-  border: 1px solid rgb(156 204 255 / 16%);
-  border-radius: 1.1rem;
-  box-shadow:
-    0 1.5rem 6rem rgb(0 3 12 / 58%),
-    inset 0 1px 0 rgb(229 244 255 / 5%);
-  backdrop-filter: blur(24px);
-  transform: translate(-50%, -50%);
+  justify-items: start;
+  gap: 0.85rem;
+  max-width: 28rem;
+  padding: 0.35rem 0.15rem 0.5rem;
 }
 
-.content {
-  position: relative;
-  z-index: 1;
-  padding: clamp(1.35rem, 4vw, 2.5rem);
-}
-
-.eyebrow,
-.routeDetails dt {
-  color: #8ebce6;
-  font:
-    500 0.67rem/1.2 var(--font-geist-mono),
-    monospace;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.content h1 {
-  margin: 0.42rem 0 0;
-  font-size: clamp(1.8rem, 5vw, 3rem);
-  font-weight: 430;
-  letter-spacing: -0.045em;
-}
-
-.introduction {
-  max-width: 34rem;
-  margin: 0.85rem 0 1.5rem;
-  color: rgb(220 235 249 / 70%);
-  font-size: clamp(0.86rem, 1.8vw, 0.98rem);
-  line-height: 1.65;
+.copy {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+  line-height: 1.45;
 }
 
 .launchButton {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  width: min(100%, 25rem);
-  min-height: 4.25rem;
-  padding: 0.8rem 1rem 0.8rem 1.1rem;
-  color: #f4f9ff;
   text-decoration: none;
-  background:
-    linear-gradient(120deg, rgb(126 188 240 / 18%), rgb(86 145 210 / 8%)),
-    rgb(7 19 37 / 72%);
-  border: 1px solid rgb(166 215 255 / 24%);
-  border-radius: 0.8rem;
-  box-shadow: inset 0 1px 0 rgb(238 248 255 / 6%);
-  transition:
-    background-color 180ms ease,
-    border-color 180ms ease,
-    transform 180ms ease;
 }
 
-.launchButton:hover {
-  background-color: rgb(121 185 239 / 10%);
-  border-color: rgb(176 220 255 / 42%);
-  transform: translateY(-1px);
-}
-
-.launchButton:focus-visible {
-  outline: 2px solid #b7ddff;
-  outline-offset: 4px;
-}
-
-.launchButton span:first-child {
-  display: grid;
-  gap: 0.18rem;
-  font-size: 0.95rem;
-  font-weight: 580;
-}
-
-.launchButton small {
-  color: rgb(202 228 249 / 54%);
-  font:
-    500 0.61rem/1.2 var(--font-geist-mono),
-    monospace;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.launchArrow {
-  display: grid;
-  flex: 0 0 2.35rem;
-  place-items: center;
-  width: 2.35rem;
-  height: 2.35rem;
-  color: #cbe7ff;
-  background: rgb(160 211 252 / 9%);
-  border: 1px solid rgb(174 219 255 / 14%);
-  border-radius: 50%;
-}
-
-.launchNote {
-  max-width: 31rem;
-  margin: 0.75rem 0 0;
-  color: rgb(201 222 240 / 50%);
-  font-size: 0.71rem;
-  line-height: 1.5;
-}
-
-.routeDetails {
-  display: grid;
-  align-content: center;
-  gap: 1.05rem;
-  min-width: 0;
+.note {
   margin: 0;
-  padding: 2rem 1.5rem;
-  background: rgb(4 11 23 / 36%);
-  border-left: 1px solid rgb(156 204 255 / 10%);
-}
-
-.routeDetails div {
-  display: grid;
-  gap: 0.28rem;
-}
-
-.routeDetails dd {
-  margin: 0;
-  color: rgb(230 241 251 / 76%);
-  font-size: 0.8rem;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
   line-height: 1.4;
-}
-
-.beacon {
-  position: absolute;
-  top: -5.5rem;
-  right: 5rem;
-  width: 12rem;
-  height: 12rem;
-  opacity: 0.32;
-  pointer-events: none;
-}
-
-.beaconCore,
-.beaconOrbit {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: block;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.beaconCore {
-  width: 2.2rem;
-  height: 2.2rem;
-  background: radial-gradient(circle, #d7eeff 0, #79b9ee 24%, transparent 70%);
-}
-
-.beaconOrbit {
-  width: 9rem;
-  height: 9rem;
-  border: 1px solid rgb(148 204 248 / 28%);
-  box-shadow:
-    0 0 0 1.6rem rgb(135 194 239 / 4%),
-    0 0 0 3.2rem rgb(135 194 239 / 3%);
-}
-
-@media (max-width: 700px) {
-  .station {
-    top: auto;
-    bottom: 1rem;
-    left: 0.75rem;
-    grid-template-columns: 1fr;
-    width: calc(100% - 1.5rem);
-    max-height: calc(100% - 6.5rem);
-    overflow: auto;
-    transform: none;
-  }
-
-  .routeDetails {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.75rem;
-    padding: 1rem;
-    border-top: 1px solid rgb(156 204 255 / 10%);
-    border-left: 0;
-  }
-
-  .routeDetails dd {
-    font-size: 0.72rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .content {
-    padding: 1.2rem 1rem;
-  }
-
-  .introduction {
-    margin-bottom: 1.1rem;
-  }
-
-  .routeDetails {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .launchButton {
-    transition: none;
-  }
-
-  .launchButton:hover {
-    transform: none;
-  }
 }

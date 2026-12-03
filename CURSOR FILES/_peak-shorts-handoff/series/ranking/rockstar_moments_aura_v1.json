@@ -1,0 +1,181 @@
+{
+  "id": "rockstar_moments_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Funniest Rockstar Moments",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "Rockstar",
+        "color": "cyan"
+      },
+      {
+        "text": "Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Funniest Rockstar Moments #shorts",
+  "youtube_description": "Ranking Funniest Rockstar Moments\n\nClips are from player gameplay only. No official trailers or leaks.\n\nSources:\n5. GTA V Clips - https://www.youtube.com/watch?v=BdBKPFCBKXk\n4. Nestan - https://www.youtube.com/watch?v=MaH_zYhYH7c\n3. AshwinY - https://www.youtube.com/watch?v=ZAOgMyjJNuw\n2. wawa - https://www.youtube.com/watch?v=aG11YBsuxg0\n\n#Rockstar #GTA #RDR2 #PeakShorts #shorts",
+  "hashtags": [
+    "#Rockstar",
+    "#GTA",
+    "#RDR2",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "brick wall",
+      "emoji": "\ud83d\udc80",
+      "file": "clips/rockstar_moments_aura_v1/brick_wall.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "BdBKPFCBKXk",
+        "title": "The Unluckiest NPC You\u2019ll Ever See",
+        "page_url": "https://www.youtube.com/watch?v=BdBKPFCBKXk",
+        "uploader": "GTA V Clips",
+        "channel_id": "UC6yp3nagmq2VAitAMOV1OoA",
+        "view_count": 301980119,
+        "upload_date": "20220328",
+        "resolution": "1920x1080",
+        "notes": "Biker misses a hill-road turn and slams into a wall. Window 8.00-15.00. Clean 1080p, in-game HUD only, no editor chrome."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "unbothered",
+      "emoji": "\ud83d\ude0e",
+      "file": "clips/rockstar_moments_aura_v1/unbothered.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "MaH_zYhYH7c",
+        "title": "A Bear Wreaks Havoc In The Camp",
+        "page_url": "https://www.youtube.com/watch?v=MaH_zYhYH7c",
+        "uploader": "Nestan",
+        "channel_id": "UC5OS4dIwIcFqky1dF_Ayofg",
+        "view_count": 82741,
+        "upload_date": "20221103",
+        "resolution": "1920x1080",
+        "notes": "Bear jumps past a camp NPC who just stands there. Window 33.00-40.00. Clean 1080p, in-game HUD and subtitles only, no editor chrome."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "too late",
+      "emoji": "\ud83d\ude2d",
+      "file": "clips/rockstar_moments_aura_v1/too_late.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ZAOgMyjJNuw",
+        "title": "Saving a Hunter from Brutal Bear Attack (Alternate Dialogue) - Red Dead Redemption 2",
+        "page_url": "https://www.youtube.com/watch?v=ZAOgMyjJNuw",
+        "uploader": "AshwinY",
+        "channel_id": "UCp8nbyd5Exa2k-Bamfg1Wkg",
+        "view_count": 46653,
+        "upload_date": "20220607",
+        "resolution": "1920x1080",
+        "notes": "Arthur walks up as a bear mauls a hunter. Window 143.00-150.00. Clean 1080p, in-game HUD only, no editor captions in this window."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "boo",
+      "emoji": "\ud83d\udc3b",
+      "file": "clips/rockstar_moments_aura_v1/boo.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "aG11YBsuxg0",
+        "title": "Red Dead Redemption 2 - first person bear attack",
+        "page_url": "https://www.youtube.com/watch?v=aG11YBsuxg0",
+        "uploader": "wawa",
+        "channel_id": "UC-Xz49yiW7w8A5cnXwNOl_w",
+        "view_count": 198829,
+        "upload_date": "20181030",
+        "resolution": "1280x720",
+        "notes": "First-person bear jumpscare, cut before the pause menu. Window 16.00-23.00. Clean 720p, in-game HUD only, no editor chrome."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

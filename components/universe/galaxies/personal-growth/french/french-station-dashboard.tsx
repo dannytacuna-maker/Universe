@@ -1,5 +1,11 @@
 "use client";
 
+import {
+  NimbusWorkspace,
+  WorkspacePanel,
+  useArrivalWorkspace,
+} from "@/components/ui/nimbus-workspace";
+
 import type {
   FrenchLearningProfile,
   FrenchLearningProfileUpdate,
@@ -26,61 +32,43 @@ type FrenchStationDashboardProps = Readonly<{
 const duolingoLearnUrl = "https://www.duolingo.com/learn";
 
 export function FrenchStationDashboard({
+  isLoading,
   isVisible,
 }: FrenchStationDashboardProps) {
+  const [isOpen, setIsOpen] = useArrivalWorkspace(isVisible);
+
   if (!isVisible) return null;
 
   return (
-    <section aria-labelledby="french-station-title" className={styles.station}>
-      <div aria-hidden="true" className={styles.beacon}>
-        <span className={styles.beaconCore} />
-        <span className={styles.beaconOrbit} />
-      </div>
-
-      <div className={styles.content}>
-        <span className={styles.eyebrow}>Personal Growth · French</span>
-        <h1 id="french-station-title">French practice</h1>
-        <p className={styles.introduction}>
-          Continue deliberate French practice on Duolingo, complete the lesson
-          that matters, then return here.
-        </p>
-
-        <a
-          aria-describedby="duolingo-launch-note"
-          className={styles.launchButton}
-          href={duolingoLearnUrl}
-          rel="noopener noreferrer"
-          target="_blank"
-        >
-          <span>
-            <small>External learning route</small>
+    <NimbusWorkspace
+      description="Continue language practice on Duolingo, then return here."
+      eyebrow="Personal Growth · Language"
+      isBusy={isLoading}
+      isOpen={isOpen}
+      onOpenChange={setIsOpen}
+      status="External practice"
+      surfaceId="french-learning"
+      title="Language"
+    >
+      <WorkspacePanel span={12}>
+        <div className={styles.launch}>
+          <p className={styles.copy}>
+            Nimbus keeps the route. Language practice stays on Duolingo.
+          </p>
+          <a
+            className={`mc-btn-primary ${styles.launchButton}`}
+            href={duolingoLearnUrl}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
             Open Duolingo
-          </span>
-          <span aria-hidden="true" className={styles.launchArrow}>
-            ↗
-          </span>
-        </a>
-
-        <p className={styles.launchNote} id="duolingo-launch-note">
-          Opens Duolingo in a new tab. This dashboard stays open, and your
-          sign-in stays entirely with Duolingo.
-        </p>
-      </div>
-
-      <dl className={styles.routeDetails}>
-        <div>
-          <dt>Destination</dt>
-          <dd>Duolingo · French</dd>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <p className={styles.note}>
+            Opens in a new tab. Your Duolingo account stays with Duolingo.
+          </p>
         </div>
-        <div>
-          <dt>Dashboard</dt>
-          <dd>Remains here</dd>
-        </div>
-        <div>
-          <dt>Account access</dt>
-          <dd>Handled by Duolingo</dd>
-        </div>
-      </dl>
-    </section>
+      </WorkspacePanel>
+    </NimbusWorkspace>
   );
 }

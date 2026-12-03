@@ -19,12 +19,12 @@ type StrengthSessionLogProps = Readonly<{
   sessions: readonly StrengthTrainingSession[];
 }>;
 
-const focusLabels = {
+const focusLabels: Record<string, string> = {
   custom: "Custom",
   legs: "Legs",
   pull: "Pull",
   push: "Push",
-} as const satisfies Record<StrengthTrainingFocus, string>;
+};
 
 function localDateValue() {
   const now = new Date();
@@ -142,6 +142,7 @@ export function StrengthSessionLog({
         String(data.get("perceivedExertion") ?? "").length === 0
           ? null
           : Number(data.get("perceivedExertion")),
+      photoDataUrl: editingSession?.photoDataUrl ?? null,
       physiqueNotes: String(data.get("physiqueNotes") ?? ""),
       recoveryWork: data.get("recoveryWork") === "on",
       reflection: String(data.get("reflection") ?? ""),

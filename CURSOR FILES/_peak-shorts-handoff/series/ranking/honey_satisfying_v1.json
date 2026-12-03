@@ -1,0 +1,210 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 60.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.05,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "honey_satisfying_v1",
+  "title": "Ranking the Top 5 Satisfying Honey Cuts",
+  "title_emoji": "🍯",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Satisfying ",
+        "color": "cyan"
+      },
+      {
+        "text": "Honey Cuts",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Satisfying Honey Cuts",
+  "youtube_description": "Ranking the Top 5 Satisfying Honey Cuts\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#honey",
+    "#satisfying",
+    "#honeycomb"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Knife through the comb",
+      "emoji": "🔪",
+      "file": "clips/asmr_honey/hanse_cut.mp4",
+      "src_start": 300.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "mXL_rCeKisI",
+        "title": "벌꿀집 자르는 소리 2 : 노토킹 ASMR | 한세",
+        "page_url": "https://www.youtube.com/watch?v=mXL_rCeKisI",
+        "uploader": "한세 HANSE",
+        "channel_id": "UCZTavrg2A43lQMWxiK3yu7g",
+        "view_count": 2777036,
+        "upload_date": "20180214",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Wax cap peel",
+      "emoji": "🍯",
+      "file": "clips/asmr_honey/daddykirbs.mp4",
+      "src_start": 68.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "uN6emX8h_bo",
+        "title": "ASMR HONEY - Cutting Honeycomb",
+        "page_url": "https://www.youtube.com/watch?v=uN6emX8h_bo",
+        "uploader": "Daddykirbs Farm",
+        "channel_id": "UCvUB-bMljxXChk3DCvlxr9g",
+        "view_count": 41622,
+        "upload_date": "20200401",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Honey knife drip",
+      "emoji": "✨",
+      "file": "clips/asmr_honey/comb_cut_jp.mp4",
+      "src_start": 188.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "lSff-WyC1PU",
+        "title": "【ASMR】 Comb Honey Cutting Sounds 巣蜜を切る音【音フェチ】",
+        "page_url": "https://www.youtube.com/watch?v=lSff-WyC1PU",
+        "uploader": "One-Co Soba Noodles",
+        "channel_id": "UC_SescfJ3NPoiFkYbnKnoqQ",
+        "view_count": 3671082,
+        "upload_date": "20180922",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Fork uncapping",
+      "emoji": "🥄",
+      "file": "clips/asmr_honey/honeycomb_uncap.mp4",
+      "src_start": 270.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "sEmYadc5lFY",
+        "title": "MOST AMAZING HONEYCOMB UNCAPPING/Oddly Satisfying ASMR",
+        "page_url": "https://www.youtube.com/watch?v=sEmYadc5lFY",
+        "uploader": "Mimi's Locker Slimes",
+        "channel_id": "UCD0sxEPtF2ArSP8S58qRb2Q",
+        "view_count": 6239595,
+        "upload_date": "20190113",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0.22,
+        0.0,
+        0.57,
+        1.0
+      ]
+    }
+  ]
+}

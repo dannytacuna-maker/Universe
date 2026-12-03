@@ -23,16 +23,13 @@ export function formatCourseScheduleSummary(
     return "Independent project";
   }
 
-  const days = schedule
-    .map((meeting) => shortDayLabels[meeting.day])
-    .join(" + ");
-  const times = new Set(
-    schedule.map((meeting) => `${meeting.startTime}–${meeting.endTime}`),
-  );
-  const timeSummary =
-    times.size === 1 ? (times.values().next().value ?? "") : "2 sessions";
-
-  return `${days} · ${timeSummary}`;
+  // One format for every course: "Mon 16:30–18:30 · Thu 16:30–18:30"
+  return schedule
+    .map(
+      (meeting) =>
+        `${shortDayLabels[meeting.day]} ${meeting.startTime}–${meeting.endTime}`,
+    )
+    .join(" · ");
 }
 
 export function formatCourseScheduleDetails(

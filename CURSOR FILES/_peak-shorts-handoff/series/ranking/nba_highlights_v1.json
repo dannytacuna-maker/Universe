@@ -1,0 +1,228 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 58.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.0,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "nba_highlights_v1",
+  "title": "Top 5 Craziest NBA Highlights",
+  "title_emoji": "🏀",
+  "title_lines": [
+    [
+      {
+        "text": "Top 5 ",
+        "color": "red"
+      },
+      {
+        "text": "Craziest",
+        "color": "white"
+      }
+    ],
+    [
+      {
+        "text": "NBA ",
+        "color": "cyan"
+      },
+      {
+        "text": "Highlights",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Top 5 Craziest NBA Highlights #shorts",
+  "youtube_description": "Top 5 Craziest NBA Highlights\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#nba",
+    "#basketball",
+    "#highlights",
+    "#sports"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Wemby self alley-oop",
+      "emoji": "👽",
+      "file": "clips/nba/bCd2RGeSjzg.mp4",
+      "src_start": 3.0,
+      "duration": 9.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 5.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "bCd2RGeSjzg",
+        "title": "Wembanyama's INSANE Self Alley-Oop vs Kings! 👽🔥 | Oct 16, 2026",
+        "page_url": "https://www.youtube.com/watch?v=bCd2RGeSjzg",
+        "uploader": "ABOVE THE RIM",
+        "channel_id": "UCDrnDUWk8byXV4kXFArrhwg",
+        "view_count": 1905,
+        "upload_date": "20261017",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Tatum game winner",
+      "emoji": "🚨",
+      "file": "clips/nba/AlNZ7DaVZp8.mp4",
+      "src_start": 28.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 12.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "AlNZ7DaVZp8",
+        "title": "Jayson Tatum Hits The GAME-WINNER! 🚨 #TissotBuzzerBeater | November 16, 2024",
+        "page_url": "https://www.youtube.com/watch?v=AlNZ7DaVZp8",
+        "uploader": "NBA",
+        "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "view_count": 60216,
+        "upload_date": "20241117",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "White buzzer beater",
+      "emoji": "⏰",
+      "file": "clips/nba/ASsKgkBsQs4.mp4",
+      "src_start": 20.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 12.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ASsKgkBsQs4",
+        "title": "Derrick White Hits INSANE Buzzer-Beater To Force Game 7 #TissotBuzzerBeater",
+        "page_url": "https://www.youtube.com/watch?v=ASsKgkBsQs4",
+        "uploader": "NBA",
+        "channel_id": "UCWJ2lWNubArHWmf3FIHbfcQ",
+        "view_count": 577408,
+        "upload_date": "20230528",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Ja posters Wemby",
+      "emoji": "🔥",
+      "file": "clips/nba/FGu99nj8ye4.mp4",
+      "src_start": 20.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 6.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "FGu99nj8ye4",
+        "title": "Ja Morant most insane poster dunk on Victor Wembanyama after the whistle 😳",
+        "page_url": "https://www.youtube.com/watch?v=FGu99nj8ye4",
+        "uploader": "Chaz NBA",
+        "channel_id": "UChgDp_uE5PVqnpdV05xKOOA",
+        "view_count": 1891375,
+        "upload_date": "20250116",
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "geese",
+  "style": "ref_hardcut",
+  "title": "Ranking Funniest Goose Moments",
+  "title_emoji": "\ud83e\udebf",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking Funniest ",
+        "color": "white"
+      },
+      {
+        "text": "Goose",
+        "color": "cyan"
+      }
+    ],
+    [
+      {
+        "text": "Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.0,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#geese",
+    "#goose",
+    "#funnyanimals",
+    "#animals"
+  ],
+  "clips": [
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Goose vs beaver",
+      "emoji": "\ud83e\uddab",
+      "file": "clips/geese/hiss_beaver.mp4",
+      "src_start": 10.0,
+      "duration": 6.5,
+      "focus_x": 0.55,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 4.0,
+      "sfx": [
+        {
+          "name": "piuw",
+          "at": 4.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "3_7rBHhzcss",
+        "title": "A Canada Goose Hisses at a BEAVER",
+        "page_url": "https://www.youtube.com/watch?v=3_7rBHhzcss",
+        "uploader": "Mike\u2019s Videos of Beavers",
+        "channel_id": "UCAz9RfinLIsW13Lt5TsT2Tw",
+        "view_count": 388759,
+        "upload_date": "20260421",
+        "license": "Standard YouTube (UGC reuse risk)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Coming in hot",
+      "emoji": "\ud83d\udca8",
+      "file": "clips/geese/gosling_runs.mp4",
+      "src_start": 16.8,
+      "duration": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 1.2,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 1.2,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "JA-9AWVi_e4",
+        "title": "Happiness is a Gosling recognizing you, and running excitedly towards you!",
+        "page_url": "https://www.youtube.com/watch?v=JA-9AWVi_e4",
+        "uploader": "Sullivan's Goose",
+        "channel_id": "UCbcaJmfiW8s-p6T4NxoSbQA",
+        "view_count": 21963900,
+        "upload_date": "20201025",
+        "license": "Standard YouTube (UGC reuse risk)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Car dodge",
+      "emoji": "\ud83d\ude97",
+      "file": "clips/geese/man_attacked.mp4",
+      "src_start": 18.5,
+      "duration": 6.5,
+      "focus_x": 0.45,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "0F61BChgQ5c",
+        "title": "Man Attacked by Canada Goose",
+        "page_url": "https://www.youtube.com/watch?v=0F61BChgQ5c",
+        "uploader": "Micheal Gil",
+        "channel_id": "UCWgH9JcWrMJ2yE5Y3p3OSmQ",
+        "view_count": 83485,
+        "upload_date": "20130411",
+        "license": "Standard YouTube (UGC reuse risk)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Park standoff",
+      "emoji": "\ud83d\udd74\ufe0f",
+      "file": "clips/geese/man_vs_goose.mp4",
+      "src_start": 54.5,
+      "duration": 4.3,
+      "focus_x": 0.42,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "src_crop": [
+        380,
+        20,
+        1200,
+        1060
+      ],
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "AMdhAFPWzFw",
+        "title": "Man vs. Canada Goose (ORIGINAL)",
+        "page_url": "https://www.youtube.com/watch?v=AMdhAFPWzFw",
+        "uploader": "Krishna Balakrishnan",
+        "channel_id": "UCSHUEWkYtl6Xu8Llu4o8oHg",
+        "view_count": 10486864,
+        "upload_date": "20120326",
+        "license": "Standard YouTube (UGC reuse risk)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "Picnic ruined",
+      "emoji": "\ud83e\uddfa",
+      "file": "clips/geese/goose_attack.mp4",
+      "src_start": 17.0,
+      "duration": 6.8,
+      "focus_x": 0.4,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "RG0hldzPnac",
+        "title": "Goose goes on the attack",
+        "page_url": "https://www.youtube.com/watch?v=RG0hldzPnac",
+        "uploader": "Mat Temmerman",
+        "channel_id": "UCEJ4uXkbEr3efmv7h5wD58Q",
+        "view_count": 11211421,
+        "upload_date": "20171121",
+        "license": "Standard YouTube (UGC reuse risk)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

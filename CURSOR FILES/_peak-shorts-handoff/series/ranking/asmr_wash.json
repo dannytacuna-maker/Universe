@@ -1,0 +1,256 @@
+{
+  "id": "asmr_wash",
+  "title": "Ranking Most Satisfying Pressure Wash ASMR",
+  "youtube_title": "Ranking Most Satisfying Pressure Wash ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Pressure Wash",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Mossy start",
+      "emoji": "🌿",
+      "duration": 11.0,
+      "src_start": 15.5,
+      "focus_x": 0.5,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 4.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_wash/dannys_patio.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "fnjOmFVavxc",
+        "title": "Worst Patio Ever! Extreme ASMR Pressure Washing, #satisfying, #asmr, #pressurewashing, #viral,",
+        "page_url": "https://www.youtube.com/watch?v=fnjOmFVavxc",
+        "uploader": "Danny's Green Surface Cleaning",
+        "channel_id": "UCe0TiIxbsOJeSs4izNyTDpA",
+        "view_count": 3122853,
+        "upload_date": "20240417",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "Color flip",
+      "emoji": "💦",
+      "duration": 11.0,
+      "src_start": 71.5,
+      "focus_x": 0.5,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_wash/dannys_patio.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "fnjOmFVavxc",
+        "title": "Worst Patio Ever! Extreme ASMR Pressure Washing, #satisfying, #asmr, #pressurewashing, #viral,",
+        "page_url": "https://www.youtube.com/watch?v=fnjOmFVavxc",
+        "uploader": "Danny's Green Surface Cleaning",
+        "channel_id": "UCe0TiIxbsOJeSs4izNyTDpA",
+        "view_count": 3122853,
+        "upload_date": "20240417",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "Corner clean",
+      "emoji": "🧱",
+      "duration": 11.0,
+      "src_start": 193.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 5.1,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_wash/dannys_patio.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "fnjOmFVavxc",
+        "title": "Worst Patio Ever! Extreme ASMR Pressure Washing, #satisfying, #asmr, #pressurewashing, #viral,",
+        "page_url": "https://www.youtube.com/watch?v=fnjOmFVavxc",
+        "uploader": "Danny's Green Surface Cleaning",
+        "channel_id": "UCe0TiIxbsOJeSs4izNyTDpA",
+        "view_count": 3122853,
+        "upload_date": "20240417",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Path reveal",
+      "emoji": "✨",
+      "duration": 11.0,
+      "src_start": 595.5,
+      "focus_x": 0.5,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 5.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_wash/dannys_patio.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "fnjOmFVavxc",
+        "title": "Worst Patio Ever! Extreme ASMR Pressure Washing, #satisfying, #asmr, #pressurewashing, #viral,",
+        "page_url": "https://www.youtube.com/watch?v=fnjOmFVavxc",
+        "uploader": "Danny's Green Surface Cleaning",
+        "channel_id": "UCe0TiIxbsOJeSs4izNyTDpA",
+        "view_count": 3122853,
+        "upload_date": "20240417",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "Stair shine",
+      "emoji": "🏆",
+      "duration": 11.0,
+      "src_start": 789.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 5.3,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_wash/dannys_patio.mp4",
+      "freeze_end": 2.0,
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 11.0,
+          "volume": 0.42
+        },
+        {
+          "name": "aura",
+          "at": 11.05,
+          "volume": 0.32,
+          "align": false
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "fnjOmFVavxc",
+        "title": "Worst Patio Ever! Extreme ASMR Pressure Washing, #satisfying, #asmr, #pressurewashing, #viral,",
+        "page_url": "https://www.youtube.com/watch?v=fnjOmFVavxc",
+        "uploader": "Danny's Green Surface Cleaning",
+        "channel_id": "UCe0TiIxbsOJeSs4izNyTDpA",
+        "view_count": 3122853,
+        "upload_date": "20240417",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

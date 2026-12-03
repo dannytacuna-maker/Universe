@@ -1,0 +1,187 @@
+{
+  "id": "gta6_easter_eggs_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Wildest GTA 6 Easter Eggs",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Wildest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "Easter Eggs",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Wildest GTA 6 Easter Eggs",
+  "youtube_description": "Ranking Wildest GTA 6 Easter Eggs\n\nClips are from player gameplay and streamers only. No official trailers or leaks.\n\nSources:\n5. AFGuidesHD - https://www.youtube.com/watch?v=s8tkf5gqNDI\n4. Dan Allen Gaming - https://www.youtube.com/watch?v=VT6Z3VM7ymA\n3. Dan Allen Gaming - https://www.youtube.com/watch?v=J4sG5n-SFrM\n2. TheGamingRevolution - https://www.youtube.com/watch?v=KcNySFI1c60\n\n#GTA6 #GTA6EasterEggs #GTA6Funny #PeakShorts #shorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6EasterEggs",
+    "#GTA6Funny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "portal",
+      "emoji": "\ud83c\udf00",
+      "file": "clips/gta6_easter_eggs_aura_v1/portal.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "s8tkf5gqNDI",
+        "title": "GTA 6 - Vice City & Tommy Vercetti Easter Egg",
+        "page_url": "https://www.youtube.com/watch?v=s8tkf5gqNDI",
+        "uploader": "AFGuidesHD",
+        "channel_id": "UCyLEtejdFtvHmfKBTDEVvzg",
+        "view_count": 248540,
+        "upload_date": "20261123",
+        "resolution": "1920x1080",
+        "notes": "Tunnel door sparks, then the Vice City portal opens. Window 9.80-16.50. Clean 1080p, in-game only, cut before the end card."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "moo",
+      "emoji": "\ud83d\udc04",
+      "file": "clips/gta6_easter_eggs_aura_v1/cow.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.48,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "VT6Z3VM7ymA",
+        "title": "GTA 6 - Lucia Finds a Talking Cow (Random Encounter)",
+        "page_url": "https://www.youtube.com/watch?v=VT6Z3VM7ymA",
+        "uploader": "Dan Allen Gaming",
+        "channel_id": "UCcTa20zpKM6CkcvocFXVe6A",
+        "view_count": 171630,
+        "upload_date": "20261120",
+        "resolution": "1920x1080",
+        "notes": "Lucia meets the dressed-up talking cow. Window 40.00-46.70. Clean 1080p, in-game subtitles only, cut before the end card."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "hey buddy",
+      "emoji": "\ud83e\udd21",
+      "file": "clips/gta6_easter_eggs_aura_v1/pennywise.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "J4sG5n-SFrM",
+        "title": "GTA 6 - Jason Meets a Killer Clown (Pennywise IT Easter Egg)",
+        "page_url": "https://www.youtube.com/watch?v=J4sG5n-SFrM",
+        "uploader": "Dan Allen Gaming",
+        "channel_id": "UCcTa20zpKM6CkcvocFXVe6A",
+        "view_count": 1281,
+        "upload_date": "20261123",
+        "resolution": "1920x1080",
+        "notes": "Elevator fills with balloons, then the clown is standing in the doorway. Window 67.50-74.20. Clean 1080p, cut before the end card."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "wrong car",
+      "emoji": "\ud83d\udc7b",
+      "file": "clips/gta6_easter_eggs_aura_v1/ghost.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "KcNySFI1c60",
+        "title": "GTA 6 Creepy Ghost Demon Road Attack Easter Egg Encounter",
+        "page_url": "https://www.youtube.com/watch?v=KcNySFI1c60",
+        "uploader": "TheGamingRevolution",
+        "channel_id": "UCBrY2UkXYINiBW_-Zj-jsew",
+        "view_count": 40955,
+        "upload_date": "20261123",
+        "resolution": "1920x1080",
+        "notes": "Foggy road, then a ghost figure climbs onto the hood. Window 19.00-25.70, cut before the flash cutaway. Clean 1080p, in-game subtitles only. Bottom 24 percent cropped to drop an in-game subtitle."
+      },
+      "src_crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.76
+      ]
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

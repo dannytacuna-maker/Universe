@@ -1,0 +1,219 @@
+{
+  "id": "gta6_viral_v2",
+  "style": "ref_hardcut",
+  "title": "Ranking Most Viral GTA 6 Clips",
+  "title_emoji": "🔥",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Most Viral",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": " Clips",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "play_order": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 52.0,
+  "hard_max_duration": 54.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#viral",
+    "#gaming"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Iguana pickup",
+      "emoji": "🦎",
+      "file": "clips/gta6_v2/speed_iguana.mp4",
+      "src_start": 3.0,
+      "duration": 12.0,
+      "focus_x": 0.55,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 7.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "_YAkBSyYKww",
+        "title": "iShowSpeed Watches An Iguana Get RUN OVER In GTA 6 (THROWS IT AT AN NPC)",
+        "page_url": "https://www.youtube.com/watch?v=_YAkBSyYKww",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 100985,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Paints the bedroom",
+      "emoji": "🎨",
+      "file": "clips/gta6_v2/wtf_comp.mp4",
+      "src_start": 508.0,
+      "duration": 12.0,
+      "focus_x": 0.48,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 8.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "IO9NlaC1yGw",
+        "title": "GTA 6 WTF and Funny Moments! #1",
+        "page_url": "https://www.youtube.com/watch?v=IO9NlaC1yGw",
+        "uploader": "Zynxize",
+        "channel_id": "UCIciwR-CmXsaunrGw2DBjhA",
+        "view_count": 651731,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.9
+      ]
+    },
+    {
+      "rank": 2,
+      "punchline": "Jet over Vice City",
+      "emoji": "🌆",
+      "file": "clips/gta6_v2/tmartn_jet.mp4",
+      "src_start": 600.0,
+      "duration": 12.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 6.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "6E2cBXFCDyQ",
+        "title": "GTA 6 - Stealing a Jet From the Military Base",
+        "page_url": "https://www.youtube.com/watch?v=6E2cBXFCDyQ",
+        "uploader": "TmarTn2",
+        "channel_id": "UC36MGPfPwOWafAXauiV4LdA",
+        "view_count": 3126399,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Stole a military jet",
+      "emoji": "🛫",
+      "file": "clips/gta6_v2/tmartn_jet.mp4",
+      "src_start": 430.0,
+      "duration": 16.0,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 14.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 14.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "6E2cBXFCDyQ",
+        "title": "GTA 6 - Stealing a Jet From the Military Base",
+        "page_url": "https://www.youtube.com/watch?v=6E2cBXFCDyQ",
+        "uploader": "TmarTn2",
+        "channel_id": "UC36MGPfPwOWafAXauiV4LdA",
+        "view_count": 3126399,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

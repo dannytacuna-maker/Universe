@@ -159,7 +159,7 @@ function getIntelligenceDatabase() {
   const databaseUrl = process.env.DATABASE_URL;
 
   if (databaseUrl === undefined || databaseUrl.length === 0) {
-    throw new Error("Mission Control intelligence storage is not configured.");
+    throw new Error("Nimbus intelligence storage is not configured.");
   }
 
   databaseClient ??= neon(databaseUrl);

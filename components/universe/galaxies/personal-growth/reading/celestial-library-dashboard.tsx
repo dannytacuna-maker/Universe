@@ -1,21 +1,30 @@
 "use client";
 
+import { motion, useReducedMotion } from "framer-motion";
 import {
-  useId,
+  useEffect,
   useMemo,
   useRef,
   useState,
   type CSSProperties,
   type FormEvent,
+  type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 
+import { NimbusModal } from "@/components/ui/nimbus-modal";
+import { useNimbusToast } from "@/components/ui/nimbus-toast";
 import {
-  MissionWorkspace,
+  NimbusWorkspace,
   useArrivalWorkspace,
   WorkspaceGrid,
   WorkspacePanel,
-} from "@/components/ui/mission-workspace";
+} from "@/components/ui/nimbus-workspace";
 import { PillSelect } from "@/components/ui/pill-select";
+import {
+  motionDistance,
+  motionDurations,
+  motionEase,
+} from "@/lib/design/motion";
 
 import {
   parseReadingShelfId,
@@ -29,10 +38,14 @@ import {
   type ReadingSession,
   type ReadingShelfId,
 } from "./reading-record";
+import { ReadingSessionTimer } from "./reading-session-timer";
 import type { ReadingSummary } from "./reading-summary";
+import styles from "./reading-library-dashboard.module.css";
 
 type CelestialLibraryDashboardProps = Readonly<{
   books: readonly ReadingBook[];
+  /** Quieter shelves, stronger “now reading”, interactive spine motion. */
+  craftPreview?: boolean;
   isLoading: boolean;
   isVisible: boolean;
   onAddBook: (input: NewReadingBook) => Promise<void>;
@@ -95,6 +108,7 @@ function volumeAppearance(title: string) {
 }
 
 function bookProgress(book: ReadingBook) {
+  if (book.totalPages <= 0) return 0;
   return Math.min(book.currentPage / book.totalPages, 1);
 }
 
@@ -144,6 +158,7 @@ function bookStatusCaption(book: ReadingBook) {
 
 export function CelestialLibraryDashboard({
   books,
+  craftPreview = false,
   isLoading,
   isVisible,
   onAddBook,
@@ -155,12 +170,13 @@ export function CelestialLibraryDashboard({
   storageError,
   summary,
 }: CelestialLibraryDashboardProps) {
-  const addBookFormId = useId();
+  const toast = useNimbusToast();
   const [isOpen, setIsOpen] = useArrivalWorkspace(isVisible);
   const [isSaving, setIsSaving] = useState(false);
   const [isAddingBook, setIsAddingBook] = useState(false);
   const [selectedBookId, setSelectedBookId] = useState<string | null>(null);
   const [checkInRevision, setCheckInRevision] = useState(0);
+  const [prefillMinutes, setPrefillMinutes] = useState<number | null>(null);
   const [feedback, setFeedback] = useState("");
   const [newBookShelf, setNewBookShelf] =
     useState<ReadingShelfId>("want-to-read");
@@ -262,6 +278,15 @@ export function CelestialLibraryDashboard({
 
     if (didSave) {
       setCheckInRevision((current) => current + 1);
+      setPrefillMinutes(null);
+      toast.push({
+        title: "Session saved",
+        detail:
+          input.durationMinutes > 0
+            ? `${formatMinutes(input.durationMinutes)} · p. ${input.endPage}`
+            : `Page ${input.endPage}`,
+        tone: "success",
+      });
     }
   };
 
@@ -340,8 +365,7 @@ export function CelestialLibraryDashboard({
   };
 
   return (
-    <MissionWorkspace
-      accent="214 184 132"
+    <NimbusWorkspace
       actions={
         selectedBook !== null ? (
           <button
@@ -353,99 +377,105 @@ export function CelestialLibraryDashboard({
           </button>
         ) : (
           <button
-            aria-controls={addBookFormId}
-            aria-expanded={isAddingBook}
             disabled={isSaving}
-            onClick={() => setIsAddingBook((current) => !current)}
+            onClick={() => setIsAddingBook(true)}
             type="button"
           >
-            {isAddingBook ? "Close form" : "Add a book"}
+            Add a book
           </button>
         )
       }
       description={
         selectedBook === null
           ? currentBook === null
-            ? "See what you have finished, what you are reading, and what comes next."
+            ? craftPreview
+              ? "Add a book you’re reading — keep it simple."
+              : "See what you have finished, what you are reading, and what comes next."
             : `Now reading ${currentBook.title} · page ${currentBook.currentPage} of ${currentBook.totalPages}`
           : `${selectedBook.author || "Unknown author"} · page ${selectedBook.currentPage} of ${selectedBook.totalPages}`
       }
-      eyebrow={
-        selectedBook === null
-          ? "Reading · Celestial Library"
-          : `Celestial Library · ${selectedShelfLabel}`
-      }
+      eyebrow="Reading"
       isBusy={isLoading || isSaving}
       isOpen={isOpen}
       launcherLabel="Library"
-      metrics={[
-        {
-          id: "reading",
-          label: "Reading now",
-          value: summary.currentlyReading.length,
-        },
-        {
-          id: "finished",
-          label: "Finished",
-          tone: summary.completed.length > 0 ? "positive" : "neutral",
-          value: summary.completed.length,
-        },
-        { id: "queue", label: "Up next", value: summary.wantToRead.length },
-        {
-          id: "time",
-          label: "Time this week",
-          value: formatMinutes(summary.timeThisWeekMinutes),
-        },
-        {
-          id: "pages",
-          label: "Pages this week",
-          value: summary.pagesThisWeek,
-        },
-      ]}
+      metrics={
+        craftPreview
+          ? [
+              {
+                id: "reading",
+                label: "Now",
+                value: summary.currentlyReading.length,
+              },
+              {
+                id: "finished",
+                label: "Done",
+                tone: summary.completed.length > 0 ? "positive" : "neutral",
+                value: summary.completed.length,
+              },
+              {
+                id: "queue",
+                label: "Up next",
+                value: summary.wantToRead.length,
+              },
+              {
+                id: "time",
+                label: "This week",
+                value: formatMinutes(summary.timeThisWeekMinutes),
+              },
+            ]
+          : [
+              {
+                id: "reading",
+                label: "Reading now",
+                value: summary.currentlyReading.length,
+              },
+              {
+                id: "finished",
+                label: "Finished",
+                tone: summary.completed.length > 0 ? "positive" : "neutral",
+                value: summary.completed.length,
+              },
+              {
+                id: "queue",
+                label: "Up next",
+                value: summary.wantToRead.length,
+              },
+              {
+                id: "time",
+                label: "Time this week",
+                value: formatMinutes(summary.timeThisWeekMinutes),
+              },
+              {
+                id: "pages",
+                label: "Pages this week",
+                value: summary.pagesThisWeek,
+              },
+            ]
+      }
       onOpenChange={setIsOpen}
       status={
-        currentBook === null ? "Your shelves" : `Reading ${currentBook.title}`
+        selectedBook !== null && selectedShelfLabel
+          ? selectedShelfLabel
+          : currentBook === null
+            ? craftPreview
+              ? "Now reading"
+              : "Your shelves"
+            : `Reading ${currentBook.title}`
       }
       surfaceId="reading-library"
-      title={selectedBook === null ? "Your shelves" : selectedBook.title}
+      title={
+        selectedBook === null
+          ? craftPreview
+            ? "Now reading"
+            : "Your shelves"
+          : selectedBook.title
+      }
     >
-      <WorkspaceGrid className="celestial-library-dashboard">
-        {selectedBook === null && isAddingBook ? (
-          <WorkspacePanel eyebrow="New volume" span={12} title="Add a book">
-            <form
-              className="library-action library-add-form"
-              id={addBookFormId}
-              onSubmit={handleAddBook}
-            >
-              <label>
-                Title
-                <input autoFocus name="title" required type="text" />
-              </label>
-              <label>
-                Author
-                <input name="author" type="text" />
-              </label>
-              <label>
-                Pages
-                <input min="1" name="totalPages" required type="number" />
-              </label>
-              <PillSelect
-                label="Shelf"
-                name="shelf"
-                onChange={(value) => setNewBookShelf(value as ReadingShelfId)}
-                options={shelfOrder.map((shelf) => ({
-                  label: readingShelfLabels[shelf],
-                  value: shelf,
-                }))}
-                value={newBookShelf}
-              />
-              <button disabled={isSaving} type="submit">
-                Add to library
-              </button>
-            </form>
-          </WorkspacePanel>
-        ) : null}
-
+      <WorkspaceGrid
+        className={
+          craftPreview ? `${styles.root} ${styles.rootCraft}` : styles.root
+        }
+      >
         {selectedBook === null ? (
           shelfOrder.map((shelf) => (
             <LibraryShelf
@@ -463,29 +493,68 @@ export function CelestialLibraryDashboard({
             checkInRevision={checkInRevision}
             isSaving={isSaving}
             onCheckIn={handleCheckIn}
+            onEditBook={onEditBook}
             onMoveToShelf={(shelf) =>
               void handleMoveToShelf(selectedBook, shelf)
             }
             onRemoveBook={() => void handleRemoveBook(selectedBook)}
             onRemoveSession={(session) => void handleRemoveSession(session)}
+            onTimerFinish={setPrefillMinutes}
+            prefillMinutes={prefillMinutes}
             sessions={selectedSessions}
           />
         )}
 
-        <div className="library-dashboard__footer">
-          <p className="immersive-dashboard__feedback">
-            Saved locally first. Cloud sync status is shown in Mission.
-          </p>
+        <div className={styles.footer}>
           {storageError !== null ? (
-            <p className="immersive-dashboard__error">{storageError}</p>
+            <p className={styles.error}>{storageError}</p>
           ) : null}
-          <p aria-live="polite" className="immersive-dashboard__feedback">
+          <p aria-live="polite" className={styles.feedback}>
             {feedback}
           </p>
         </div>
       </WorkspaceGrid>
-    </MissionWorkspace>
+
+      <NimbusModal
+        isOpen={selectedBook === null && isAddingBook}
+        onClose={() => setIsAddingBook(false)}
+        title="Add a book"
+      >
+        <form className={styles.addForm} onSubmit={handleAddBook}>
+          <label className={styles.formLabel}>
+            Title
+            <input autoFocus name="title" required type="text" />
+          </label>
+          <label className={styles.formLabel}>
+            Author
+            <input name="author" type="text" />
+          </label>
+          <label className={styles.formLabel}>
+            Pages
+            <input min="1" name="totalPages" required type="number" />
+          </label>
+          <PillSelect
+            label="Shelf"
+            name="shelf"
+            onChange={(value) => setNewBookShelf(value as ReadingShelfId)}
+            options={shelfOrder.map((shelf) => ({
+              label: readingShelfLabels[shelf],
+              value: shelf,
+            }))}
+            value={newBookShelf}
+          />
+          <button className={styles.submit} disabled={isSaving} type="submit">
+            Add to library
+          </button>
+        </form>
+      </NimbusModal>
+    </NimbusWorkspace>
   );
+}
+
+function clampIndex(value: number, max: number) {
+  if (max < 0) return 0;
+  return Math.min(Math.max(value, 0), max);
 }
 
 function LibraryShelf({
@@ -501,6 +570,66 @@ function LibraryShelf({
   selectedBookId: string | null;
   shelf: ReadingShelfId;
 }>) {
+  const shouldReduceMotion = useReducedMotion() === true;
+  const [hoverIndex, setHoverIndex] = useState<number | null>(null);
+  const [focusIndex, setFocusIndex] = useState(0);
+  const [keyboardFocus, setKeyboardFocus] = useState<number | null>(null);
+  const itemRefs = useRef<Array<HTMLButtonElement | null>>([]);
+  const leaveTimer = useRef<ReturnType<typeof setTimeout> | undefined>(
+    undefined,
+  );
+
+  useEffect(() => {
+    return () => clearTimeout(leaveTimer.current);
+  }, []);
+
+  const activeIndex =
+    keyboardFocus !== null ? keyboardFocus : hoverIndex;
+
+  const spreadX = (index: number) => {
+    if (
+      shouldReduceMotion ||
+      shelf === "reading" ||
+      activeIndex === null ||
+      index === activeIndex
+    ) {
+      return 0;
+    }
+    const distance = Math.abs(index - activeIndex);
+    const amount = distance === 1 ? 12 : distance === 2 ? 5 : 0;
+    return (index < activeIndex ? -amount : amount);
+  };
+
+  const handleShelfKey = (
+    event: ReactKeyboardEvent<HTMLButtonElement>,
+    index: number,
+  ) => {
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+      event.preventDefault();
+      const next = clampIndex(
+        index + (event.key === "ArrowRight" ? 1 : -1),
+        books.length - 1,
+      );
+      setFocusIndex(next);
+      setKeyboardFocus(next);
+      itemRefs.current[next]?.focus();
+      return;
+    }
+    if (event.key === "Home" || event.key === "End") {
+      event.preventDefault();
+      const next = event.key === "Home" ? 0 : books.length - 1;
+      setFocusIndex(next);
+      setKeyboardFocus(next);
+      itemRefs.current[next]?.focus();
+      return;
+    }
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      const book = books[index];
+      if (book) onSelect(book.id);
+    }
+  };
+
   return (
     <WorkspacePanel
       count={books.length}
@@ -509,9 +638,9 @@ function LibraryShelf({
       title={readingShelfLabels[shelf]}
     >
       {isLoading && books.length === 0 ? (
-        <p className="library-shelf__empty">Opening the library.</p>
+        <p className={styles.shelfEmpty}>Opening the library.</p>
       ) : books.length === 0 ? (
-        <p className="library-shelf__empty">
+        <p className={styles.shelfEmpty}>
           {shelf === "reading"
             ? "No book open yet."
             : shelf === "want-to-read"
@@ -519,26 +648,97 @@ function LibraryShelf({
               : "Finished books will collect here."}
         </p>
       ) : (
-        <ul className="library-shelf__books">
-          {books.map((book) =>
-            shelf === "reading" ? (
-              <li key={book.id}>
-                <ReadingVolume
-                  book={book}
-                  onSelect={onSelect}
-                  selected={book.id === selectedBookId}
-                />
-              </li>
-            ) : (
-              <li key={book.id}>
-                <BookSpine
-                  book={book}
-                  onSelect={onSelect}
-                  selected={book.id === selectedBookId}
-                />
-              </li>
-            ),
-          )}
+        <ul
+          aria-label={readingShelfLabels[shelf]}
+          className={styles.shelfBooks}
+          data-interactive={shelf === "reading" ? "volume" : "spine"}
+        >
+          {books.map((book, index) => {
+            const isActive = activeIndex === index;
+            return (
+              <motion.li
+                animate={
+                  shouldReduceMotion
+                    ? undefined
+                    : {
+                        opacity: 1,
+                        x: spreadX(index),
+                        y: isActive && shelf !== "reading" ? -8 : 0,
+                      }
+                }
+                initial={
+                  shouldReduceMotion
+                    ? false
+                    : { opacity: 0, y: motionDistance.enterY }
+                }
+                key={book.id}
+                onPointerEnter={(event) => {
+                  if (event.pointerType !== "mouse") return;
+                  clearTimeout(leaveTimer.current);
+                  setHoverIndex(index);
+                }}
+                onPointerLeave={(event) => {
+                  if (event.pointerType !== "mouse") return;
+                  clearTimeout(leaveTimer.current);
+                  leaveTimer.current = setTimeout(() => {
+                    setHoverIndex(null);
+                  }, 80);
+                }}
+                style={{ zIndex: isActive ? 2 : 1 }}
+                transition={
+                  shouldReduceMotion
+                    ? { duration: 0 }
+                    : {
+                        duration: motionDurations.hover,
+                        ease: motionEase.out,
+                      }
+                }
+              >
+                {shelf === "reading" ? (
+                  <ReadingVolume
+                    book={book}
+                    buttonRef={(element) => {
+                      itemRefs.current[index] = element;
+                    }}
+                    onKeyDown={(event) => handleShelfKey(event, index)}
+                    onSelect={onSelect}
+                    selected={book.id === selectedBookId}
+                    tabIndex={index === focusIndex ? 0 : -1}
+                    onFocusVisible={() => {
+                      setFocusIndex(index);
+                      setKeyboardFocus(index);
+                    }}
+                    onBlurFocus={() => {
+                      setKeyboardFocus((current) =>
+                        current === index ? null : current,
+                      );
+                    }}
+                  />
+                ) : (
+                  <BookSpine
+                    book={book}
+                    buttonRef={(element) => {
+                      itemRefs.current[index] = element;
+                    }}
+                    lifted={isActive}
+                    onKeyDown={(event) => handleShelfKey(event, index)}
+                    onSelect={onSelect}
+                    selected={book.id === selectedBookId}
+                    tabIndex={index === focusIndex ? 0 : -1}
+                    onFocusVisible={() => {
+                      setFocusIndex(index);
+                      setKeyboardFocus(index);
+                    }}
+                    onBlurFocus={() => {
+                      setKeyboardFocus((current) =>
+                        current === index ? null : current,
+                      );
+                    }}
+                  />
+                )}
+              </motion.li>
+            );
+          })}
         </ul>
       )}
     </WorkspacePanel>
@@ -547,12 +747,22 @@ function LibraryShelf({
 
 function ReadingVolume({
   book,
+  buttonRef,
+  onBlurFocus,
+  onFocusVisible,
+  onKeyDown,
   onSelect,
   selected,
+  tabIndex,
 }: Readonly<{
   book: ReadingBook;
+  buttonRef?: (element: HTMLButtonElement | null) => void;
+  onBlurFocus?: () => void;
+  onFocusVisible?: () => void;
+  onKeyDown?: (event: ReactKeyboardEvent<HTMLButtonElement>) => void;
   onSelect: (bookId: string) => void;
   selected: boolean;
+  tabIndex?: number;
 }>) {
   const appearance = volumeAppearance(book.title);
   const progress = bookProgress(book);
@@ -562,15 +772,24 @@ function ReadingVolume({
     <button
       aria-current={selected ? "true" : undefined}
       aria-label={`${book.title} by ${book.author || "unknown author"}, page ${book.currentPage} of ${book.totalPages}`}
-      className="library-volume"
+      className={styles.volume}
+      onBlur={onBlurFocus}
       onClick={() => onSelect(book.id)}
+      onFocus={(event) => {
+        if (event.currentTarget.matches(":focus-visible")) {
+          onFocusVisible?.();
+        }
+      }}
+      onKeyDown={onKeyDown}
+      ref={buttonRef}
       style={{ "--volume-color": appearance.color } as CSSProperties}
+      tabIndex={tabIndex}
       type="button"
     >
       <strong>{book.title}</strong>
       <span>{book.author || "Unknown author"}</span>
       {caption !== null ? <em>{caption}</em> : null}
-      <i aria-hidden="true">
+      <i aria-hidden="true" className={styles.volumeProgress}>
         <b style={{ width: `${progress * 100}%` }} />
       </i>
       <small>
@@ -582,12 +801,24 @@ function ReadingVolume({
 
 function BookSpine({
   book,
+  buttonRef,
+  lifted,
+  onBlurFocus,
+  onFocusVisible,
+  onKeyDown,
   onSelect,
   selected,
+  tabIndex,
 }: Readonly<{
   book: ReadingBook;
+  buttonRef?: (element: HTMLButtonElement | null) => void;
+  lifted?: boolean;
+  onBlurFocus?: () => void;
+  onFocusVisible?: () => void;
+  onKeyDown?: (event: ReactKeyboardEvent<HTMLButtonElement>) => void;
   onSelect: (bookId: string) => void;
   selected: boolean;
+  tabIndex?: number;
 }>) {
   const appearance = volumeAppearance(book.title);
   const caption = bookStatusCaption(book);
@@ -596,18 +827,30 @@ function BookSpine({
     <button
       aria-current={selected ? "true" : undefined}
       aria-label={`${book.title} by ${book.author || "unknown author"}${caption === null ? "" : `, ${caption}`}`}
-      className="library-spine"
+      className={styles.spine}
+      data-lifted={lifted ? "true" : undefined}
+      onBlur={onBlurFocus}
       onClick={() => onSelect(book.id)}
+      onFocus={(event) => {
+        if (event.currentTarget.matches(":focus-visible")) {
+          onFocusVisible?.();
+        }
+      }}
+      onKeyDown={onKeyDown}
+      ref={buttonRef}
       style={
         {
           "--spine-color": appearance.color,
           "--spine-height": `${appearance.height}rem`,
         } as CSSProperties
       }
+      tabIndex={tabIndex}
       type="button"
     >
       <strong>{book.title}</strong>
-      {caption !== null ? <em>{caption}</em> : null}
+      {caption !== null ? (
+        <em className={styles.spineCaption}>{caption}</em>
+      ) : null}
     </button>
   );
 }
@@ -617,22 +860,36 @@ function LibraryBookDesk({
   checkInRevision,
   isSaving,
   onCheckIn,
+  onEditBook,
   onMoveToShelf,
   onRemoveBook,
   onRemoveSession,
+  onTimerFinish,
+  prefillMinutes,
   sessions,
 }: Readonly<{
   book: ReadingBook;
   checkInRevision: number;
   isSaving: boolean;
   onCheckIn: (event: FormEvent<HTMLFormElement>) => Promise<void>;
+  onEditBook: (input: ReadingBookUpdate) => Promise<void>;
   onMoveToShelf: (shelf: ReadingShelfId) => void;
   onRemoveBook: () => void;
   onRemoveSession: (session: ReadingSession) => void;
+  onTimerFinish: (durationMinutes: number) => void;
+  prefillMinutes: number | null;
   sessions: readonly ReadingSession[];
 }>) {
+  const toast = useNimbusToast();
   const currentShelf = readingShelfForStatus(book.status);
   const progress = bookProgress(book);
+  const minutesInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (prefillMinutes === null || minutesInputRef.current === null) return;
+    minutesInputRef.current.value = String(prefillMinutes);
+    minutesInputRef.current.focus();
+  }, [prefillMinutes, checkInRevision, book.id]);
 
   return (
     <>
@@ -640,7 +897,7 @@ function LibraryBookDesk({
         actions={
           <div
             aria-label="Move book"
-            className="library-desk__shelves"
+            className={styles.deskShelves}
             role="group"
           >
             {shelfOrder.map((shelf) => (
@@ -660,41 +917,110 @@ function LibraryBookDesk({
         span={12}
         title={`${book.currentPage} of ${book.totalPages} pages`}
       >
-        <div className="library-desk__progress">
-          <i aria-hidden="true">
+        <div className={styles.deskProgress}>
+          <i aria-hidden="true" className={styles.deskProgressBar}>
             <b style={{ width: `${progress * 100}%` }} />
           </i>
           <strong>{Math.round(progress * 100)}%</strong>
         </div>
+        <form
+          className={styles.pagesEdit}
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (isSaving) return;
+            const data = new FormData(event.currentTarget);
+            const nextTotal = Number(data.get("totalPages"));
+            const nextCurrent = Number(data.get("currentPage"));
+            if (
+              !Number.isFinite(nextTotal) ||
+              !Number.isFinite(nextCurrent) ||
+              nextTotal < 1
+            ) {
+              toast.push({
+                title: "Check the page numbers",
+                detail: "Total pages must be at least 1.",
+                tone: "danger",
+              });
+              return;
+            }
+            void onEditBook(
+              toBookUpdate(book, {
+                currentPage: Math.max(0, Math.round(nextCurrent)),
+                totalPages: Math.max(1, Math.round(nextTotal)),
+              }),
+            );
+          }}
+        >
+          <label className={styles.formLabel}>
+            Current page
+            <input
+              defaultValue={book.currentPage}
+              key={`current:${book.id}:${book.currentPage}`}
+              min={0}
+              name="currentPage"
+              step={1}
+              type="number"
+            />
+          </label>
+          <label className={styles.formLabel}>
+            Total pages
+            <input
+              defaultValue={book.totalPages}
+              key={`total:${book.id}:${book.totalPages}`}
+              min={1}
+              name="totalPages"
+              required
+              step={1}
+              type="number"
+            />
+          </label>
+          <button className={styles.submit} disabled={isSaving} type="submit">
+            {isSaving ? "Saving" : "Update pages"}
+          </button>
+        </form>
       </WorkspacePanel>
 
       <WorkspacePanel eyebrow="Check in" span={5} title="Record reading">
+        <ReadingSessionTimer
+          bookId={book.id}
+          disabled={isSaving}
+          onFinish={onTimerFinish}
+        />
         <form
-          className="library-action library-desk__check-in"
-          key={`${book.id}:${checkInRevision}:${book.currentPage}`}
+          className={styles.checkIn}
+          key={`${book.id}:${checkInRevision}:${book.currentPage}:${prefillMinutes ?? "none"}`}
           onSubmit={onCheckIn}
         >
-          <label>
+          <label className={styles.formLabel}>
             Page
             <input
-              defaultValue={book.currentPage}
-              max={book.totalPages}
-              min="0"
+              defaultValue={
+                book.currentPage > 0 ? book.currentPage : undefined
+              }
+              min={0}
               name="page"
+              placeholder={
+                book.totalPages > 0
+                  ? `of ${book.totalPages}`
+                  : "Current page"
+              }
               required
+              step={1}
               type="number"
             />
           </label>
-          <label>
+          <label className={styles.formLabel}>
             Minutes
             <input
+              defaultValue={prefillMinutes ?? undefined}
               min="0"
               name="durationMinutes"
               placeholder="0"
+              ref={minutesInputRef}
               type="number"
             />
           </label>
-          <label className="library-action__wide">
+          <label className={`${styles.formLabel} ${styles.wideField}`}>
             Note
             <textarea
               maxLength={1600}
@@ -703,12 +1029,12 @@ function LibraryBookDesk({
               rows={3}
             />
           </label>
-          <button disabled={isSaving} type="submit">
+          <button className={styles.submit} disabled={isSaving} type="submit">
             {isSaving ? "Saving" : "Record"}
           </button>
         </form>
         <button
-          className="library-desk__remove"
+          className={styles.removeBook}
           disabled={isSaving}
           onClick={onRemoveBook}
           type="button"
@@ -718,16 +1044,17 @@ function LibraryBookDesk({
       </WorkspacePanel>
 
       <WorkspacePanel
-        className="library-timeline"
         count={sessions.length}
         eyebrow="Timeline"
         span={7}
         title="Recorded updates"
       >
         {sessions.length === 0 ? (
-          <p>Page, time, and notes from this book will collect here.</p>
+          <p className={styles.timelineEmpty}>
+            Page, time, and notes from this book will collect here.
+          </p>
         ) : (
-          <ul>
+          <ul className={styles.timelineList}>
             {sessions.map((session) => (
               <li key={session.id}>
                 <time dateTime={session.occurredOn}>

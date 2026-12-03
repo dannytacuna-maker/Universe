@@ -1,0 +1,181 @@
+{
+  "id": "gta6_fails_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "leave_one_empty": true,
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Craziest GTA 6 Fails",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Craziest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "Fails",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Craziest GTA 6 Fails",
+  "youtube_description": "Ranking Craziest GTA 6 Fails\n\nClips are from player gameplay only. No official trailers or leaks.\n\nSources:\n5. Hangarr57 - https://www.youtube.com/watch?v=l-UFji0mwKk\n4. Crash Army - https://www.youtube.com/watch?v=gn3xRymfo1U\n3. Perkovic - https://www.youtube.com/watch?v=vjajBDfNtzo\n2. Crash Army - https://www.youtube.com/watch?v=blbI7N5NMqI\n\n#GTA6 #GTA6Fails #PeakShorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6Fails",
+    "#GTA6Funny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "excuse me",
+      "emoji": "💀",
+      "file": "clips/gta6_fails_aura_v1/beach_truck.mp4",
+      "src_start": 0.0,
+      "duration": 6.8,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "l-UFji0mwKk",
+        "title": "Killing NPC’s on the beach - GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=l-UFji0mwKk",
+        "uploader": "Hangarr57",
+        "channel_id": "UCztDGYkCxMMsaeCnaC6B0Ng",
+        "view_count": 696886,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Code Enforcement truck on the beach, NPC goes flying. Window 21.00-27.80. Clean 1080p, no editor chrome."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "spot taken",
+      "emoji": "💀",
+      "file": "clips/gta6_fails_aura_v1/roof_fall.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "gn3xRymfo1U",
+        "title": "GTA 6 Funny Lucia Parkour Fails/Ragdolls Physics",
+        "page_url": "https://www.youtube.com/watch?v=gn3xRymfo1U",
+        "uploader": "Crash Army",
+        "channel_id": "UCKZuSU_3SU52heZFcQJ3ZKA",
+        "view_count": 59082,
+        "upload_date": "20261120",
+        "resolution": "1920x1080",
+        "notes": "Lucia walks off a roof and lands on PARKING. Window 84.00-90.70. Clean 1080p, no editor chrome."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "up we go",
+      "emoji": "😱",
+      "file": "clips/gta6_fails_aura_v1/excavator.mp4",
+      "src_start": 0.0,
+      "duration": 6.8,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "vjajBDfNtzo",
+        "title": "Crazy Car Crushing Physics in GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=vjajBDfNtzo",
+        "uploader": "Perkovic",
+        "channel_id": "UC-m3-82mlHuRWR0yoXnZlcg",
+        "view_count": 31438,
+        "upload_date": "20261119",
+        "resolution": "1920x1080",
+        "notes": "Player hops off the excavator as the claw lifts a car into the air. Window 70.20-77.00. Clean 1080p, no editor chrome."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "wrong track",
+      "emoji": "💀",
+      "file": "clips/gta6_fails_aura_v1/train.mp4",
+      "src_start": 0.0,
+      "duration": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "blbI7N5NMqI",
+        "title": "GTA 6 Funny Parkour Fails/Ragdolls Physics",
+        "page_url": "https://www.youtube.com/watch?v=blbI7N5NMqI",
+        "uploader": "Crash Army",
+        "channel_id": "UCKZuSU_3SU52heZFcQJ3ZKA",
+        "view_count": 46302,
+        "upload_date": "20261119",
+        "resolution": "1920x1080",
+        "notes": "Car stuck on the tracks, train hits, hard cut after impact. Window 9.00-15.50. Clean 1080p, no editor chrome."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

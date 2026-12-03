@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+# out/ is the working output dir. It is not durable across box
+# workspace hydration (21 Nov 2026 wipe). Finished renders are
+# copied to archive/. Never delete out/ or archive/ as cleanup.
+out/
+work/
+data/cache/
+secrets/
+*.mp3
+*.wav
+*.mp4
+!README.md

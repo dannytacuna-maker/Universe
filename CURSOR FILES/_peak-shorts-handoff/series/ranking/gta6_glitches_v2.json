@@ -1,0 +1,225 @@
+{
+  "id": "gta6_glitches_v2",
+  "style": "ref_hardcut",
+  "title": "Ranking GTA 6 Glitches and Bugs",
+  "title_emoji": "🐛",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "GTA 6",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Glitches",
+        "color": "cyan"
+      },
+      {
+        "text": " and Bugs",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "play_order": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 50.0,
+  "hard_max_duration": 52.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#glitches",
+    "#bugs"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Plane over the city",
+      "emoji": "✈️",
+      "file": "clips/gta6_v2/yeahmap_fails.mp4",
+      "src_start": 394.0,
+      "duration": 14.0,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 6.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Q8og76dpb4s",
+        "title": "Best GTA 6 Fails, Glitches & Random Moments #1 (GTA VI Funny Compilation)",
+        "page_url": "https://www.youtube.com/watch?v=Q8og76dpb4s",
+        "uploader": "YEAHMAP - GTA 6",
+        "channel_id": "UCwh_FNp8HR44zvZVyBoVQuQ",
+        "view_count": 76494,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0.0,
+        0.05,
+        1.0,
+        0.68
+      ]
+    },
+    {
+      "rank": 3,
+      "punchline": "Skyscraper fall",
+      "emoji": "🏙️",
+      "file": "clips/gta6_v2/bugs_1min.mp4",
+      "src_start": 0.6,
+      "duration": 6.8,
+      "focus_x": 0.55,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 3.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 3.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Ek1xjfuS-U8",
+        "title": "1 minute compilation of BUGS found in GTA 6 just 3 hours after release",
+        "page_url": "https://www.youtube.com/watch?v=Ek1xjfuS-U8",
+        "uploader": "MajesticDrama",
+        "channel_id": "UC1WAjodqG7rXBS4ANdBS-8A",
+        "view_count": 139553,
+        "upload_date": "20261118",
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Fell through the map",
+      "emoji": "🕳️",
+      "file": "clips/gta6_v2/bugs_1min.mp4",
+      "src_start": 66.0,
+      "duration": 11.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 7.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Ek1xjfuS-U8",
+        "title": "1 minute compilation of BUGS found in GTA 6 just 3 hours after release",
+        "page_url": "https://www.youtube.com/watch?v=Ek1xjfuS-U8",
+        "uploader": "MajesticDrama",
+        "channel_id": "UC1WAjodqG7rXBS4ANdBS-8A",
+        "view_count": 139553,
+        "upload_date": "20261118",
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Excavator yoink",
+      "emoji": "🚜",
+      "file": "clips/gta6_v2/yeahmap_fails.mp4",
+      "src_start": 35.0,
+      "duration": 15.0,
+      "focus_x": 0.62,
+      "focus_y": 0.4,
+      "zoom": 1.0,
+      "punch_at": 12.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "metal_pipe",
+          "at": 12.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Q8og76dpb4s",
+        "title": "Best GTA 6 Fails, Glitches & Random Moments #1 (GTA VI Funny Compilation)",
+        "page_url": "https://www.youtube.com/watch?v=Q8og76dpb4s",
+        "uploader": "YEAHMAP - GTA 6",
+        "channel_id": "UCwh_FNp8HR44zvZVyBoVQuQ",
+        "view_count": 76494,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0.0,
+        0.05,
+        1.0,
+        0.68
+      ]
+    }
+  ]
+}

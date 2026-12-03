@@ -1,6 +1,6 @@
 export type InterfaceSurfaceId =
+  | "french-learning"
   | "gym-playlist"
-  | "jiu-jitsu-review"
   | "jiu-jitsu-training-log"
   | "observatory"
   | "reading-library"

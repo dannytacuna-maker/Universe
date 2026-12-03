@@ -1,0 +1,253 @@
+{
+  "id": "pet_chaos_bait",
+  "title": "Ranking Funniest Unexpected Pet Moments",
+  "title_emoji": "\ud83e\udd23",
+  "youtube_title": "Ranking Funniest Unexpected Pet Moments \ud83e\udd23 #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Unexpected Pet",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "hook": "(wait for #1)",
+  "bait_mode": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "play_order": [
+    5,
+    3,
+    7,
+    4,
+    2
+  ],
+  "target_duration": 22.0,
+  "transition": "rgb_glitch",
+  "transition_duration": 0.25,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "bait",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#animals",
+    "#pets",
+    "#fail"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.58,
+      "rank": 5,
+      "punchline": "Dog fakes a limp",
+      "emoji": "\ud83d\udc15",
+      "duration": 4.5,
+      "src_start": 13.0,
+      "punch_at": 2.0,
+      "file": "clips/unexpected/dog_faking_injury.mp4",
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 2.0,
+          "volume": 0.48
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "7d-OITLY43c",
+        "title": "Dog faking injury || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=7d-OITLY43c",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 975098,
+        "upload_date": "20150410",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.58,
+      "rank": 3,
+      "punchline": "Cat jumps the box",
+      "emoji": "\ud83d\udce6",
+      "duration": 3.8,
+      "src_start": 8.8,
+      "punch_at": 2.5,
+      "file": "clips/dogcat/cat_box_scare_dog.mp4",
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 2.5,
+          "volume": 0.46,
+          "max_dur": 1.2
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "G1khasZU40Y",
+        "title": "Cat Jumps Out of a Box to Scare the Dog",
+        "page_url": "https://www.youtube.com/watch?v=G1khasZU40Y",
+        "uploader": "Waggle TV",
+        "channel_id": "UChl6CG-V7LgqhfwkvbHH67Q",
+        "view_count": 1579269,
+        "upload_date": "20150127",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.55,
+      "rank": 7,
+      "punchline": "Cat chases the dog",
+      "emoji": "\ud83c\udfc3",
+      "duration": 4.5,
+      "src_start": 26.5,
+      "punch_at": 2.5,
+      "file": "clips/dogcat/cat_chases_dog.mp4",
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "VjfeO7_5xbA",
+        "title": "Epic Cat chases Dog!! Warning!! Lots of hysterical laughter!",
+        "page_url": "https://www.youtube.com/watch?v=VjfeO7_5xbA",
+        "uploader": "Kat&Shack",
+        "channel_id": "UCp16JJTo9oJgny7PhulavSA",
+        "view_count": 5418346,
+        "upload_date": "20130610",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.58,
+      "rank": 4,
+      "punchline": "Cat goes on the attack",
+      "emoji": "\ud83d\ude3c",
+      "duration": 4.5,
+      "src_start": 78.0,
+      "punch_at": 4.0,
+      "file": "clips/dogcat/cat_meows_attacks.mp4",
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 4.0,
+          "volume": 0.48,
+          "max_dur": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "AqjB8DGt85U",
+        "title": "Friend's Cat Meows Aggressively, then Attacks",
+        "page_url": "https://www.youtube.com/watch?v=AqjB8DGt85U",
+        "uploader": "Drew Alexander",
+        "channel_id": "UCAby23LC9oj9PaCPdbJdF0w",
+        "view_count": 22451183,
+        "upload_date": "20141017",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.6,
+      "rank": 2,
+      "punchline": "Fox vs cat showdown",
+      "emoji": "\ud83e\udd8a",
+      "duration": 3.6,
+      "src_start": 97.0,
+      "punch_at": 3.5,
+      "file": "clips/foxes/fox_cat_standoff.mp4",
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 3.5,
+          "volume": 0.5,
+          "max_dur": 0.9
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "K9Mk2Aqk9Mw",
+        "title": "Fox and cat Standoff.",
+        "page_url": "https://www.youtube.com/watch?v=K9Mk2Aqk9Mw",
+        "uploader": "WillClancyWildlife",
+        "channel_id": "UCBRQZw3k-rB1nd1_V6FjJeA",
+        "view_count": 49230108,
+        "upload_date": "20200518",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

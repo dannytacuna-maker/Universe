@@ -1,0 +1,176 @@
+{
+  "id": "rockstar_protagonists_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Legendary Rockstar Protagonists",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Legendary",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "Rockstar",
+        "color": "cyan"
+      },
+      {
+        "text": "Protagonists",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Legendary Rockstar Protagonists",
+  "youtube_description": "Ranking Legendary Rockstar Protagonists\n\nClips are from player gameplay and no commentary walkthroughs. No official trailers or leaks.\n\nSources:\n5. DaveMeister - https://www.youtube.com/watch?v=5AEQ8W8TV60\n4. BeatTheGuy - https://www.youtube.com/watch?v=n2OW9B6t7EE\n3. TheTechnoStabber - https://www.youtube.com/watch?v=oT5hV5BZt2E\n2. SourceSpy91 - https://www.youtube.com/watch?v=dwN9niqGAZc\n\n#RockstarGames #GTA #RDR2 #PeakShorts #shorts",
+  "hashtags": [
+    "#RockstarGames",
+    "#GTA",
+    "#RDR2",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "wild card",
+      "emoji": "🔥",
+      "file": "clips/rockstar_protagonists_aura_v1/trevor.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.58,
+      "focus_y": 0.4,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "5AEQ8W8TV60",
+        "title": "GTA V PS4 - Walkthrough No Commentary _ Part 12 Mr Philips",
+        "page_url": "https://www.youtube.com/watch?v=5AEQ8W8TV60",
+        "uploader": "DaveMeister",
+        "channel_id": "UCwndqL-q6xJoxPWksfJaZZw",
+        "view_count": 51,
+        "upload_date": "20151024",
+        "resolution": "1280x720",
+        "notes": "Trevor with Michael in Sandy Shores during Mr Philips. Window 182.00-188.70. Clean 720p, no editor marks, avoided the later kick window."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "cousin",
+      "emoji": "🫡",
+      "file": "clips/rockstar_protagonists_aura_v1/niko.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.52,
+      "focus_y": 0.4,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "n2OW9B6t7EE",
+        "title": "Grand Theft Auto 4 Walkthrough - Mission #1 - The Cousins Bellic - [No Commentary]",
+        "page_url": "https://www.youtube.com/watch?v=n2OW9B6t7EE",
+        "uploader": "BeatTheGuy",
+        "channel_id": "UCFnK19by9m06EhMzxcCJAbw",
+        "view_count": 178,
+        "upload_date": "20220516",
+        "resolution": "1920x1080",
+        "notes": "Niko and Roman hug at the docks after Niko arrives in Liberty City. Window 173.50-180.20. Clean 1080p, official in-game subtitles only (Welcome to America). Moved earlier to avoid the later English-girls line and the credit overlay."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "grove street",
+      "emoji": "🌴",
+      "file": "clips/rockstar_protagonists_aura_v1/cj.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.45,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "oT5hV5BZt2E",
+        "title": "Let's Play:GTA San Andreas-Part 1-Grove Street, Home![HD](No Commentary)",
+        "page_url": "https://www.youtube.com/watch?v=oT5hV5BZt2E",
+        "uploader": "TheTechnoStabber",
+        "channel_id": "UC9HxsBEkT6mw36NwYQTD76A",
+        "view_count": 6653,
+        "upload_date": "20130329",
+        "resolution": "1280x720",
+        "notes": "CJ shaken down by Tenpenny and Pulaski after coming home. Window 84.00-90.70. Clean 720p, official in-game subtitles only."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "high honor",
+      "emoji": "🤠",
+      "file": "clips/rockstar_protagonists_aura_v1/arthur.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.42,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "dwN9niqGAZc",
+        "title": "Red Dead Redemption 2 - Chapter 1 - Colter - No Commentary",
+        "page_url": "https://www.youtube.com/watch?v=dwN9niqGAZc",
+        "uploader": "SourceSpy91",
+        "channel_id": "UCs3xOOfZjz53j6_5Xl6kbuw",
+        "view_count": 13911,
+        "upload_date": "20181224",
+        "resolution": "1920x1080",
+        "notes": "Arthur with a lantern in the Colter snow, Chapter 1. Window 45.00-51.70 of a 8:00-12:00 source section (source about 8:45-8:52). Clean 1080p, no editor subs or marks."
+      }
+    }
+  ]
+}

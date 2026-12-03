@@ -9,6 +9,8 @@ export type JiuJitsuSession = Readonly<{
   mobilityWork: boolean;
   notes: string;
   occurredOn: string;
+  /** Compressed data-URL photo, or null. */
+  photoDataUrl: string | null;
   reflection: string;
   sparringRounds: number;
   techniques: readonly string[];

@@ -1,0 +1,458 @@
+{
+  "id": "dogs_v4",
+  "title": "Ranking Funniest Dog Moments",
+  "youtube_title": "Ranking Funniest Dog Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Dog",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "play_order": [
+    4,
+    6,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 29.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "Peak Shorts",
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "I can explain",
+      "emoji": "\ud83d\ude0c",
+      "duration": 6.7,
+      "src_start": 0.5,
+      "focus_x": 0.52,
+      "focus_y": 0.55,
+      "zoom": 1.06,
+      "punch_at": 4.9,
+      "punch_zoom": 1.12,
+      "punch_shake": 1.0,
+      "cut_sfx": "whoosh_clean",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 1.2,
+          "volume": 0.62
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 1.25,
+          "volume": 0.55
+        },
+        {
+          "name": "laugh_meme",
+          "at": 2.3,
+          "volume": 0.48,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.9,
+          "volume": 0.76
+        },
+        {
+          "name": "oh_no",
+          "at": 4.9,
+          "volume": 0.66,
+          "align": false
+        }
+      ],
+      "file": "clips/dogs_v2/guilty_mess.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "DH2DgD9Rdi0",
+        "title": "Golden Retriever Looks Guilty After Being Caught Making a Mess",
+        "page_url": "https://www.youtube.com/watch?v=DH2DgD9Rdi0",
+        "uploader": "Storyful Viral",
+        "channel_id": "UC5ovaFtNA0Jbq7mf0vdKYjg",
+        "view_count": 3447490,
+        "upload_date": "20190927",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "480x480"
+      },
+      "focus_out_y": 0.5,
+      "punch_anchor_y": 0.55,
+      "punches": [
+        {
+          "at": 4.9,
+          "zoom": 1.12,
+          "shake": 1.0,
+          "flash": 0.32,
+          "hold": 0.22
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "punchline": "Nail clippers",
+      "emoji": "\ud83d\udc80",
+      "duration": 4.8,
+      "src_start": 2.0,
+      "src_crop": [
+        436,
+        100,
+        406,
+        510
+      ],
+      "focus_x": 0.58,
+      "focus_y": 0.48,
+      "zoom": 1.04,
+      "punch_at": 3.5,
+      "punch_zoom": 1.07,
+      "punch_shake": 1.15,
+      "cut_sfx": "whoosh_clean",
+      "sfx": [
+        {
+          "name": "auughhh",
+          "at": 1.1,
+          "volume": 0.58,
+          "align": false
+        },
+        {
+          "name": "airhorn",
+          "at": 1.8,
+          "volume": 0.48
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.5,
+          "volume": 0.8
+        },
+        {
+          "name": "bruh",
+          "at": 3.5,
+          "volume": 0.66
+        }
+      ],
+      "file": "clips/dogs_v2/shiba_scream.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "5Ykf6nO9310",
+        "title": "Dramatic Shiba Inu Scream at Vet while Getting Nails Clipped",
+        "page_url": "https://www.youtube.com/watch?v=5Ykf6nO9310",
+        "uploader": "Pet On Tube",
+        "channel_id": "UCRUJowFWBnYEe4HT6cdp7hQ",
+        "view_count": 252487,
+        "upload_date": "20190311",
+        "note": "Repost of a Douyin/TikTok. Source watermark cropped.",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "focus_out_y": 0.56,
+      "punch_anchor_y": 0.64,
+      "punches": [
+        {
+          "at": 1.1,
+          "zoom": 1.05,
+          "shake": 0.45,
+          "hold": 0.12
+        },
+        {
+          "at": 3.5,
+          "zoom": 1.07,
+          "shake": 1.1,
+          "flash": 0.32,
+          "hold": 0.18
+        }
+      ],
+      "src_crop_shift": {
+        "at": 2.7,
+        "y": 20,
+        "ease": 0.35
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Learning to howl",
+      "emoji": "\ud83d\ude2d",
+      "duration": 5.5,
+      "src_start": 13.8,
+      "focus_x": 0.38,
+      "focus_y": 0.4,
+      "zoom": 1.18,
+      "punch_at": 4.7,
+      "punch_zoom": 1.13,
+      "punch_shake": 0.9,
+      "cut_sfx": "whoosh_clean",
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 0.5,
+          "volume": 0.58,
+          "align": false
+        },
+        {
+          "name": "wow",
+          "at": 2.2,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.7,
+          "volume": 0.74
+        },
+        {
+          "name": "laugh_meme",
+          "at": 4.7,
+          "volume": 0.5,
+          "align": false
+        }
+      ],
+      "file": "clips/dogs_v2/beagle_howl.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "PrAm5YVvXx8",
+        "title": "Beagle puppy learning to howl",
+        "page_url": "https://www.youtube.com/watch?v=PrAm5YVvXx8",
+        "uploader": "Mikael Cramer",
+        "channel_id": "UC0x5BzAyC-Tg_8qp0kCA58A",
+        "view_count": 19913489,
+        "upload_date": "20140310",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "punch_anchor_y": 0.52,
+      "punches": [
+        {
+          "at": 0.5,
+          "zoom": 1.05,
+          "shake": 0.3,
+          "hold": 0.12
+        },
+        {
+          "at": 4.7,
+          "zoom": 1.13,
+          "shake": 0.85,
+          "flash": 0.28,
+          "hold": 0.18
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "punchline": "Bath time",
+      "emoji": "\ud83d\ude24",
+      "duration": 6.0,
+      "src_start": 49.3,
+      "focus_x": 0.58,
+      "focus_y": 0.52,
+      "zoom": 1.04,
+      "punch_at": 0.8,
+      "punch_zoom": 1.1,
+      "punch_shake": 1.05,
+      "cut_sfx": "whoosh_clean",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 0.8,
+          "volume": 0.76
+        },
+        {
+          "name": "bruh",
+          "at": 0.8,
+          "volume": 0.7
+        },
+        {
+          "name": "short_boom",
+          "at": 1.75,
+          "volume": 0.62
+        },
+        {
+          "name": "goofy_laugh",
+          "at": 1.85,
+          "volume": 0.48,
+          "align": false
+        },
+        {
+          "name": "bruh",
+          "at": 4.95,
+          "volume": 0.58
+        }
+      ],
+      "file": "clips/dogs_v2/husky_tantrum.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "i82528KGDdo",
+        "title": "Siberian Husky temper tantrum",
+        "page_url": "https://www.youtube.com/watch?v=i82528KGDdo",
+        "uploader": "Zeus The Stubborn Husky",
+        "channel_id": "UC2DX6_xDPOh-SFP1-Zj_6kQ",
+        "view_count": 35736603,
+        "upload_date": "20160103",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "punch_anchor_y": 0.55,
+      "punches": [
+        {
+          "at": 0.8,
+          "zoom": 1.1,
+          "shake": 1.0,
+          "flash": 0.32,
+          "hold": 0.14
+        },
+        {
+          "at": 1.75,
+          "zoom": 1.08,
+          "shake": 0.8,
+          "hold": 0.14
+        },
+        {
+          "at": 4.95,
+          "zoom": 1.06,
+          "shake": 0.55,
+          "hold": 0.12
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "punchline": "He said NO",
+      "emoji": "\ud83d\udde3\ufe0f",
+      "duration": 3.35,
+      "src_start": 15.2,
+      "focus_x": 0.6,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 3.05,
+      "punch_zoom": 1.1,
+      "punch_shake": 1.0,
+      "freeze_end": 2.65,
+      "cut_sfx": "whoosh_clean",
+      "sfx": [
+        {
+          "name": "oh_no",
+          "at": 2.35,
+          "volume": 0.58,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.05,
+          "volume": 0.8
+        },
+        {
+          "name": "emotional_damage",
+          "at": 3.05,
+          "volume": 0.62,
+          "align": false
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "record_scratch",
+          "at": 3.35,
+          "volume": 0.74
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 3.35,
+          "volume": 0.62
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 3.4,
+          "volume": 0.5,
+          "align": false
+        },
+        {
+          "name": "short_boom",
+          "at": 3.8,
+          "volume": 0.6
+        },
+        {
+          "name": "airhorn",
+          "at": 4.4,
+          "volume": 0.46
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.4,
+          "volume": 0.64
+        }
+      ],
+      "file": "clips/dogs_v2/mishka_no.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "gRw-lfXy_tQ",
+        "title": "Mishka are you stupid? \"NOOOOOOOOOO!\" - Husky Dog Talking",
+        "page_url": "https://www.youtube.com/watch?v=gRw-lfXy_tQ",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 33082200,
+        "upload_date": "20100126",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "788x480"
+      },
+      "punch_anchor_y": 0.58,
+      "punches": [
+        {
+          "at": 3.05,
+          "zoom": 1.1,
+          "shake": 0.95,
+          "flash": 0.36,
+          "hold": 0.16
+        },
+        {
+          "at": 3.35,
+          "zoom": 1.16,
+          "shake": 1.15,
+          "flash": 0.55,
+          "hold": 0.2
+        },
+        {
+          "at": 4.4,
+          "zoom": 1.18,
+          "shake": 1.05,
+          "flash": 0.4,
+          "hold": 0.16
+        }
+      ],
+      "flash_at": [
+        {
+          "at": 5.7,
+          "amount": 0.4
+        }
+      ]
+    }
+  ],
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#dogs",
+    "#funny"
+  ]
+}

@@ -16,9 +16,11 @@ import {
 } from "../personal-growth-database";
 
 const sessionStoreName = personalGrowthStoreNames.jiuJitsuSessions;
+const maxPhotoDataUrlBytes = 1_500_000;
 
 function normalizeSession(session: JiuJitsuSession): JiuJitsuSession {
   const legacy = session as JiuJitsuSession & {
+    photoDataUrl?: string | null;
     reflection?: string;
     updatedAt?: string;
   };
@@ -26,6 +28,10 @@ function normalizeSession(session: JiuJitsuSession): JiuJitsuSession {
   return {
     ...session,
     notes: session.notes ?? "",
+    photoDataUrl:
+      typeof legacy.photoDataUrl === "string" && legacy.photoDataUrl.length > 0
+        ? legacy.photoDataUrl
+        : null,
     reflection: legacy.reflection ?? session.notes ?? "",
     updatedAt: legacy.updatedAt ?? session.createdAt,
   };
@@ -52,6 +58,13 @@ function validateSession(input: NewJiuJitsuSession) {
     Number.isNaN(Date.parse(input.occurredOn))
   ) {
     throw new Error("Review the session date, duration, and sparring rounds.");
+  }
+
+  if (
+    input.photoDataUrl !== null &&
+    input.photoDataUrl.length > maxPhotoDataUrlBytes
+  ) {
+    throw new Error("Photo is too large. Try a smaller image.");
   }
 }
 

@@ -1,0 +1,517 @@
+.workspace {
+  display: grid;
+  gap: 0.75rem;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: var(--schedule-pad-y, 1.5rem)
+    var(--schedule-pad-x, var(--content-pad, 1.5rem)) 1.5rem;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: var(--tracking-tight);
+  color: var(--ink-soft);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.hint,
+.empty {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.empty {
+  padding: 1.25rem 0.25rem;
+}
+
+.addPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 30px;
+  min-height: 30px;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.addPill > span {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem 1rem;
+  align-items: stretch;
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0 0;
+}
+
+.list[data-dragging="true"] {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.cardSlot {
+  width: min(100%, 14.5rem);
+  list-style: none;
+  touch-action: none;
+}
+
+.cardSlot[data-dragging="true"] {
+  opacity: 0.28;
+}
+
+.cardSlot[data-dragging="true"] .card {
+  box-shadow: none;
+  transform: rotate(0deg);
+}
+
+.dragGhost {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+  margin: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 18px 28px rgb(40 30 10 / 28%));
+  will-change: transform;
+}
+
+.dragGhost .card {
+  transform: rotate(-1.5deg) scale(1.04);
+}
+
+.dragHandleStatic {
+  position: absolute;
+  top: -0.35rem;
+  left: 50%;
+  z-index: 2;
+  width: 3.6rem;
+  height: 0.95rem;
+  border-radius: 0.12rem;
+  background: color-mix(in srgb, #f7f2df 78%, transparent);
+  box-shadow: 0 1px 2px rgb(40 30 10 / 12%);
+  transform: translateX(-50%) rotate(-1deg);
+  pointer-events: none;
+}
+
+.dragHandleStatic > span {
+  display: block;
+  width: 1.35rem;
+  height: 0.12rem;
+  margin: 0.4rem auto 0;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--sticky-ink) 28%, transparent);
+}
+
+.card {
+  --sticky-ink: #3f3a2f;
+  --sticky-paper: #f6e27a;
+  --sticky-tilt: -1deg;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  width: 100%;
+  min-height: 12.5rem;
+  padding: 1.35rem 1rem 0.9rem;
+  border: 0;
+  border-radius: 0.15rem;
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 28%) 0%, transparent 22%),
+    var(--sticky-paper);
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 35%) inset,
+    0 10px 22px rgb(40 30 10 / 12%),
+    0 2px 4px rgb(40 30 10 / 10%);
+  color: var(--sticky-ink);
+  transform: rotate(var(--sticky-tilt));
+  transition:
+    box-shadow 160ms var(--ease-ui),
+    opacity 160ms var(--ease-ui);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .list:not([data-dragging="true"]) .cardSlot .card:hover {
+    z-index: 1;
+    box-shadow:
+      0 1px 0 rgb(255 255 255 / 40%) inset,
+      0 16px 28px rgb(40 30 10 / 16%),
+      0 3px 6px rgb(40 30 10 / 12%);
+    transform: rotate(0deg) translateY(-2px);
+  }
+}
+
+.card[data-tone="butter"] {
+  --sticky-paper: #f6e27a;
+  --sticky-tilt: -1.4deg;
+}
+
+.card[data-tone="mint"] {
+  --sticky-paper: #b7e3c0;
+  --sticky-tilt: 1.1deg;
+}
+
+.card[data-tone="blush"] {
+  --sticky-paper: #f4b8c5;
+  --sticky-tilt: -0.8deg;
+}
+
+.card[data-tone="sky"] {
+  --sticky-paper: #a9d4f5;
+  --sticky-tilt: 1.5deg;
+}
+
+.card[data-tone="peach"] {
+  --sticky-paper: #f5c89a;
+  --sticky-tilt: -1.2deg;
+}
+
+.card[data-tone="lilac"] {
+  --sticky-paper: #d7c2f0;
+  --sticky-tilt: 0.9deg;
+}
+
+.dragHandle {
+  position: absolute;
+  top: -0.35rem;
+  left: 50%;
+  z-index: 2;
+  width: 3.6rem;
+  height: 0.95rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.12rem;
+  background: color-mix(in srgb, #f7f2df 78%, transparent);
+  box-shadow: 0 1px 2px rgb(40 30 10 / 12%);
+  cursor: grab;
+  transform: translateX(-50%) rotate(-1deg);
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.dragHandle > span {
+  display: block;
+  width: 1.35rem;
+  height: 0.12rem;
+  margin: 0.4rem auto 0;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--sticky-ink) 28%, transparent);
+}
+
+.cardOpen {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.85rem;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+}
+
+.body {
+  flex: 1 1 auto;
+  margin: 0;
+  color: var(--sticky-ink);
+  font-family:
+    "Segoe Print", "Comic Sans MS", "Bradley Hand", "Apple Chancery", cursive;
+  font-size: var(--text-base);
+  font-weight: 500;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.cardOpen time {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  border-top: 1px dashed color-mix(in srgb, var(--sticky-ink) 18%, transparent);
+  color: color-mix(in srgb, var(--sticky-ink) 68%, transparent);
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.swatch {
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+  border: 1px solid rgb(40 30 10 / 18%);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 25%);
+}
+
+.swatch[data-tone="butter"] {
+  background: #f6e27a;
+}
+
+.swatch[data-tone="mint"] {
+  background: #b7e3c0;
+}
+
+.swatch[data-tone="blush"] {
+  background: #f4b8c5;
+}
+
+.swatch[data-tone="sky"] {
+  background: #a9d4f5;
+}
+
+.swatch[data-tone="peach"] {
+  background: #f5c89a;
+}
+
+.swatch[data-tone="lilac"] {
+  background: #d7c2f0;
+}
+
+.swatch[data-active="true"] {
+  outline: 2px solid color-mix(in srgb, var(--sticky-ink) 55%, transparent);
+  outline-offset: 1px;
+}
+
+.primary,
+.ghost,
+.danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 0 0.75rem;
+  border-radius: var(--radius-lg);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+  height: 30px;
+  letter-spacing: var(--tracking-tight);
+}
+
+.primary {
+  border: 0;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 600;
+}
+
+.primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ghost,
+.danger {
+  border: 1px solid
+    color-mix(in srgb, var(--sticky-ink, var(--ink)) 16%, transparent);
+  background: rgb(255 255 255 / 28%);
+  color: color-mix(in srgb, var(--sticky-ink, var(--ink)) 78%, #000);
+}
+
+.danger {
+  border-color: color-mix(in srgb, var(--danger) 35%, transparent);
+  color: color-mix(in srgb, var(--danger) 75%, #7f1d1d);
+}
+
+.error {
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--text-sm);
+}
+
+.modalRoot {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: max(1rem, env(safe-area-inset-top))
+    max(1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom))
+    max(1rem, env(safe-area-inset-left));
+  pointer-events: none;
+}
+
+.modalBackdrop {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--overlay);
+  backdrop-filter: blur(8px) saturate(120%);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.modal {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 24rem);
+  display: grid;
+  gap: 0.85rem;
+  padding: 1rem;
+  border: 0;
+  border-radius: var(--radius-card);
+  background: var(--panel);
+  box-shadow: var(--shadow-panel);
+  color: var(--ink-soft);
+  pointer-events: auto;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.modalHeader span {
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+}
+
+.modalHeader h3 {
+  margin: 0.2rem 0 0;
+  font-size: var(--text-base);
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+  color: var(--ink);
+  line-height: 22px;
+}
+
+.modalClose {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: var(--icon);
+  font: inherit;
+  font-size: var(--text-lg);
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow-control);
+}
+
+.modalForm {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.modalField {
+  display: grid;
+  gap: 0.35rem;
+  color: var(--ink-muted);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+}
+
+.modalField textarea {
+  width: 100%;
+  min-height: 6rem;
+  padding: 0.6rem 0.75rem;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.45;
+  text-align: left;
+  text-transform: none;
+  resize: vertical;
+  box-shadow: var(--shadow-control);
+}
+
+.modalField textarea::placeholder {
+  color: var(--ink-muted);
+}
+
+.modalField .swatches {
+  text-transform: none;
+}
+
+.modalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.modalFooterEnd {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.modalFooter .ghost {
+  border: 0;
+  background: var(--panel);
+  color: var(--ink-muted);
+  font-weight: 500;
+  box-shadow: var(--shadow-control);
+}
+
+.modalFooter .danger {
+  border: 0;
+  background: color-mix(in srgb, var(--danger) 12%, var(--panel));
+  color: var(--danger);
+  font-weight: 500;
+}
+
+html[data-theme="dark"] .card {
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 18%) inset,
+    0 12px 26px rgb(0 0 0 / 28%),
+    0 2px 5px rgb(0 0 0 / 22%);
+}
+
+@media (max-width: 40rem) {
+  .cardSlot {
+    width: min(100%, 12.5rem);
+  }
+}

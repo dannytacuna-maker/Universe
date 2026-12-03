@@ -1,0 +1,181 @@
+{
+  "id": "gta6_physics_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Craziest GTA 6 Physics",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Craziest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "Physics",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Craziest GTA 6 Physics",
+  "youtube_description": "Ranking Craziest GTA 6 Physics\n\nClips are from player gameplay and streamers only. No official trailers or leaks.\n\nSources:\n5. WIZARD SPONGE - https://www.youtube.com/watch?v=rMj1NZUJOYM\n4. GamingTV - https://www.youtube.com/watch?v=VenBkZSTaKo\n3. Maoui Gaming - https://www.youtube.com/watch?v=jq5wVWM7oZ8\n2. Hangarr57 - https://www.youtube.com/watch?v=NajCv8dWaZM\n\n#GTA6 #GTA6Physics #GTA6Funny #PeakShorts #shorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6Physics",
+    "#GTA6Funny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "gotchu",
+      "emoji": "\ud83d\ude9c",
+      "file": "clips/gta6_physics_aura_v1/excavator.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.58,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "rMj1NZUJOYM",
+        "title": "GTA 6: Destroying a Car With an Excavator",
+        "page_url": "https://www.youtube.com/watch?v=rMj1NZUJOYM",
+        "uploader": "WIZARD SPONGE",
+        "channel_id": "UCbxu-msMMEZqygtGG6ar_zQ",
+        "view_count": 163725,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Excavator arm lines up, then lifts a car. Window 15.00-21.70. Clean 1080p, no editor captions."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "nice landing",
+      "emoji": "\ud83e\ude82",
+      "file": "clips/gta6_physics_aura_v1/parachute.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "VenBkZSTaKo",
+        "title": "GTA 6 Lucia Water Ragdolls Physics Compilation (Fails & Funny Moments)",
+        "page_url": "https://www.youtube.com/watch?v=VenBkZSTaKo",
+        "uploader": "GamingTV",
+        "channel_id": "UC5wCI_4qpaXit8zWxP1rX7w",
+        "view_count": 21259,
+        "upload_date": "20261121",
+        "resolution": "1920x1080",
+        "notes": "Parachute already open, almost lands on a boat, then the water. Window 22.00-28.70. One moment from this upload. Clean 1080p."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "send it",
+      "emoji": "\ud83d\udca5",
+      "file": "clips/gta6_physics_aura_v1/bridge_flip.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.52,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "jq5wVWM7oZ8",
+        "title": "GTA 6 Ragdolls/Parkour/Physics Compilation ep.1",
+        "page_url": "https://www.youtube.com/watch?v=jq5wVWM7oZ8",
+        "uploader": "Maoui Gaming",
+        "channel_id": "UCjWSJX_r7mAvHRltwrTOdnQ",
+        "view_count": 31641,
+        "upload_date": "20261119",
+        "resolution": "1920x1080",
+        "notes": "Car on the causeway, crash and flip. Window 25.00-31.70. One moment from this upload. Clean 1080p."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "off the map",
+      "emoji": "\ud83d\udc80",
+      "file": "clips/gta6_physics_aura_v1/map_edge.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "NajCv8dWaZM",
+        "title": "What happens if you get to the edge of the map in GTA 6?",
+        "page_url": "https://www.youtube.com/watch?v=NajCv8dWaZM",
+        "uploader": "Hangarr57",
+        "channel_id": "UCztDGYkCxMMsaeCnaC6B0Ng",
+        "view_count": 5456,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Swimming past the world edge into the void. Window 24.50-31.20, cut before Wasted. Clean 1080p."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 58.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.0,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "seals_loud_v1",
+  "title": "Ranking the Top 5 Loudest Seal Moments",
+  "title_emoji": "🦭",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Loudest ",
+        "color": "white"
+      },
+      {
+        "text": "Seal",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Loudest Seal Moments",
+  "youtube_description": "Ranking the Top 5 Loudest Seal Moments\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#seals",
+    "#animals",
+    "#funny",
+    "#scream"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Oh no face",
+      "emoji": "😱",
+      "file": "clips/seals/harp_oh_no.mp4",
+      "src_start": 0.3,
+      "duration": 6.2,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 3.5,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "FAfeJmlwWnE",
+        "title": "Whitty Bitty Harp Seal slipping off the ice saying, \"Oh no.\"",
+        "page_url": "https://www.youtube.com/watch?v=FAfeJmlwWnE",
+        "uploader": "Dagger Seven Four",
+        "channel_id": "UCGPSqtpirLzugNP3SDJ81Sw",
+        "view_count": 1132186,
+        "upload_date": "20100416",
+        "resolution": "320x240"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Screams like a man",
+      "emoji": "📣",
+      "file": "clips/seals/screaming_like_man.mp4",
+      "src_start": 10.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 6.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "B-yUKS3O66A",
+        "title": "Seal Screaming like a Man",
+        "page_url": "https://www.youtube.com/watch?v=B-yUKS3O66A",
+        "uploader": "Sara Fahey",
+        "channel_id": "UCMXKxIyy6YLDdprwhlLcavQ",
+        "view_count": 2869741,
+        "upload_date": "20100219",
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Rolls down the hill",
+      "emoji": "🎢",
+      "file": "clips/seals/rolls_hill.mp4",
+      "src_start": 18.0,
+      "duration": 9.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "metal_pipe",
+          "at": 7.5,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "eQwBAfJXz7Y",
+        "title": "Elephant Seal Rolls Down Hill",
+        "page_url": "https://www.youtube.com/watch?v=eQwBAfJXz7Y",
+        "uploader": "The Pet Collective Too",
+        "channel_id": "UCYZKDmmS5NNIaiD6hlNWh7Q",
+        "view_count": 7962813,
+        "upload_date": "20170105",
+        "resolution": "640x480"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Full beach roar",
+      "emoji": "💥",
+      "file": "clips/seals/screaming_ousland.mp4",
+      "src_start": 8.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 8.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "XqUO2L_UKEU",
+        "title": "Screaming seal",
+        "page_url": "https://www.youtube.com/watch?v=XqUO2L_UKEU",
+        "uploader": "Ousland Polar Explorations",
+        "channel_id": "UCRL_pSSRAiuuP6GZI4EdY9Q",
+        "view_count": 5072321,
+        "upload_date": "20130521",
+        "resolution": "854x480"
+      }
+    }
+  ]
+}

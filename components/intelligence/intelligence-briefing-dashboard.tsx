@@ -72,11 +72,10 @@ function ReadyBriefing({
   return (
     <div className={styles.content}>
       <section
-        aria-labelledby="observatory-brief-overview"
-        className={styles.overview}
+        aria-labelledby="observatory-brief-lead"
+        className={styles.lead}
       >
-        <span>Situation overview</span>
-        <h2 id="observatory-brief-overview">{briefing.title}</h2>
+        <h2 id="observatory-brief-lead">{briefing.title}</h2>
         <p>{briefing.overview}</p>
       </section>
 
@@ -88,11 +87,9 @@ function ReadyBriefing({
           <div className={styles.sectionHeading}>
             <div>
               <span>Economic pulse</span>
-              <h2 id="observatory-economic-pulse">
-                Signals, not a trading terminal
-              </h2>
+              <h2 id="observatory-economic-pulse">Current signals</h2>
             </div>
-            <small>{pulse.length} current observations</small>
+            <small>{pulse.length} observations</small>
           </div>
           <ul className={styles.pulseGrid}>
             {pulse.map((observation) => (
@@ -151,7 +148,9 @@ function ReadyBriefing({
                 </div>
                 <div className={styles.itemBody}>
                   <div className={styles.itemMeta}>
-                    <span>{categoryLabels[item.category]}</span>
+                    <span className={styles.categoryChip}>
+                      {categoryLabels[item.category]}
+                    </span>
                     <time dateTime={item.publishedAtIso}>
                       {item.publishedAtLabel}
                     </time>
@@ -216,16 +215,14 @@ function SourceFeedBriefing({
     <div className={styles.content}>
       <section
         aria-labelledby="observatory-source-feed"
-        className={styles.overview}
+        className={styles.lead}
       >
-        <span>Source watch</span>
         <h2 id="observatory-source-feed">
           Verified developments awaiting analysis
         </h2>
         <p>
-          These headlines arrive directly from monitored publishers and public
-          institutions. They remain available when the daily analysis layer is
-          temporarily unavailable.
+          Headlines from monitored publishers and institutions — available when
+          the daily analysis layer is temporarily offline.
         </p>
       </section>
 
@@ -288,7 +285,9 @@ function SourceFeedBriefing({
               </span>
               <article>
                 <div>
-                  <span>{topicLabels[item.topic]}</span>
+                  <span className={styles.categoryChip}>
+                    {topicLabels[item.topic]}
+                  </span>
                   <time dateTime={item.publishedAt ?? undefined}>
                     {publicationLabel(item.publishedAt)}
                   </time>

@@ -180,7 +180,7 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Finanzas Internacionales",
-    status: "active",
+    status: "future",
   },
   {
     displayName: "Innovation Management",
@@ -193,7 +193,7 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Gestión de la Innovación",
-    status: "active",
+    status: "future",
   },
   {
     displayName: "Project Management",
@@ -206,7 +206,7 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Gestión de Proyectos",
-    status: "active",
+    status: "future",
   },
   {
     displayName: "Intl. Negotiation & Diplomacy",
@@ -219,7 +219,7 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Negociación Internacional y Diplomacia",
-    status: "active",
+    status: "future",
   },
   {
     displayName: "External Internship I",
@@ -232,7 +232,7 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Prácticas Externas I",
-    status: "active",
+    status: "future",
   },
   {
     displayName: "External Internship II",
@@ -245,7 +245,7 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Prácticas Externas II",
-    status: "active",
+    status: "future",
   },
   {
     displayName: "Final Project",
@@ -258,8 +258,13 @@ export const universityCourseSystems = [
     },
     schedule: [],
     sourceName: "Trabajo Fin de Grado Negocios Internacionales",
-    status: "active",
+    status: "future",
   },
 ] as const satisfies readonly CourseSystemDefinition[];
+
+/** Courses that appear on the Home calendar timetable — current semester only. */
+export const currentUniversityCourseSystems = universityCourseSystems.filter(
+  (course) => course.status === "active" && course.schedule.length > 0,
+);
 
 export const logisticsCourseSystem = universityCourseSystems[0];

@@ -7,7 +7,7 @@ import {
 } from "./university-record-format";
 import type { UniversityOperationsSummary } from "./university-operations-summary";
 import styles from "./university-operations-dashboard.module.css";
-import { universityCourseSystems } from "./university-course-systems";
+import { listUniversityCourses } from "./university-course-catalog";
 
 type UniversityDeadlineOverviewProps = Readonly<{
   onSelectCourse: (courseId: UniversityCourseId) => void;
@@ -32,7 +32,7 @@ export function UniversityDeadlineOverview({
   return (
     <ol className={styles.deadlineList}>
       {visibleDeadlines.map(({ assignment, daysFromNow, urgency }) => {
-        const course = universityCourseSystems.find(
+        const course = listUniversityCourses().find(
           (candidate) => candidate.id === assignment.courseId,
         );
 

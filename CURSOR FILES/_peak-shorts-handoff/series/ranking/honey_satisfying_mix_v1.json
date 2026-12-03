@@ -1,0 +1,289 @@
+{
+  "style": "mix_v1",
+  "bait_mode": false,
+  "ranks": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": [
+    15.0,
+    25.0
+  ],
+  "hard_max_duration": 25.5,
+  "full_bleed": true,
+  "header_style": "mix_v1",
+  "header_height": 220,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "(the last one is so smooth)",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "frame_mode": "cover",
+  "id": "honey_satisfying_mix_v1",
+  "title": "Ranking the Top 5 Satisfying Honey Cuts",
+  "title_emoji": "\ud83c\udf6f",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "white"
+      }
+    ],
+    [
+      {
+        "text": "Satisfying ",
+        "color": "yellow"
+      },
+      {
+        "text": "Honey Cuts",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Satisfying Honey Cuts",
+  "youtube_description": "Ranking the Top 5 Satisfying Honey Cuts\n\nWe counted down from #5 to #1.",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#honey",
+    "#satisfying",
+    "#honeycomb"
+  ],
+  "pinned_comment": "Which clip was your #1?",
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Knife through the comb",
+      "emoji": "\ud83d\udd2a",
+      "file": "clips/asmr_honey/hanse_cut.mp4",
+      "src_start": 300.0,
+      "duration": 3.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 1.8,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Clean",
+        "cut"
+      ],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "mXL_rCeKisI",
+        "title": "\ubc8c\uafc0\uc9d1 \uc790\ub974\ub294 \uc18c\ub9ac 2 : \ub178\ud1a0\ud0b9 ASMR | \ud55c\uc138",
+        "page_url": "https://www.youtube.com/watch?v=mXL_rCeKisI",
+        "uploader": "\ud55c\uc138 HANSE",
+        "channel_id": "UCZTavrg2A43lQMWxiK3yu7g",
+        "view_count": 2777036,
+        "upload_date": "20180214",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 700,
+        "y": 1050,
+        "angle": -25,
+        "at": 1.7
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Wax cap peel",
+      "emoji": "\u2728",
+      "file": "clips/asmr_honey/daddykirbs.mp4",
+      "src_start": 68.0,
+      "duration": 3.5,
+      "focus_x": 0.55,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Wax",
+        "peel"
+      ],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "uN6emX8h_bo",
+        "title": "ASMR HONEY - Cutting Honeycomb",
+        "page_url": "https://www.youtube.com/watch?v=uN6emX8h_bo",
+        "uploader": "Daddykirbs Farm",
+        "channel_id": "UCvUB-bMljxXChk3DCvlxr9g",
+        "view_count": 41622,
+        "upload_date": "20200401",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 760,
+        "y": 1000,
+        "angle": -20,
+        "at": 1.9
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Honey knife drip",
+      "emoji": "\ud83c\udf6f",
+      "file": "clips/asmr_honey/comb_cut_jp.mp4",
+      "src_start": 188.0,
+      "duration": 3.6,
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Slow",
+        "drip"
+      ],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "lSff-WyC1PU",
+        "title": "\u3010ASMR\u3011 Comb Honey Cutting Sounds \u5de3\u871c\u3092\u5207\u308b\u97f3\u3010\u97f3\u30d5\u30a7\u30c1\u3011",
+        "page_url": "https://www.youtube.com/watch?v=lSff-WyC1PU",
+        "uploader": "One-Co Soba Noodles",
+        "channel_id": "UC_SescfJ3NPoiFkYbnKnoqQ",
+        "view_count": 3671082,
+        "upload_date": "20180922",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 700,
+        "y": 1020,
+        "angle": -22,
+        "at": 1.9
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Fork uncapping",
+      "emoji": "\ud83c\udf74",
+      "file": "clips/asmr_honey/honeycomb_uncap.mp4",
+      "src_start": 270.0,
+      "duration": 3.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Fork",
+        "pass"
+      ],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "sEmYadc5lFY",
+        "title": "MOST AMAZING HONEYCOMB UNCAPPING/Oddly Satisfying ASMR",
+        "page_url": "https://www.youtube.com/watch?v=sEmYadc5lFY",
+        "uploader": "Mimi's Locker Slimes",
+        "channel_id": "UCD0sxEPtF2ArSP8S58qRb2Q",
+        "view_count": 6239595,
+        "upload_date": "20190113",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 680,
+        "y": 1100,
+        "angle": -15,
+        "at": 1.9
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Golden pour",
+      "emoji": "\ud83e\udd47",
+      "file": "clips/asmr_honey/harvest_72lb.mp4",
+      "src_start": 780.0,
+      "duration": 3.6,
+      "focus_x": 0.55,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 1.3,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Golden",
+        "pour"
+      ],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Lx6dhaNz88U",
+        "title": "Harvesting 72 Pounds of Pure Honey",
+        "page_url": "https://www.youtube.com/watch?v=Lx6dhaNz88U",
+        "uploader": "Fall Line Ridge",
+        "channel_id": "UCv0y0IGVyPTV95qoi9CPa9Q",
+        "view_count": 1835415,
+        "upload_date": "20230518",
+        "resolution": "640x360"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 720,
+        "y": 980,
+        "angle": -28,
+        "at": 1.2
+      }
+    }
+  ]
+}

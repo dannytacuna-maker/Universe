@@ -10,6 +10,7 @@ import type {
   NewUniversityNote,
   UniversityAssignmentUpdate,
   UniversityData,
+  UniversityNoteUpdate,
 } from "./university-record";
 import {
   deleteUniversityAssignment,
@@ -21,6 +22,7 @@ import {
   saveUniversityGrade,
   saveUniversityNote,
   updateUniversityAssignment,
+  updateUniversityNote,
 } from "./university-repository";
 
 const emptyData: UniversityData = { assignments: [], grades: [], notes: [] };
@@ -34,6 +36,8 @@ export function useUniversityRecords() {
   useEffect(() => {
     let isCurrent = true;
     const load = () =>
+      // Canvas cleanup only removes ids that start with "canvas-".
+      // Demo work seeds are NOT run here — they overwrite/churn real accounts.
       ensureUniversityCanvasSeed()
         .catch(() => listUniversityData())
         .then((stored) => {
@@ -116,6 +120,15 @@ export function useUniversityRecords() {
   const addNote = useCallback(async (input: NewUniversityNote) => {
     const note = await saveUniversityNote(input);
     setData((current) => ({ ...current, notes: [note, ...current.notes] }));
+    return note;
+  }, []);
+
+  const editNote = useCallback(async (input: UniversityNoteUpdate) => {
+    const note = await updateUniversityNote(input);
+    setData((current) => ({
+      ...current,
+      notes: current.notes.map((item) => (item.id === note.id ? note : item)),
+    }));
   }, []);
 
   const removeNote = useCallback(async (id: string) => {
@@ -153,6 +166,7 @@ export function useUniversityRecords() {
     addGrade,
     addNote,
     editAssignment,
+    editNote,
     isLoading,
     removeAssignment,
     removeGrade,

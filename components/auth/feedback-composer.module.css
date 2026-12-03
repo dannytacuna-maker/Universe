@@ -1,0 +1,185 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 270;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: color-mix(in oklab, var(--ink) 42%, transparent);
+  cursor: pointer;
+}
+
+.panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.75rem;
+  width: min(28rem, 100%);
+  padding: 1rem 1.05rem 1.1rem;
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: var(--ink-soft);
+  box-shadow: var(--shadow-panel, 0 18px 50px color-mix(in oklab, black 28%, transparent));
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.header span {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-label);
+}
+
+.header h2 {
+  margin: 0.15rem 0 0;
+  color: var(--ink);
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.header button {
+  min-height: 2rem;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--muted);
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.header button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.field {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.field span {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.55rem 0.65rem;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--muted);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--text-sm);
+  resize: vertical;
+}
+
+.submitRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.15rem;
+}
+
+/* Loading > Success (DesignBookmark) — shrink → spinner → green Sent. */
+.successButton {
+  position: relative;
+  display: block;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #8b7cff 0%, #5b4dff 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 10px 24px rgba(91, 77, 255, 0.28);
+}
+
+.successButton:disabled {
+  cursor: progress;
+}
+
+.successButton[data-phase="success"] {
+  cursor: default;
+}
+
+.submitLabel,
+.submitDone {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.submitDone {
+  color: #04140a;
+}
+
+.submitDone svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.submitSpin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: -0.675rem 0 0 -0.675rem;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgba(255, 255, 255, 0) 0 10%,
+    #fff 85%,
+    rgba(255, 255, 255, 0) 85%
+  );
+  -webkit-mask: radial-gradient(circle closest-side, transparent 68%, #000 72%);
+  mask: radial-gradient(circle closest-side, transparent 68%, #000 72%);
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .successButton:hover:not(:disabled) {
+    filter: brightness(1.06);
+  }
+}
+
+.error {
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--text-sm);
+}

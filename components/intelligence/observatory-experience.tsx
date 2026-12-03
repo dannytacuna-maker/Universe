@@ -1,19 +1,21 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import {
-  MissionWorkspace,
+  NimbusWorkspace,
   useArrivalWorkspace,
-} from "@/components/ui/mission-workspace";
+} from "@/components/ui/nimbus-workspace";
 import type { IntelligenceBriefing } from "@/lib/intelligence/contracts";
 import type { WeeklyIntelligenceBriefing } from "@/lib/intelligence/weekly-briefing";
 
+import { DylanPageRail } from "./dylan-page-rail";
 import type { IntelligenceBriefingDashboardState } from "./intelligence-briefing";
 import {
   deriveBriefingEdition,
   IntelligenceBriefingDashboard,
 } from "./intelligence-briefing-dashboard";
+import styles from "./observatory-experience.module.css";
 
 function briefingStatusLabel(state: IntelligenceBriefingDashboardState) {
   switch (state.status) {
@@ -32,80 +34,95 @@ function briefingStatusLabel(state: IntelligenceBriefingDashboardState) {
   }
 }
 
+function applyLatestPayload(
+  payload: unknown,
+  responseOk: boolean,
+  responseStatus: number,
+): IntelligenceBriefingDashboardState {
+  if (
+    (responseOk || responseStatus === 404) &&
+    typeof payload === "object" &&
+    payload !== null &&
+    "briefing" in payload
+  ) {
+    const candidate = payload as Readonly<{
+      briefing: IntelligenceBriefing | WeeklyIntelligenceBriefing | null;
+      kind?: unknown;
+    }>;
+
+    if (candidate.kind === "daily" || candidate.kind === "weekly") {
+      return {
+        briefing: candidate.briefing as WeeklyIntelligenceBriefing,
+        status: "ready",
+      };
+    }
+
+    return {
+      briefing: candidate.briefing as IntelligenceBriefing | null,
+      status: "source-ready",
+    };
+  }
+
+  const message =
+    typeof payload === "object" &&
+    payload !== null &&
+    "error" in payload &&
+    typeof (payload as Readonly<{ error?: unknown }>).error === "string"
+      ? (payload as Readonly<{ error: string }>).error
+      : "The daily intelligence briefing could not be reached.";
+
+  return { message, status: "error" };
+}
+
 type ObservatoryExperienceProps = Readonly<{
+  canCompile?: boolean;
   isVisible: boolean;
   onBriefingSeen?: (briefingId: string) => void;
 }>;
 
 export function ObservatoryExperience({
+  canCompile = false,
   isVisible,
   onBriefingSeen,
 }: ObservatoryExperienceProps) {
   const [state, setState] = useState<IntelligenceBriefingDashboardState>({
     status: "loading",
   });
+  const [isCompiling, setIsCompiling] = useState(false);
   const markedBriefingId = useRef<string | null>(null);
   const [isOpen, setIsOpen] = useArrivalWorkspace(isVisible);
+  const [reloadToken, setReloadToken] = useState(0);
+
+  const loadLatest = useCallback(async (signal?: AbortSignal) => {
+    setState({ status: "loading" });
+
+    try {
+      const response = await fetch("/api/intelligence/latest", {
+        cache: "no-store",
+        signal,
+      });
+      const payload: unknown = await response.json().catch(() => null);
+      if (signal?.aborted) return;
+      setState(applyLatestPayload(payload, response.ok, response.status));
+    } catch (error: unknown) {
+      if (signal?.aborted) return;
+      setState({
+        message:
+          error instanceof Error
+            ? error.message
+            : "The daily intelligence briefing could not be reached.",
+        status: "error",
+      });
+    }
+  }, []);
 
   useEffect(() => {
     if (!isVisible) return;
 
     const controller = new AbortController();
-
-    void fetch("/api/intelligence/latest", {
-      cache: "no-store",
-      signal: controller.signal,
-    })
-      .then(async (response) => {
-        const payload: unknown = await response.json().catch(() => null);
-
-        if (
-          (response.ok || response.status === 404) &&
-          typeof payload === "object" &&
-          payload !== null &&
-          "briefing" in payload
-        ) {
-          const candidate = payload as Readonly<{
-            briefing: IntelligenceBriefing | WeeklyIntelligenceBriefing | null;
-            kind?: unknown;
-          }>;
-
-          if (candidate.kind === "daily" || candidate.kind === "weekly") {
-            setState({
-              briefing: candidate.briefing as WeeklyIntelligenceBriefing,
-              status: "ready",
-            });
-          } else {
-            setState({
-              briefing: candidate.briefing as IntelligenceBriefing | null,
-              status: "source-ready",
-            });
-          }
-          return;
-        }
-
-        const message =
-          typeof payload === "object" &&
-          payload !== null &&
-          "error" in payload &&
-          typeof (payload as Readonly<{ error?: unknown }>).error === "string"
-            ? (payload as Readonly<{ error: string }>).error
-            : "The daily intelligence briefing could not be reached.";
-        setState({ message, status: "error" });
-      })
-      .catch((error: unknown) => {
-        if (controller.signal.aborted) return;
-        setState({
-          message:
-            error instanceof Error
-              ? error.message
-              : "The daily intelligence briefing could not be reached.",
-          status: "error",
-        });
-      });
-
+    void loadLatest(controller.signal);
     return () => controller.abort();
-  }, [isVisible]);
+  }, [isVisible, loadLatest, reloadToken]);
 
   useEffect(() => {
     if (!isVisible || onBriefingSeen === undefined) {
@@ -122,16 +139,64 @@ export function ObservatoryExperience({
     }
   }, [isVisible, onBriefingSeen, state]);
 
+  const compileEdition = useCallback(async () => {
+    if (isCompiling) return;
+    setIsCompiling(true);
+
+    try {
+      const response = await fetch("/api/intelligence/refresh", {
+        cache: "no-store",
+        method: "POST",
+      });
+      const payload: unknown = await response.json().catch(() => null);
+
+      if (!response.ok) {
+        const message =
+          typeof payload === "object" &&
+          payload !== null &&
+          "error" in payload &&
+          typeof (payload as Readonly<{ error?: unknown }>).error === "string"
+            ? (payload as Readonly<{ error: string }>).error
+            : "Edition compile failed.";
+        setState({ message, status: "error" });
+        return;
+      }
+
+      setReloadToken((token) => token + 1);
+    } catch (error: unknown) {
+      setState({
+        message:
+          error instanceof Error ? error.message : "Edition compile failed.",
+        status: "error",
+      });
+    } finally {
+      setIsCompiling(false);
+    }
+  }, [isCompiling]);
+
   if (!isVisible) return null;
 
   const edition = deriveBriefingEdition(state);
 
   return (
-    <MissionWorkspace
-      accent="222 176 112"
+    <NimbusWorkspace
+      actions={
+        canCompile ? (
+          <button
+            className={styles.compileButton}
+            disabled={isCompiling || state.status === "loading"}
+            onClick={() => {
+              void compileEdition();
+            }}
+            type="button"
+          >
+            {isCompiling ? "Compiling…" : "Compile edition"}
+          </button>
+        ) : undefined
+      }
       description="A concise daily view of the world developments most worth understanding."
       eyebrow="Global intelligence station"
-      isBusy={state.status === "loading"}
+      isBusy={state.status === "loading" || isCompiling}
       isOpen={isOpen}
       launcherLabel="Brief"
       metrics={
@@ -170,11 +235,14 @@ export function ObservatoryExperience({
       }
       onOpenChange={setIsOpen}
       placement="center"
-      status={briefingStatusLabel(state)}
+      status={
+        isCompiling ? "Compiling today's edition" : briefingStatusLabel(state)
+      }
       surfaceId="observatory"
       title="The Observatory"
     >
       <IntelligenceBriefingDashboard state={state} />
-    </MissionWorkspace>
+      <DylanPageRail isVisible={isVisible} />
+    </NimbusWorkspace>
   );
 }

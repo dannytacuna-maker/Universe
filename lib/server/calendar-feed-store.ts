@@ -10,7 +10,7 @@ let schemaPromise: Promise<void> | null = null;
 function getDatabase() {
   const databaseUrl = process.env.DATABASE_URL;
   if (!databaseUrl) {
-    throw new Error("Mission Control cloud storage is not configured.");
+    throw new Error("Nimbus cloud storage is not configured.");
   }
 
   databaseClient ??= neon(databaseUrl);
@@ -42,10 +42,11 @@ export function getEnvCalendarIcsUrl() {
 }
 
 export async function getStoredCalendarIcsUrl(ownerId: string) {
-  const fromEnv = getEnvCalendarIcsUrl();
-  if (fromEnv) return fromEnv;
-
-  if (!isCalendarFeedStoreConfigured()) return null;
+  // Per-owner only. Never hand the env ICS URL to arbitrary accounts —
+  // that leaked one user’s timetable into every session that hit this path.
+  if (!isCalendarFeedStoreConfigured()) {
+    return null;
+  }
 
   await ensureSchema();
   const sql = getDatabase();
@@ -54,9 +55,19 @@ export async function getStoredCalendarIcsUrl(ownerId: string) {
     FROM mission_calendar_feeds
     WHERE owner_id = ${ownerId}
     LIMIT 1
-  `) as CalendarFeedRow[];
+  `) as unknown as CalendarFeedRow[];
 
   return rows[0]?.ics_url ?? null;
+}
+
+export async function deleteStoredCalendarIcsUrl(ownerId: string) {
+  if (!isCalendarFeedStoreConfigured()) return;
+  await ensureSchema();
+  const sql = getDatabase();
+  await sql`
+    DELETE FROM mission_calendar_feeds
+    WHERE owner_id = ${ownerId}
+  `;
 }
 
 export function isValidGoogleCalendarIcsUrl(value: string) {
@@ -72,11 +83,32 @@ export function isValidGoogleCalendarIcsUrl(value: string) {
   }
 }
 
+/** Google secret iCal, Apple iCloud public/subscribe, or generic https .ics feed. */
+export function isValidCalendarSubscribeUrl(value: string) {
+  const normalized = value.trim();
+  if (isValidGoogleCalendarIcsUrl(normalized)) return true;
+  try {
+    const url = new URL(normalized);
+    if (url.protocol !== "https:") return false;
+    const host = url.hostname.toLowerCase();
+    const path = url.pathname.toLowerCase();
+    if (host === "calendars.icloud.com" || host.endsWith(".icloud.com")) {
+      return true;
+    }
+    if (path.endsWith(".ics") || path.includes("/ical/") || path.includes("/calendar/")) {
+      return true;
+    }
+    return url.searchParams.has("cid") || host.includes("calendar");
+  } catch {
+    return false;
+  }
+}
+
 export async function saveCalendarIcsUrl(ownerId: string, icsUrl: string) {
   const normalized = icsUrl.trim();
-  if (!isValidGoogleCalendarIcsUrl(normalized)) {
+  if (!isValidCalendarSubscribeUrl(normalized)) {
     throw new Error(
-      "Paste the Google Calendar secret iCal URL (…/private-…/basic.ics).",
+      "Paste a Google secret iCal URL or an Apple/public calendar subscribe link (https…).",
     );
   }
 

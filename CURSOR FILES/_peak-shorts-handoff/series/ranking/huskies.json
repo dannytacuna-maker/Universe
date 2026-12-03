@@ -1,0 +1,350 @@
+{
+  "id": "huskies",
+  "title": "Ranking Funniest Talking Huskies",
+  "youtube_title": "Ranking Funniest Talking Huskies #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Talking",
+        "color": "cyan"
+      },
+      {
+        "text": " Huskies",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#husky",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Puppy love",
+      "emoji": "🥹",
+      "duration": 11.0,
+      "src_start": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.58,
+      "zoom": 1.0,
+      "punch_at": 3.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 3.05,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.9,
+          "volume": 0.72
+        },
+        {
+          "name": "laugh_meme",
+          "at": 4.05,
+          "volume": 0.46,
+          "align": false
+        },
+        {
+          "name": "anime_wow",
+          "at": 5.8,
+          "volume": 0.52,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies/puppy_iloveyou.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "N_Qqs0Qw5CE",
+        "title": "Husky Puppy Talking saying \"I love you\"",
+        "page_url": "https://www.youtube.com/watch?v=N_Qqs0Qw5CE",
+        "uploader": "sayerb123",
+        "channel_id": "UCq2-oG_e7dlQskw88S53PkA",
+        "view_count": 7551246,
+        "upload_date": "20091213",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "Awoooo",
+      "emoji": "🐺",
+      "duration": 11.0,
+      "src_start": 0.7,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 4.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.4,
+      "sfx": [
+        {
+          "name": "auughhh",
+          "at": 2.95,
+          "volume": 0.5,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.0,
+          "volume": 0.74
+        },
+        {
+          "name": "wow",
+          "at": 4.05,
+          "volume": 0.5,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies/awoooo.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "YNaMdnDP0Z8",
+        "title": "Awoooo",
+        "page_url": "https://www.youtube.com/watch?v=YNaMdnDP0Z8",
+        "uploader": "VarietyWes",
+        "channel_id": "UC5mF3KqK3U3xm80oFxs9DyQ",
+        "view_count": 7561040,
+        "upload_date": "20210910",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "I want a walk",
+      "emoji": "🚶",
+      "duration": 11.0,
+      "src_start": 3.5,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 3.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.42,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 2.9,
+          "volume": 0.55,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.9,
+          "volume": 0.74
+        },
+        {
+          "name": "bruh",
+          "at": 3.9,
+          "volume": 0.62
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies/want_a_walk.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "Ki13JIVwMdk",
+        "title": "Mishka says \"I want a walk\" - Dog Talking",
+        "page_url": "https://www.youtube.com/watch?v=Ki13JIVwMdk",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 4550631,
+        "upload_date": "20100409",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Not the kennel",
+      "emoji": "🚫",
+      "duration": 11.0,
+      "src_start": 33.3,
+      "focus_x": 0.38,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 3.75,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "oh_no",
+          "at": 3.05,
+          "volume": 0.55,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.75,
+          "volume": 0.76
+        },
+        {
+          "name": "bruh",
+          "at": 3.75,
+          "volume": 0.66
+        },
+        {
+          "name": "goofy_laugh",
+          "at": 3.95,
+          "volume": 0.46,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies/blaze_kennel.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "hCRDskZrUMU",
+        "title": "Blaze Loves His Kennel (ORIGINAL) Husky Says No to Kennel - Funny",
+        "page_url": "https://www.youtube.com/watch?v=hCRDskZrUMU",
+        "uploader": "John Ventresco",
+        "channel_id": "UCM_FHvqIuFMAhoj4DsonEbQ",
+        "view_count": 21215327,
+        "upload_date": "20140105",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "I love you",
+      "emoji": "😍",
+      "duration": 11.0,
+      "src_start": 30.7,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 3.8,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "freeze_end": 2.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.95,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.8,
+          "volume": 0.78
+        },
+        {
+          "name": "rizz",
+          "at": 3.8,
+          "volume": 0.58,
+          "align": false
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "record_scratch",
+          "at": 11.0,
+          "volume": 0.74
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 11.0,
+          "volume": 0.62
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 11.1,
+          "volume": 0.5,
+          "align": false
+        },
+        {
+          "name": "short_boom",
+          "at": 11.45,
+          "volume": 0.6
+        },
+        {
+          "name": "airhorn",
+          "at": 12.05,
+          "volume": 0.46
+        },
+        {
+          "name": "vine_boom",
+          "at": 12.05,
+          "volume": 0.64
+        }
+      ],
+      "punches": [],
+      "flash_at": [
+        {
+          "at": 7.2,
+          "amount": 0.4
+        }
+      ],
+      "file": "clips/huskies/iloveyou.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "qXo3NFqkaRM",
+        "title": "Husky Dog Talking - \" I love you \"",
+        "page_url": "https://www.youtube.com/watch?v=qXo3NFqkaRM",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 113744006,
+        "upload_date": "20080208",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "640x480"
+      }
+    }
+  ]
+}

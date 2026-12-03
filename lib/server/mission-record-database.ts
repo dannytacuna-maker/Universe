@@ -22,7 +22,7 @@ function getMissionDatabase() {
   const databaseUrl = process.env.DATABASE_URL;
 
   if (databaseUrl === undefined || databaseUrl.length === 0) {
-    throw new Error("Mission Control cloud storage is not configured.");
+    throw new Error("Nimbus cloud storage is not configured.");
   }
 
   databaseClient ??= neon(databaseUrl);
@@ -72,6 +72,72 @@ export function ensureMissionRecordSchema() {
   })();
 
   return schemaPromise;
+}
+
+/** Undo mistaken copies of legacy "daniel" data onto member accounts. */
+export async function purgeNonAdminLegacyMigrations(adminOwnerId: string) {
+  await ensureMissionRecordSchema();
+  const sql = getMissionDatabase();
+
+  const mistaken = (await sql`
+    SELECT target_owner_id
+    FROM mission_owner_migrations
+    WHERE source_owner_id = 'daniel'
+      AND target_owner_id <> ${adminOwnerId}
+  `) as unknown as MissionOwnerMigrationRow[];
+
+  for (const row of mistaken) {
+    await clearMistakenLegacyCopyForOwner(row.target_owner_id);
+  }
+}
+
+export async function clearMistakenLegacyCopyForOwner(ownerId: string) {
+  await ensureMissionRecordSchema();
+  const sql = getMissionDatabase();
+
+  const mistaken = (await sql`
+    SELECT target_owner_id
+    FROM mission_owner_migrations
+    WHERE source_owner_id = 'daniel'
+      AND target_owner_id = ${ownerId}
+    LIMIT 1
+  `) as unknown as MissionOwnerMigrationRow[];
+
+  if (mistaken.length === 0) return;
+
+  await sql`
+    DELETE FROM mission_records
+    WHERE owner_id = ${ownerId}
+  `;
+  await sql`
+    DELETE FROM mission_record_mutations
+    WHERE owner_id = ${ownerId}
+  `;
+  await sql`
+    DELETE FROM mission_owner_migrations
+    WHERE source_owner_id = 'daniel'
+      AND target_owner_id = ${ownerId}
+  `;
+}
+
+/** Full wipe of one owner's synced mission records (admin account reset). */
+export async function clearAllMissionRecordsForOwner(ownerId: string) {
+  await ensureMissionRecordSchema();
+  const sql = getMissionDatabase();
+
+  await sql`
+    DELETE FROM mission_records
+    WHERE owner_id = ${ownerId}
+  `;
+  await sql`
+    DELETE FROM mission_record_mutations
+    WHERE owner_id = ${ownerId}
+  `;
+  await sql`
+    DELETE FROM mission_owner_migrations
+    WHERE source_owner_id = ${ownerId}
+       OR target_owner_id = ${ownerId}
+  `;
 }
 
 export async function migrateMissionRecordOwner(
@@ -207,4 +273,58 @@ export async function listMissionRecords(ownerId: string) {
   }
 
   return collections;
+}
+
+const collectionActivityLabels: Record<string, string> = {
+  "calendar-events": "Calendar events",
+  "jiu-jitsu-sessions": "Jiu-Jitsu sessions",
+  "mission-notes": "Notes",
+  "mission-projects": "Projects",
+  "mission-workspace": "Workspace",
+  "personal-records": "Strength PRs",
+  "reading-books": "Books",
+  "reading-sessions": "Reading sessions",
+  "strength-sessions": "Strength sessions",
+  "university-assignments": "Assignments",
+  "university-grades": "Grades",
+  "university-notes": "Operations notes",
+  "weekly-reviews": "Weekly reviews",
+};
+
+export async function summarizeOwnerRecordActivity(ownerId: string) {
+  await ensureMissionRecordSchema();
+  const sql = getMissionDatabase();
+  const rows = (await sql`
+    SELECT
+      collection,
+      COUNT(*)::int AS count,
+      MAX(server_updated_at) AS last_updated
+    FROM mission_records
+    WHERE owner_id = ${ownerId} AND deleted_at IS NULL
+    GROUP BY collection
+    ORDER BY count DESC
+  `) as unknown as ReadonlyArray<{
+    collection: string;
+    count: number;
+    last_updated: string | Date | null;
+  }>;
+
+  const collections = rows.map((row) => ({
+    count: row.count,
+    id: row.collection,
+    label:
+      collectionActivityLabels[row.collection] ??
+      row.collection.replace(/-/g, " "),
+  }));
+
+  return {
+    collections,
+    lastUpdatedAt:
+      rows[0]?.last_updated === null || rows[0]?.last_updated === undefined
+        ? null
+        : rows[0].last_updated instanceof Date
+          ? rows[0].last_updated.toISOString()
+          : new Date(rows[0].last_updated).toISOString(),
+    recordCount: collections.reduce((sum, item) => sum + item.count, 0),
+  };
 }

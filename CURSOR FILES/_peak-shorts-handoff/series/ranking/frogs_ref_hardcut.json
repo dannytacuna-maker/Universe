@@ -1,0 +1,239 @@
+{
+  "id": "frogs_ref_hardcut",
+  "style": "ref_hardcut",
+  "title": "Ranking Funniest Frog Moments",
+  "title_emoji": "🐸",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Frog",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 30.4,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#animals",
+    "#frogs",
+    "#pets"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Lil squeaker",
+      "emoji": "🔊",
+      "file": "clips/frogs/squeaking_frog_short.mp4",
+      "src_start": 0.0,
+      "duration": 5.6,
+      "focus_x": 0.45,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 0.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "dEHuCdd5z34",
+        "title": "squeaking frog",
+        "page_url": "https://www.youtube.com/watch?v=dEHuCdd5z34",
+        "uploader": "jacques de villiers",
+        "channel_id": "UCtkdUWvesmaZT7nZESpOQ8Q",
+        "view_count": 631036,
+        "upload_date": "20160220",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Backyard opera",
+      "emoji": "🎤",
+      "file": "clips/frogs/screaming_frog_jrl.mp4",
+      "src_start": 21.6,
+      "duration": 5.4,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 3.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 3.9,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "wh6avD4UZws",
+        "title": "Screaming Frog",
+        "page_url": "https://www.youtube.com/watch?v=wh6avD4UZws",
+        "uploader": "JRL",
+        "channel_id": "UC1xf2V1R56O0Fuz_j9jKCTQ",
+        "view_count": 4899010,
+        "upload_date": "20120428",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Put me down",
+      "emoji": "😠",
+      "file": "clips/frogs/screaming_bullfrog.mp4",
+      "src_start": 14.8,
+      "duration": 4.9,
+      "focus_x": 0.62,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 3.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 3.9,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "FTN8iJoOwqs",
+        "title": "A big screaming bullfrog",
+        "page_url": "https://www.youtube.com/watch?v=FTN8iJoOwqs",
+        "uploader": "Mark Roe",
+        "channel_id": "UC6_YRtvH0WZHueq61_wJVUA",
+        "view_count": 9828000,
+        "upload_date": "20160514",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Excuse me",
+      "emoji": "🥱",
+      "file": "clips/frogs/yawning_round.mp4",
+      "src_start": 19.0,
+      "duration": 7.2,
+      "focus_x": 0.42,
+      "focus_y": 0.55,
+      "zoom": 1.05,
+      "punch_at": 1.3,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 1.3,
+          "volume": 0.62
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "OECGwWcgEXU",
+        "title": "Yawning Round Frog.",
+        "page_url": "https://www.youtube.com/watch?v=OECGwWcgEXU",
+        "uploader": "Ninja Frog",
+        "channel_id": "UCrJH2Wy7PmCiitXKJ21yh4w",
+        "view_count": 10480454,
+        "upload_date": "20220121",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "The scream",
+      "emoji": "😱",
+      "file": "clips/frogs/rain_frog.mp4",
+      "src_start": 1.7,
+      "duration": 7.3,
+      "focus_x": 0.62,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 4.6,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "cBkWhkAZ9ds",
+        "title": "Worlds Cutest Frog - Desert Rain Frog",
+        "page_url": "https://www.youtube.com/watch?v=cBkWhkAZ9ds",
+        "uploader": "Dean Boshoff",
+        "channel_id": "UCrVPTzQfIOFir9NDewb7n_Q",
+        "view_count": 26929999,
+        "upload_date": "20130213",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

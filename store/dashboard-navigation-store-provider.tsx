@@ -28,9 +28,9 @@ export function DashboardNavigationStoreProvider({
   );
 
   return (
-    <DashboardNavigationStoreContext value={store}>
+    <DashboardNavigationStoreContext.Provider value={store}>
       {children}
-    </DashboardNavigationStoreContext>
+    </DashboardNavigationStoreContext.Provider>
   );
 }
 

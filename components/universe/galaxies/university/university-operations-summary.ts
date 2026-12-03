@@ -1,3 +1,4 @@
+import { isUnreliableCanvasAssignmentTitle } from "./university-campus-pulse";
 import type {
   UniversityAssignment,
   UniversityGrade,
@@ -35,6 +36,15 @@ export function isAssignmentResolved(assignment: UniversityAssignment) {
   return assignment.status === "complete" || assignment.status === "submitted";
 }
 
+/** True when Canvas workflow should not drive Home / Priority queues. */
+export function isActionableUniversityAssignment(
+  assignment: UniversityAssignment,
+) {
+  if (isAssignmentResolved(assignment)) return false;
+  if (isUnreliableCanvasAssignmentTitle(assignment.title)) return false;
+  return true;
+}
+
 function getMadridCalendarDay(date: Date) {
   const parts = madridCalendarFormatter.formatToParts(date);
   const value = (type: Intl.DateTimeFormatPartTypes) =>
@@ -52,7 +62,7 @@ export function deriveUniversityOperationsSummary(
 ): UniversityOperationsSummary {
   const nowTime = now.getTime();
   const deadlines = assignments
-    .filter((assignment) => !isAssignmentResolved(assignment))
+    .filter((assignment) => isActionableUniversityAssignment(assignment))
     .map((assignment): UniversityDeadlineSignal => {
       const deadline = new Date(assignment.dueAt);
       const difference = deadline.getTime() - nowTime;

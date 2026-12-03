@@ -362,7 +362,7 @@ async function fetchSource(
       headers: {
         Accept:
           "application/atom+xml, application/rss+xml, application/xml, text/xml;q=0.9",
-        "User-Agent": "Mission-Control-Intelligence/1.0",
+        "User-Agent": "Nimbus-Intelligence/1.0",
       },
       redirect: "follow",
       signal: controller.signal,

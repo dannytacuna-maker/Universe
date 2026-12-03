@@ -1,0 +1,227 @@
+{
+  "id": "gta6_npc_funny_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": [
+    19.0,
+    23.0
+  ],
+  "hard_max_duration": 25.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Funniest GTA 6 NPC Moments",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "NPC Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Funniest GTA 6 NPC Moments",
+  "youtube_description": "Ranking Funniest GTA 6 NPC Moments\n\nClips are from player gameplay and streamers only. No official trailers or leaks.\n\nSources:\n5. Fasher - https://www.youtube.com/watch?v=z6_sWvbRKNc\n4. Fasher - https://www.youtube.com/watch?v=z6_sWvbRKNc\n3. Thang Biet Chut - https://www.youtube.com/watch?v=zOhVYmPlS_U\n2. Pixel Wisdom - https://www.youtube.com/watch?v=N-YCpQhAQzI\n1. Speedy Boykins - https://www.youtube.com/watch?v=3ZzZXhM_i2Q\n\n#GTA6 #GTA6NPC #PeakShorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6NPC",
+    "#FunnyNPC",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Comes at you",
+      "emoji": "",
+      "file": "clips/gta6_npc/carjack_wrong.mp4",
+      "src_start": 80.4,
+      "duration": 3.2,
+      "src_crop": [
+        0.0,
+        0.02,
+        1.0,
+        0.82
+      ],
+      "focus_x": 0.52,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "z6_sWvbRKNc",
+        "title": "Carjacking GTA 6 NPCs Gone WRONG #shorts #gta6",
+        "page_url": "https://www.youtube.com/watch?v=z6_sWvbRKNc",
+        "uploader": "Fasher",
+        "channel_id": "UCPVe1qCxOg0E_c1bQMPgrYA",
+        "view_count": 1132,
+        "upload_date": "20261121",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Fights back",
+      "emoji": "",
+      "file": "clips/gta6_npc/carjack_wrong.mp4",
+      "src_start": 21.0,
+      "duration": 4.5,
+      "src_crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.84
+      ],
+      "focus_x": 0.48,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "z6_sWvbRKNc",
+        "title": "Carjacking GTA 6 NPCs Gone WRONG #shorts #gta6",
+        "page_url": "https://www.youtube.com/watch?v=z6_sWvbRKNc",
+        "uploader": "Fasher",
+        "channel_id": "UCPVe1qCxOg0E_c1bQMPgrYA",
+        "view_count": 1132,
+        "upload_date": "20261121",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Films you",
+      "emoji": "",
+      "file": "clips/gta6_npc/npc_records.mp4",
+      "src_start": 7.9,
+      "duration": 3.2,
+      "src_crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.7
+      ],
+      "focus_x": 0.52,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "zOhVYmPlS_U",
+        "title": "NPC Trong GTA 6 Gio Biet Quay Clip Boc Phot Nguoi Choi Len MXH #shorts",
+        "page_url": "https://www.youtube.com/watch?v=zOhVYmPlS_U",
+        "uploader": "Thang Biet Chut",
+        "channel_id": "UCXku2vPZtEHZKejYBlPmVNA",
+        "view_count": 587767,
+        "upload_date": "20261119",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Knows the truth",
+      "emoji": "",
+      "file": "clips/gta6_npc/sim_wall.mp4",
+      "src_start": 12.35,
+      "duration": 3.2,
+      "src_crop": [
+        0.0,
+        0.0,
+        1.0,
+        0.9
+      ],
+      "focus_x": 0.5,
+      "focus_y": 0.3,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "N-YCpQhAQzI",
+        "title": "GTA 6 NPC Figured Out the Truth #gta6",
+        "page_url": "https://www.youtube.com/watch?v=N-YCpQhAQzI",
+        "uploader": "Pixel Wisdom",
+        "channel_id": "UCOtCHQa_ze_j2-udoYi8XHw",
+        "view_count": 1366570,
+        "upload_date": "20261119",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Steals the food",
+      "emoji": "",
+      "file": "clips/gta6_v2/speed_beggar.mp4",
+      "src_start": 20.8,
+      "duration": 5.1,
+      "src_crop": [
+        0.16,
+        0.04,
+        0.72,
+        0.78
+      ],
+      "focus_x": 0.42,
+      "focus_y": 0.4,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "3ZzZXhM_i2Q",
+        "title": "iShowSpeed's Food Gets STOLEN By A Beggar In GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=3ZzZXhM_i2Q",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 588194,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

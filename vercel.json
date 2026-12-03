@@ -3,6 +3,10 @@
     {
       "path": "/api/cron/intelligence",
       "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/peak-shorts",
+      "schedule": "30 8 * * *"
     }
   ]
 }

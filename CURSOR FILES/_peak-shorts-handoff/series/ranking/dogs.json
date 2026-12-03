@@ -1,0 +1,156 @@
+{
+  "id": "dogs",
+  "title": "Ranking Funniest Dog Moments",
+  "youtube_title": "Ranking Funniest Dog Moments #Shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Dog",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "play_order": [
+    4,
+    6,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 21.0,
+  "music": "monkeys-spinning-monkeys",
+  "watermark": "@ScrollStoriesShorts",
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Shake it",
+      "emoji": "\ud83d\udca6",
+      "duration": 7.5,
+      "src_start": 3.5,
+      "focus_x": 0.5,
+      "focus_y": 0.58,
+      "zoom": 1.12,
+      "file": "clips/dogs/15933_shaking-beach.mp4",
+      "source": {
+        "provider": "Mixkit",
+        "id": "15933",
+        "title": "Dog shaking off the water on the beach",
+        "page_url": "https://mixkit.co/free-stock-video/dog-shaking-off-the-water-on-the-beach-15933/",
+        "download_url": "https://assets.mixkit.co/videos/15933/15933-720.mp4",
+        "license": "Mixkit Stock Video Free License",
+        "license_url": "https://mixkit.co/license/#videoFree",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 6,
+      "punchline": "The vocals",
+      "emoji": "\ud83c\udfa4",
+      "duration": 3.5,
+      "src_start": 6.0,
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.05,
+      "file": "clips/dogs/47444_howling-gate.mp4",
+      "source": {
+        "provider": "Mixkit",
+        "id": "47444",
+        "title": "Dog behind bar gate howling",
+        "page_url": "https://mixkit.co/free-stock-video/dog-behind-bar-gate-howling-47444/",
+        "download_url": "https://assets.mixkit.co/videos/47444/47444-720.mp4",
+        "license": "Mixkit Stock Video Free License",
+        "license_url": "https://mixkit.co/license/#videoFree",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Not today",
+      "emoji": "\ud83d\udec1",
+      "duration": 3.5,
+      "src_start": 0.3,
+      "focus_x": 0.44,
+      "focus_y": 0.52,
+      "zoom": 1.08,
+      "file": "clips/dogs/33100_bathtub.mp4",
+      "source": {
+        "provider": "Mixkit",
+        "id": "33100",
+        "title": "Person bathing his dog in the bathtub",
+        "page_url": "https://mixkit.co/free-stock-video/person-bathing-his-dog-in-the-bathtub-33100/",
+        "download_url": "https://assets.mixkit.co/videos/33100/33100-720.mp4",
+        "license": "Mixkit Stock Video Free License",
+        "license_url": "https://mixkit.co/license/#videoFree",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Short king",
+      "emoji": "\ud83c\udfbe",
+      "duration": 4.5,
+      "src_start": 0.3,
+      "focus_x": 0.5,
+      "focus_y": 0.62,
+      "zoom": 1.18,
+      "file": "clips/dogs/45868_corgi-chasing-ball.mp4",
+      "source": {
+        "provider": "Mixkit",
+        "id": "45868",
+        "title": "Young Corgi chasing after a tennis ball in the park",
+        "page_url": "https://mixkit.co/free-stock-video/young-corgi-chasing-after-a-tennis-ball-in-the-park-45868/",
+        "download_url": "https://assets.mixkit.co/videos/45868/45868-720.mp4",
+        "license": "Mixkit Stock Video Free License",
+        "license_url": "https://mixkit.co/license/#videoFree",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Turbo pug",
+      "emoji": "\ud83d\udca8",
+      "duration": 2.0,
+      "src_start": 0.35,
+      "focus_x": 0.55,
+      "focus_y": 0.58,
+      "zoom": 1.05,
+      "file": "clips/dogs/45843_pug-running.mp4",
+      "source": {
+        "provider": "Mixkit",
+        "id": "45843",
+        "title": "Happy pug running across a grassy park",
+        "page_url": "https://mixkit.co/free-stock-video/happy-pug-running-across-a-grassy-park-45843/",
+        "download_url": "https://assets.mixkit.co/videos/45843/45843-720.mp4",
+        "license": "Mixkit Stock Video Free License",
+        "license_url": "https://mixkit.co/license/#videoFree",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    }
+  ]
+}

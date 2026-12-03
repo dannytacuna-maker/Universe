@@ -1,0 +1,251 @@
+{
+  "id": "gta6_funny",
+  "style": "ref_hardcut",
+  "title": "Ranking Funniest GTA 6 Moments",
+  "title_emoji": "\ud83c\udfae",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.0,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#funny",
+    "#gaming"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Tower dive",
+      "emoji": "\ud83c\udfd7\ufe0f",
+      "file": "clips/gta6_funny/ragdolls.mp4",
+      "src_start": 33.0,
+      "duration": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 5.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "I75mhw7St8o",
+        "title": "GTA 6 Ragdolls Physics Compilation (Fails & Funny Moments)",
+        "page_url": "https://www.youtube.com/watch?v=I75mhw7St8o",
+        "uploader": "GamingTV",
+        "channel_id": "UC5wCI_4qpaXit8zWxP1rX7w",
+        "view_count": 12707,
+        "upload_date": "20261119",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Wrong button",
+      "emoji": "\ud83d\udc15",
+      "file": "clips/gta6_funny/pet_dog_kick.mp4",
+      "src_start": 198.0,
+      "duration": 6.5,
+      "focus_x": 0.48,
+      "focus_y": 0.55,
+      "zoom": 1.05,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 6.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "jhjGoaVc2fw",
+        "title": "GTA 6: Jason Tries to Pet a Stray Dog, KICKS It by Accident and the Cops Show Up Instantly",
+        "page_url": "https://www.youtube.com/watch?v=jhjGoaVc2fw",
+        "uploader": "Creative3DP",
+        "channel_id": "UCS0xBOMP9mdZ6vK-GWQ3OWw",
+        "view_count": 395,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Cowboy gator",
+      "emoji": "\ud83d\udc0a",
+      "file": "clips/gta6_funny/gator_edition.mp4",
+      "src_start": 315.0,
+      "duration": 7.0,
+      "focus_x": 0.53,
+      "focus_y": 0.72,
+      "zoom": 1.35,
+      "punch_at": 2.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "SI4Q3_kdyOE",
+        "title": "GTA 6 Funny Moments: Gator Edition",
+        "page_url": "https://www.youtube.com/watch?v=SI4Q3_kdyOE",
+        "uploader": "JoblessGarrett",
+        "channel_id": "UCcTAkp1FiUjkf-_CqT7dP0g",
+        "view_count": 29089,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Literal Easter eggs",
+      "emoji": "\ud83e\udd5a",
+      "file": "clips/gta6_funny/funny_wins.mp4",
+      "src_start": 506.0,
+      "duration": 6.8,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 3.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 3.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "yux8s3lwLss",
+        "title": "GTA 6 FUNNY MOMENTS & WINS #1 (GTA 6 FAILS)",
+        "page_url": "https://www.youtube.com/watch?v=yux8s3lwLss",
+        "uploader": "PUMBA",
+        "channel_id": "UCOdxj0dNaHxyrCfJqJMRknw",
+        "view_count": 67376,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Cool Dog",
+      "emoji": "\ud83d\udc36",
+      "file": "clips/gta6_funny/jetski_dog.mp4",
+      "src_start": 34.0,
+      "duration": 6.0,
+      "focus_x": 0.42,
+      "focus_y": 0.62,
+      "zoom": 1.0,
+      "punch_at": 1.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "yP87zvHW-os",
+        "title": "Dog jet ski GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=yP87zvHW-os",
+        "uploader": "Sunburnt Felons TV",
+        "channel_id": "UCp_b_6Q_mCEaEZ9bNzw_Wqg",
+        "view_count": 0,
+        "upload_date": "20261119",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

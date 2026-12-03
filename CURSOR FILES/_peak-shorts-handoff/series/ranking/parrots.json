@@ -1,0 +1,309 @@
+{
+  "id": "parrots",
+  "title": "Ranking Funniest Parrot Moments",
+  "youtube_title": "Ranking Funniest Parrot Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Parrot",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#parrots",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Keep it down",
+      "emoji": "🤫",
+      "duration": 11.0,
+      "src_start": 21.9,
+      "focus_x": 0.34,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 7.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.4,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 3.2,
+          "volume": 0.52
+        },
+        {
+          "name": "vine_boom",
+          "at": 7.9,
+          "volume": 0.7
+        },
+        {
+          "name": "bruh",
+          "at": 7.9,
+          "volume": 0.6
+        }
+      ],
+      "punches": [],
+      "file": "clips/parrots/quiet_down.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "EbSO7G2GT1w",
+        "title": "Talking Parrot Tells Cat to Quiet Down || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=EbSO7G2GT1w",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 301129,
+        "upload_date": "20210914",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1008x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "Peekaboo",
+      "emoji": "👀",
+      "duration": 11.0,
+      "src_start": 9.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 4.2,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 2.9,
+          "volume": 0.5,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.2,
+          "volume": 0.7
+        },
+        {
+          "name": "laugh_meme",
+          "at": 7.5,
+          "volume": 0.44,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/parrots/peekaboo_cat.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "wSCwX0FiEik",
+        "title": "Parrot Plays Peek-a-Boo with Neighbors Cat || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=wSCwX0FiEik",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 9177763,
+        "upload_date": "20190318",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "480x854"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "What color",
+      "emoji": "🎨",
+      "duration": 11.0,
+      "src_start": 1.7,
+      "focus_x": 0.48,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 8.6,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.4,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 4.65,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 8.6,
+          "volume": 0.72
+        },
+        {
+          "name": "anime_wow",
+          "at": 8.6,
+          "volume": 0.48,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/parrots/colors_parrot.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "rSFxMLcyuB8",
+        "title": "Talking Parrot's Learning Colors 🤯",
+        "page_url": "https://www.youtube.com/watch?v=rSFxMLcyuB8",
+        "uploader": "Apollo and Frens",
+        "channel_id": "UCnUdaxbBMPQ9o9KVz7Oa6eQ",
+        "view_count": 2055790,
+        "upload_date": "20220404",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "608x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Chatterbox",
+      "emoji": "🗣️",
+      "duration": 11.0,
+      "src_start": 2.7,
+      "focus_x": 0.48,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 3.95,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.4,
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 3.95,
+          "volume": 0.72
+        },
+        {
+          "name": "wow",
+          "at": 7.05,
+          "volume": 0.5
+        },
+        {
+          "name": "bruh",
+          "at": 7.05,
+          "volume": 0.55
+        }
+      ],
+      "punches": [],
+      "file": "clips/parrots/kiwi_chatterbox.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "WlCxQrvQx78",
+        "title": "Kiwi the Parrot is a Chatterbox || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=WlCxQrvQx78",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 17100609,
+        "upload_date": "20220411",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "608x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "I love you",
+      "emoji": "💕",
+      "duration": 11.0,
+      "src_start": 26.23,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 8.27,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "freeze_end": 2.0,
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 8.27,
+          "volume": 0.58
+        },
+        {
+          "name": "vine_boom",
+          "at": 8.27,
+          "volume": 0.76
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 11.0,
+          "volume": 0.7
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 11.0,
+          "volume": 0.55
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 11.1,
+          "volume": 0.44,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/parrots/beaker_woo.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "0A51UhWAAHs",
+        "title": "How to Woo a Girl, According to Beaker the Parrot || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=0A51UhWAAHs",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 5205929,
+        "upload_date": "20220901",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "576x1024"
+      }
+    }
+  ]
+}

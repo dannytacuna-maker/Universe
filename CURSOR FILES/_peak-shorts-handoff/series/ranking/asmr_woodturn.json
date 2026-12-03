@@ -1,0 +1,253 @@
+{
+  "id": "asmr_woodturn",
+  "title": "Ranking Most Satisfying Woodturning ASMR",
+  "title_emoji": "✨",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Woodturning",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 32.0,
+  "transition_duration": 0.5,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying",
+    "#woodturning",
+    "#woodworking"
+  ],
+  "hook": "(the last one is so satisfying)",
+  "test_short_30s": true,
+  "clips": [
+    {
+      "focus_x": 0.48,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Chips fly",
+      "emoji": "🪵",
+      "duration": 6.0,
+      "src_start": 2.0,
+      "file": "clips/asmr_woodturn/jackmack_bottles_cut.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.22
+        }
+      ],
+      "source": {
+        "id": "RZdXrT7w_0Q",
+        "title": "Woodturning - Old Glass Bottles",
+        "uploader": "Jack Mack Woodturning",
+        "channel_id": "UC7vEHTBj5wGXB3okGDg5t3Q",
+        "view_count": 11205414,
+        "upload_date": "20231117",
+        "resolution": "1280x720",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=RZdXrT7w_0Q"
+      }
+    },
+    {
+      "focus_x": 0.46,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "A smooth finish",
+      "emoji": "✋",
+      "duration": 6.0,
+      "src_start": 6.0,
+      "file": "clips/asmr_woodturn/harry_dipper.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.22
+        }
+      ],
+      "source": {
+        "id": "itvUaUCUNTg",
+        "title": "Woodturning - This Was Totally Unexpected!",
+        "uploader": "Harry Smith",
+        "channel_id": "UCbg6VYW8kNJS0TOl8l6tz8Q",
+        "view_count": 5043954,
+        "upload_date": "20221224",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=itvUaUCUNTg"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "The hollow bowl",
+      "emoji": "🌀",
+      "duration": 6.0,
+      "src_start": 16.0,
+      "file": "clips/asmr_woodturn/david_terrarium.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.22
+        }
+      ],
+      "source": {
+        "id": "4KRwnfhjjBw",
+        "title": "Incredible Terrarium Wood Transformation into a Stunning Art Piece",
+        "uploader": "David's Woodturning",
+        "channel_id": "UCpVs8ZCbj788PiDufqENRKA",
+        "view_count": 1861643,
+        "upload_date": "20230521",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=4KRwnfhjjBw"
+      }
+    },
+    {
+      "focus_x": 0.48,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Rainbow pencils",
+      "emoji": "🌈",
+      "duration": 6.0,
+      "src_start": 6.0,
+      "file": "clips/asmr_woodturn/workshop_pencils.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.22
+        }
+      ],
+      "source": {
+        "id": "e2LTbIr3klo",
+        "title": "Woodturning - Pencils Rainbow",
+        "uploader": "Wood Workshop",
+        "channel_id": "UCPfFyT27FFabZWQsLbERo1A",
+        "view_count": 1497934,
+        "upload_date": "20241207",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=e2LTbIr3klo"
+      }
+    },
+    {
+      "focus_x": 0.42,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "The spiral void",
+      "emoji": "✨",
+      "duration": 6.0,
+      "src_start": 2.0,
+      "file": "clips/asmr_woodturn/matt_spiral_cut.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.22
+        }
+      ],
+      "source": {
+        "id": "uG18UMkTlS4",
+        "title": "Woodturning - The Spiral Void",
+        "uploader": "Matt Jordan",
+        "channel_id": "UC6nZXhOz_gHr4mlb5UNl9ug",
+        "view_count": 1064610,
+        "upload_date": "20250913",
+        "resolution": "1280x720",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=uG18UMkTlS4"
+      }
+    }
+  ]
+}

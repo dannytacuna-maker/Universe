@@ -1,0 +1,191 @@
+{
+  "id": "gta_loading_screens_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "center_blur",
+  "title": "Ranking GTA Loading Screens",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "GTA",
+        "color": "cyan"
+      }
+    ],
+    [
+      {
+        "text": "Loading",
+        "color": "yellow"
+      },
+      {
+        "text": "Screens",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking GTA Loading Screens #shorts",
+  "youtube_description": "Ranking GTA Loading Screens\n\nClips are from player gameplay and in-game loading screens only. No official trailers or leaks.\n\nSources:\n5. D710bro Gaming - https://www.youtube.com/watch?v=pMe8uA6yJaQ\n4. GTA Content Channel - https://www.youtube.com/watch?v=IW9MMejpmxY\n3. Sonic-Game Music Video - https://www.youtube.com/watch?v=RhKZUEyWRdE\n2. Fruztal - https://www.youtube.com/watch?v=9_YJnor4XH4\n\n#GTA #GTALoadingScreens #Rockstar #PeakShorts #shorts",
+  "hashtags": [
+    "#GTA",
+    "#GTALoadingScreens",
+    "#Rockstar",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Vice City",
+      "emoji": "\ud83c\udf34",
+      "file": "clips/gta_loading_screens_aura_v1/vice_city.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "pMe8uA6yJaQ",
+        "title": "GTA Vice City (PS2 Classic) Loading Screen Artwork",
+        "page_url": "https://www.youtube.com/watch?v=pMe8uA6yJaQ",
+        "uploader": "D710bro Gaming",
+        "channel_id": "UCh3fy27feq__0IOcgThES-Q",
+        "view_count": 3872,
+        "upload_date": "20220429",
+        "resolution": "1920x1080",
+        "notes": "Vice City loading art (pink suit / shades), window 44.00-51.00. Official-style loading screen, no channel watermark. Pillarbox cropped via src_crop."
+      },
+      "frame_mode": "center_blur",
+      "src_crop": [
+        0.09583333333333334,
+        0.003703703703703704,
+        0.8083333333333333,
+        0.9925925925925926
+      ]
+    },
+    {
+      "rank": 4,
+      "punchline": "San Andreas",
+      "emoji": "\ud83d\udd25",
+      "file": "clips/gta_loading_screens_aura_v1/san_andreas.mp4",
+      "src_start": 0.0,
+      "duration": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "IW9MMejpmxY",
+        "title": "GTA San Andreas - ALL Loading Screens",
+        "page_url": "https://www.youtube.com/watch?v=IW9MMejpmxY",
+        "uploader": "GTA Content Channel",
+        "channel_id": "UCdM8zjNOkndvgI7dvj01pLw",
+        "view_count": 202997,
+        "upload_date": "20240119",
+        "resolution": "1920x1080",
+        "notes": "San Andreas loading art (OG Loc orange fit), window 49.80-56.30. Official-style loading screen, no channel watermark."
+      },
+      "frame_mode": "center_blur"
+    },
+    {
+      "rank": 3,
+      "punchline": "GTA IV",
+      "emoji": "\ud83c\udf03",
+      "file": "clips/gta_loading_screens_aura_v1/gta_iv.mp4",
+      "src_start": 0.0,
+      "duration": 6.2,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "RhKZUEyWRdE",
+        "title": "GTA IV - Loading Screens (Console + PC Version)",
+        "page_url": "https://www.youtube.com/watch?v=RhKZUEyWRdE",
+        "uploader": "Sonic-Game Music Video",
+        "channel_id": "UCti3jI8CBrZ9RZQy1X04ATQ",
+        "view_count": 3775186,
+        "upload_date": "20211116",
+        "resolution": "1920x1080",
+        "notes": "GTA IV loading art (Playboy X with cash and phone), window 80.40-86.60. Official-style loading screen, no channel watermark."
+      },
+      "frame_mode": "center_blur"
+    },
+    {
+      "rank": 2,
+      "punchline": "GTA V",
+      "emoji": "\ud83d\udcb0",
+      "file": "clips/gta_loading_screens_aura_v1/gta_v.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "9_YJnor4XH4",
+        "title": "Grand Theft Auto V PC Full Loading Screen (All Pictures)",
+        "page_url": "https://www.youtube.com/watch?v=9_YJnor4XH4",
+        "uploader": "Fruztal",
+        "channel_id": "UC0irwmjhfNiOKYJQ5DEizTA",
+        "view_count": 5357689,
+        "upload_date": "20150517",
+        "resolution": "1920x1080",
+        "notes": "GTA V loading art (Michael with cash, Vinewood), window 177.00-184.00. Official-style loading screen, in-game Cargando Online text only."
+      },
+      "frame_mode": "center_blur"
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

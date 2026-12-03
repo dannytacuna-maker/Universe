@@ -1,4 +1,5 @@
 import {
+  deleteStoredCalendarIcsUrl,
   getStoredCalendarIcsUrl,
   isCalendarFeedStoreConfigured,
   saveCalendarIcsUrl,
@@ -35,12 +36,25 @@ function jsonSchedule(
   );
 }
 
-export async function GET() {
+function readWindowDays(request: Request) {
+  const url = new URL(request.url);
+  const lookbackRaw = Number(url.searchParams.get("lookbackDays"));
+  const dayCountRaw = Number(url.searchParams.get("dayCount"));
+  const lookbackDays = Number.isFinite(lookbackRaw)
+    ? Math.min(31, Math.max(0, Math.floor(lookbackRaw)))
+    : 14;
+  const dayCount = Number.isFinite(dayCountRaw)
+    ? Math.min(62, Math.max(7, Math.floor(dayCountRaw)))
+    : 35;
+  return { dayCount, lookbackDays };
+}
+
+export async function GET(request: Request) {
   try {
     if (!isMissionAuthConfigured()) {
       return jsonSchedule(
         {
-          detail: "Mission Control auth is not configured.",
+          detail: "Nimbus auth is not configured.",
           status: "unavailable",
         },
         503,
@@ -52,7 +66,7 @@ export async function GET() {
       return jsonSchedule(
         {
           detail: authorization.authenticated
-            ? "This Google identity is not authorized for Mission Control."
+            ? "This account cannot access schedule data."
             : "Sign in to load your schedule.",
           status: "unavailable",
         },
@@ -64,12 +78,13 @@ export async function GET() {
     if (!icsUrl) {
       return jsonSchedule({
         detail:
-          "Paste your Google Calendar secret iCal URL once. Calendar → Settings → Daniel Acuna → Integrate calendar → Secret address in iCal format.",
+          "Paste your Google Calendar secret iCal URL once. Calendar → Settings → Integrate calendar → Secret address in iCal format.",
         status: "needs_calendar_access",
       });
     }
 
-    return jsonSchedule(await fetchIcsCalendarSchedule(icsUrl));
+    const window = readWindowDays(request);
+    return jsonSchedule(await fetchIcsCalendarSchedule(icsUrl, window));
   } catch (error) {
     const detail =
       error instanceof Error ? error.message : "Could not load schedule.";
@@ -88,7 +103,7 @@ export async function POST(request: Request) {
     if (!isMissionAuthConfigured()) {
       return jsonSchedule(
         {
-          detail: "Mission Control auth is not configured.",
+          detail: "Nimbus auth is not configured.",
           status: "unavailable",
         },
         503,
@@ -139,6 +154,68 @@ export async function POST(request: Request) {
           error instanceof Error
             ? error.message
             : "Could not save calendar feed.",
+        status: "unavailable",
+      },
+      400,
+    );
+  }
+}
+
+export async function DELETE(request: Request) {
+  try {
+    if (!isMissionAuthConfigured()) {
+      return jsonSchedule(
+        {
+          detail: "Nimbus auth is not configured.",
+          status: "unavailable",
+        },
+        503,
+      );
+    }
+
+    if (!isSameOriginRequest(request)) {
+      return jsonSchedule(
+        {
+          detail: "Cross-origin calendar updates are blocked.",
+          status: "unavailable",
+        },
+        403,
+      );
+    }
+
+    const authorization = await getMissionAuthorization();
+    if (authorization.owner === null) {
+      return jsonSchedule(
+        {
+          detail: "Sign in to disconnect your calendar feed.",
+          status: "unavailable",
+        },
+        401,
+      );
+    }
+
+    if (!isCalendarFeedStoreConfigured()) {
+      return jsonSchedule(
+        {
+          detail: "Cloud storage is not configured.",
+          status: "unavailable",
+        },
+        503,
+      );
+    }
+
+    await deleteStoredCalendarIcsUrl(authorization.owner.id);
+    return jsonSchedule({
+      detail: "Calendar disconnected. Connect again anytime from Settings.",
+      status: "needs_calendar_access",
+    });
+  } catch (error) {
+    return jsonSchedule(
+      {
+        detail:
+          error instanceof Error
+            ? error.message
+            : "Could not disconnect calendar feed.",
         status: "unavailable",
       },
       400,

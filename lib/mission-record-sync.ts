@@ -190,11 +190,64 @@ async function readLocalSyncPayload(database: IDBDatabase) {
   return { bootstrapMutations, outbox };
 }
 
+function countRemoteRecords(response: SyncResponse) {
+  let total = 0;
+  for (const collection of missionRecordCollections) {
+    total += (response.collections[collection] ?? []).length;
+  }
+  return total;
+}
+
+async function countLocalRecords(database: IDBDatabase) {
+  const transaction = database.transaction(
+    [...missionRecordCollections],
+    "readonly",
+  );
+  let total = 0;
+  for (const collection of missionRecordCollections) {
+    total += await requestResult(
+      transaction.objectStore(collection).count() as IDBRequest<number>,
+    );
+  }
+  return total;
+}
+
+async function clearBootstrapState(database: IDBDatabase) {
+  const transaction = database.transaction(
+    [missionSyncStoreNames.state],
+    "readwrite",
+  );
+  transaction.objectStore(missionSyncStoreNames.state).delete(bootstrapStateId);
+  await transactionComplete(transaction);
+}
+
 async function applyRemoteCollections(
   database: IDBDatabase,
   response: SyncResponse,
   sentMutationIds: readonly string[],
+  options: Readonly<{ allowEmptyReplace: boolean }>,
 ) {
+  const remoteCount = countRemoteRecords(response);
+  if (remoteCount === 0 && !options.allowEmptyReplace) {
+    const localCount = await countLocalRecords(database);
+    if (localCount > 0) {
+      // Empty cloud must never erase a populated device database.
+      const transaction = database.transaction(
+        [missionSyncStoreNames.outbox, missionSyncStoreNames.state],
+        "readwrite",
+      );
+      const outbox = transaction.objectStore(missionSyncStoreNames.outbox);
+      for (const mutationId of sentMutationIds) {
+        outbox.delete(mutationId);
+      }
+      transaction
+        .objectStore(missionSyncStoreNames.state)
+        .delete(bootstrapStateId);
+      await transactionComplete(transaction);
+      return { applied: false as const, localCount, remoteCount };
+    }
+  }
+
   const transaction = database.transaction(
     [
       ...missionRecordCollections,
@@ -226,6 +279,7 @@ async function applyRemoteCollections(
     id: bootstrapStateId,
   } satisfies MissionSyncStateRecord);
   await transactionComplete(transaction);
+  return { applied: true as const, localCount: remoteCount, remoteCount };
 }
 
 async function performSync() {
@@ -246,6 +300,8 @@ async function performSync() {
     state: "syncing",
   });
   const database = await openMissionControlDatabase();
+  let retryBootstrap = false;
+  let result: MissionSyncStatus;
 
   try {
     const { bootstrapMutations, outbox } = await readLocalSyncPayload(database);
@@ -259,46 +315,57 @@ async function performSync() {
     });
 
     if (response.status === 401) {
-      const lockedStatus: MissionSyncStatus = {
-        detail: "Google sign-in is required. Local records remain available.",
+      result = {
+        detail: "Sign in required. Local records remain available.",
         pendingCount: outbox.length,
         state: "locked",
         syncedAt: currentStatus.syncedAt,
       };
-      dispatchStatus(lockedStatus);
-      return lockedStatus;
-    }
-
-    if (response.status === 503) {
-      const localStatus: MissionSyncStatus = {
+      dispatchStatus(result);
+    } else if (response.status === 503) {
+      result = {
         detail: "Using local storage while cloud sync is unavailable.",
         pendingCount: outbox.length,
         state: "local",
         syncedAt: null,
       };
-      dispatchStatus(localStatus);
-      return localStatus;
-    }
-
-    if (!response.ok) {
+      dispatchStatus(result);
+    } else if (!response.ok) {
       throw new Error("The personal cloud did not accept this sync.");
-    }
+    } else {
+      const payload = (await response.json()) as SyncResponse;
+      const applyResult = await applyRemoteCollections(
+        database,
+        payload,
+        outbox.map((mutation) => mutation.id),
+        {
+          // Never let an empty cloud wipe a populated device database.
+          allowEmptyReplace: false,
+        },
+      );
 
-    const payload = (await response.json()) as SyncResponse;
-    await applyRemoteCollections(
-      database,
-      payload,
-      outbox.map((mutation) => mutation.id),
-    );
-    const syncedStatus: MissionSyncStatus = {
-      detail: "Signed-in devices share one personal source of truth.",
-      pendingCount: 0,
-      state: "synced",
-      syncedAt: payload.syncedAt,
-    };
-    dispatchStatus(syncedStatus);
-    window.dispatchEvent(new Event(dataChangedEventName));
-    return syncedStatus;
+      if (!applyResult.applied) {
+        await clearBootstrapState(database);
+        retryBootstrap = true;
+        result = {
+          detail:
+            "Kept local records while cloud was empty. Re-uploading this device.",
+          pendingCount: applyResult.localCount,
+          state: "syncing",
+          syncedAt: currentStatus.syncedAt,
+        };
+        dispatchStatus(result);
+      } else {
+        result = {
+          detail: "Signed-in devices share one personal source of truth.",
+          pendingCount: 0,
+          state: "synced",
+          syncedAt: payload.syncedAt,
+        };
+        dispatchStatus(result);
+        window.dispatchEvent(new Event(dataChangedEventName));
+      }
+    }
   } catch (error: unknown) {
     const transaction = database.transaction(
       missionSyncStoreNames.outbox,
@@ -307,7 +374,7 @@ async function performSync() {
     const pendingCount = await requestResult(
       transaction.objectStore(missionSyncStoreNames.outbox).count(),
     ).catch(() => currentStatus.pendingCount);
-    const errorStatus: MissionSyncStatus = {
+    result = {
       detail:
         error instanceof Error
           ? `${error.message} Changes remain queued on this device.`
@@ -316,11 +383,16 @@ async function performSync() {
       state: navigator.onLine ? "error" : "offline",
       syncedAt: currentStatus.syncedAt,
     };
-    dispatchStatus(errorStatus);
-    return errorStatus;
+    dispatchStatus(result);
   } finally {
     database.close();
   }
+
+  if (retryBootstrap) {
+    return performSync();
+  }
+
+  return result!;
 }
 
 export function synchronizeMissionRecords() {

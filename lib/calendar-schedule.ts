@@ -55,6 +55,22 @@ export function startOfWeekMonday(date: Date) {
   return addDays(day, -weekday);
 }
 
+function toCalendarWeekDay(
+  date: Date,
+  todayKey: string,
+): CalendarWeekDay {
+  const dateKey = toDateKey(date);
+  return {
+    date,
+    dateKey,
+    dayNumber: date.getDate(),
+    isToday: dateKey === todayKey,
+    weekday: new Intl.DateTimeFormat("en-GB", { weekday: "short" }).format(
+      date,
+    ),
+  };
+}
+
 export function buildCalendarWeek(
   anchor: Date,
   options: Readonly<{ now?: Date }> = {},
@@ -63,19 +79,42 @@ export function buildCalendarWeek(
   const todayKey = toDateKey(now);
   const monday = startOfWeekMonday(anchor);
 
-  return Array.from({ length: 7 }, (_, index) => {
-    const date = addDays(monday, index);
-    const dateKey = toDateKey(date);
-    return {
-      date,
-      dateKey,
-      dayNumber: date.getDate(),
-      isToday: dateKey === todayKey,
-      weekday: new Intl.DateTimeFormat("en-GB", { weekday: "short" }).format(
-        date,
-      ),
-    };
-  });
+  return Array.from({ length: 7 }, (_, index) =>
+    toCalendarWeekDay(addDays(monday, index), todayKey),
+  );
+}
+
+/** Consecutive day columns starting at `start` (local midnight). */
+export function buildCalendarDayRange(
+  start: Date,
+  dayCount: number,
+  options: Readonly<{ now?: Date }> = {},
+): readonly CalendarWeekDay[] {
+  const now = options.now ?? new Date();
+  const todayKey = toDateKey(now);
+  const origin = startOfLocalDay(start);
+  const count = Math.max(1, Math.min(31, Math.floor(dayCount)));
+  return Array.from({ length: count }, (_, index) =>
+    toCalendarWeekDay(addDays(origin, index), todayKey),
+  );
+}
+
+export function startOfMonth(date: Date) {
+  return new Date(date.getFullYear(), date.getMonth(), 1);
+}
+
+/** Monday-start month grid (includes leading/trailing days from adjacent months). */
+export function buildCalendarMonthGrid(
+  anchor: Date,
+  options: Readonly<{ now?: Date }> = {},
+): readonly CalendarWeekDay[] {
+  const now = options.now ?? new Date();
+  const todayKey = toDateKey(now);
+  const monthStart = startOfMonth(anchor);
+  const gridStart = startOfWeekMonday(monthStart);
+  return Array.from({ length: 42 }, (_, index) =>
+    toCalendarWeekDay(addDays(gridStart, index), todayKey),
+  );
 }
 
 export function resolveCalendarEventTone(
@@ -95,7 +134,7 @@ export function resolveCalendarEventTone(
   }
   if (/french|français|francais|duolingo/.test(value)) return "french";
   if (
-    /univ|lecture|exam|assignment|course|seminar|class\b|language|marketing|human resources|logistics|mergers|financial|management control/.test(
+    /univ|lecture|exam|assignment|course|seminar|class\b|language|marketing|human resources|logistics|mergers|financial|management control|emerging|powers?\b|markets?\b/.test(
       value,
     )
   ) {
@@ -109,13 +148,27 @@ export function resolveCalendarEventTone(
 }
 
 export const calendarEventToneLabels = {
-  french: "French",
+  french: "Language",
   jiujitsu: "Jiu-Jitsu",
   neutral: "Other",
   reading: "Reading",
   strength: "Strength",
   university: "University",
 } as const satisfies Record<CalendarEventTone, string>;
+
+/** Categories offered when creating/editing schedule events (Language is Duolingo-only). */
+export const scheduleSelectableTones = [
+  "university",
+  "jiujitsu",
+  "strength",
+  "reading",
+  "neutral",
+] as const satisfies readonly CalendarEventTone[];
+
+export const scheduleToneOptions = scheduleSelectableTones.map((tone) => ({
+  label: calendarEventToneLabels[tone],
+  value: tone,
+}));
 
 function dayLabel(dateKey: string, todayKey: string, tomorrowKey: string) {
   if (dateKey === todayKey) return "Today";

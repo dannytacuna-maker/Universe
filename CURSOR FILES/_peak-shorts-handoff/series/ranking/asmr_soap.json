@@ -1,0 +1,256 @@
+{
+  "id": "asmr_soap",
+  "title": "Ranking Most Satisfying Soap Cutting ASMR",
+  "youtube_title": "Ranking Most Satisfying Soap Cutting ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Soap Cutting",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Clean slices",
+      "emoji": "🔪",
+      "duration": 11.0,
+      "src_start": 9.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_soap/sunflower_p64.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "8tmTwbqbk_Q",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | P64",
+        "page_url": "https://www.youtube.com/watch?v=8tmTwbqbk_Q",
+        "uploader": "Sunflower 89",
+        "channel_id": "UCUyeu2g_jtVwZp8DpknkoBA",
+        "view_count": 8037225,
+        "upload_date": "20191009",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "Yellow ribbons",
+      "emoji": "💛",
+      "duration": 11.0,
+      "src_start": 75.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.1,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_soap/sunflower_p64.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "8tmTwbqbk_Q",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | P64",
+        "page_url": "https://www.youtube.com/watch?v=8tmTwbqbk_Q",
+        "uploader": "Sunflower 89",
+        "channel_id": "UCUyeu2g_jtVwZp8DpknkoBA",
+        "view_count": 8037225,
+        "upload_date": "20191009",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "Soap curl",
+      "emoji": "🤍",
+      "duration": 11.0,
+      "src_start": 115.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_soap/sunflower_p64.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "8tmTwbqbk_Q",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | P64",
+        "page_url": "https://www.youtube.com/watch?v=8tmTwbqbk_Q",
+        "uploader": "Sunflower 89",
+        "channel_id": "UCUyeu2g_jtVwZp8DpknkoBA",
+        "view_count": 8037225,
+        "upload_date": "20191009",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Amber cut",
+      "emoji": "🟠",
+      "duration": 11.0,
+      "src_start": 193.5,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 5.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_soap/sunflower_p64.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "8tmTwbqbk_Q",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | P64",
+        "page_url": "https://www.youtube.com/watch?v=8tmTwbqbk_Q",
+        "uploader": "Sunflower 89",
+        "channel_id": "UCUyeu2g_jtVwZp8DpknkoBA",
+        "view_count": 8037225,
+        "upload_date": "20191009",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "The peel",
+      "emoji": "✨",
+      "duration": 11.0,
+      "src_start": 233.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_soap/sunflower_p64.mp4",
+      "freeze_end": 2.0,
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 11.0,
+          "volume": 0.42
+        },
+        {
+          "name": "aura",
+          "at": 11.05,
+          "volume": 0.32,
+          "align": false
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "8tmTwbqbk_Q",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | P64",
+        "page_url": "https://www.youtube.com/watch?v=8tmTwbqbk_Q",
+        "uploader": "Sunflower 89",
+        "channel_id": "UCUyeu2g_jtVwZp8DpknkoBA",
+        "view_count": 8037225,
+        "upload_date": "20191009",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    }
+  ]
+}

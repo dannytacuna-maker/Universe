@@ -1,0 +1,232 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 58.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.0,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "raccoons_funny_v1",
+  "title": "Ranking the Top 5 Funniest Raccoon Moments",
+  "title_emoji": "🦝",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Funniest ",
+        "color": "white"
+      },
+      {
+        "text": "Raccoon",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Funniest Raccoon Moments",
+  "youtube_description": "Ranking the Top 5 Funniest Raccoon Moments\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#raccoon",
+    "#animals",
+    "#funny",
+    "#wildlife"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Washes a phone",
+      "emoji": "📱",
+      "file": "clips/raccoons/washes_phone.mp4",
+      "src_start": 40.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 10.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "M0_0Atfuo8w",
+        "title": "Raccoon decides to wash and rinse owner's smartphone",
+        "page_url": "https://www.youtube.com/watch?v=M0_0Atfuo8w",
+        "uploader": "Rumble Viral",
+        "channel_id": "UCW3T8dQVEynwj6-_DArcM7w",
+        "view_count": 98541,
+        "upload_date": "20180212",
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Caught in the snow",
+      "emoji": "❄️",
+      "file": "clips/raccoons/catch_snow.mp4",
+      "src_start": 10.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 10.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "jfd9CDbB548",
+        "title": "a raccoon tries to catch falling snow",
+        "page_url": "https://www.youtube.com/watch?v=jfd9CDbB548",
+        "uploader": "Timothy Ellis (The Tim)",
+        "channel_id": "UCBNRYage2pulFFa29GbtvIA",
+        "view_count": 4226617,
+        "upload_date": "20221220",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Out of grapes",
+      "emoji": "🍇",
+      "file": "clips/raccoons/grapes_reaction.mp4",
+      "src_start": 36.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 11.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "d7TVXZx3JNo",
+        "title": "This raccoon's reaction when it runs out of grapes is just priceless",
+        "page_url": "https://www.youtube.com/watch?v=d7TVXZx3JNo",
+        "uploader": "Rumble Viral",
+        "channel_id": "UCW3T8dQVEynwj6-_DArcM7w",
+        "view_count": 6611845,
+        "upload_date": "20200622",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Steals a donut",
+      "emoji": "🍩",
+      "file": "clips/raccoons/steals_donut.mp4",
+      "src_start": 16.0,
+      "duration": 14.5,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 11.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "A1MkBNoCnfc",
+        "title": "Raccoon Steals Donut",
+        "page_url": "https://www.youtube.com/watch?v=A1MkBNoCnfc",
+        "uploader": "Peter",
+        "channel_id": "UCO2POgPXKFwl2YNDcxFdX_g",
+        "view_count": 2082548,
+        "upload_date": "20151229",
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

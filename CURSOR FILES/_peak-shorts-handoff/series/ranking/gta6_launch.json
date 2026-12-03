@@ -1,0 +1,251 @@
+{
+  "id": "gta6_launch",
+  "style": "ref_hardcut",
+  "title": "Ranking GTA 6 Launch Hype Reactions",
+  "title_emoji": "🚀",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "GTA 6",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Launch Hype",
+        "color": "cyan"
+      },
+      {
+        "text": " Reactions",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.0,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#launch",
+    "#unboxing"
+  ],
+  "clips": [
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Fold out",
+      "emoji": "🗺️",
+      "file": "clips/gta6_launch/code_in_box.mp4",
+      "src_start": 52.0,
+      "duration": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.15,
+      "punch_at": 3.0,
+      "sfx": [
+        {
+          "name": "piuw",
+          "at": 3.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "F7LIovDySBg",
+        "title": "Grand Theft Auto VI PS5 - (Code in a Box) Unboxing",
+        "page_url": "https://www.youtube.com/watch?v=F7LIovDySBg",
+        "uploader": "EarlyUnboxer30",
+        "channel_id": "UCuTLM5lCqxzKglXvX4Uf-Yg",
+        "view_count": 256704,
+        "upload_date": "20261111",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Sealed copy",
+      "emoji": "💿",
+      "file": "clips/gta6_launch/early_unbox.mp4",
+      "src_start": 9.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.15,
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "mNdDX5KDtoM",
+        "title": "GRAND THEFT AUTO 6 - GTA 6 - PS5 | EARLY Unboxing | Physical Code in Box Edition | 4K",
+        "page_url": "https://www.youtube.com/watch?v=mNdDX5KDtoM",
+        "uploader": "GameResource",
+        "channel_id": "UCWoX4lLZ-OMlBbuCmL2dpLA",
+        "view_count": 383197,
+        "upload_date": "20261111",
+        "license": "Creative Commons Attribution license (reuse allowed)",
+        "attribution_required": true,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "It's here",
+      "emoji": "🎮",
+      "file": "clips/gta6_launch/open_surprise.mp4",
+      "src_start": 1.0,
+      "duration": 5.8,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.15,
+      "punch_at": 1.5,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 1.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "mcda6u4HazM",
+        "title": "GTA 6 PS5 Unboxing – NO DISC?! How to Download & Install",
+        "page_url": "https://www.youtube.com/watch?v=mcda6u4HazM",
+        "uploader": "Open Surprise",
+        "channel_id": "UCnMDL-yIOsCLG6GOLpPeSsA",
+        "view_count": 50389,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "First session",
+      "emoji": "🌴",
+      "file": "clips/gta6_launch/starting_up.mp4",
+      "src_start": 17.0,
+      "duration": 7.2,
+      "focus_x": 0.55,
+      "focus_y": 0.35,
+      "zoom": 1.0,
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "32rEsuiwPtM",
+        "title": "Starting Up GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=32rEsuiwPtM",
+        "uploader": "Jaden Williams",
+        "channel_id": "UC78mJyZPMa_OG08KLHjhODw",
+        "view_count": 233055,
+        "upload_date": "20261113",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "The poster",
+      "emoji": "🖼️",
+      "file": "clips/gta6_launch/raw_unbox.mp4",
+      "src_start": 154.2,
+      "duration": 5.6,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.15,
+      "punch_at": 1.5,
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 1.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "k_s9zYaor2Y",
+        "title": "FINALLYYYY! GTA 6 is Here - Raw Unboxing, Game Code, Poster and More 🔥",
+        "page_url": "https://www.youtube.com/watch?v=k_s9zYaor2Y",
+        "uploader": "The GTA Assassin",
+        "channel_id": "UCzVXdulvpgEoI8yuFMmhxJw",
+        "view_count": 477841,
+        "upload_date": "20261112",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

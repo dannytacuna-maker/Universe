@@ -1,5 +1,19 @@
-const databaseName = "mission-control";
+import {
+  getActiveMissionOwnerIsAdmin,
+  requireActiveMissionOwnerId,
+} from "@/lib/mission-owner-context";
+
+const legacyDatabaseName = "mission-control";
 const databaseVersion = 7;
+
+function databaseNameForOwner(ownerId: string) {
+  // Admin keeps the original IndexedDB so personal data
+  // stays put. Members get a private database per account.
+  if (getActiveMissionOwnerIsAdmin()) {
+    return legacyDatabaseName;
+  }
+  return `mission-control.${ownerId}`;
+}
 
 export const personalGrowthStoreNames = {
   bodyWeight: "strength-body-weight",
@@ -88,11 +102,22 @@ function createIndexedStore(
 }
 
 export async function openMissionControlDatabase() {
-  if (!("indexedDB" in window)) {
+  if (typeof window === "undefined" || !("indexedDB" in window)) {
     throw new Error("Private browser storage is unavailable in this browser.");
   }
 
-  const request = window.indexedDB.open(databaseName, databaseVersion);
+  const ownerId = requireActiveMissionOwnerId();
+  let request: IDBOpenDBRequest;
+  try {
+    request = window.indexedDB.open(
+      databaseNameForOwner(ownerId),
+      databaseVersion,
+    );
+  } catch (error: unknown) {
+    const detail =
+      error instanceof Error ? error.message : "IndexedDB open failed.";
+    throw new Error(`Nimbus could not open local storage. ${detail}`);
+  }
 
   request.addEventListener("upgradeneeded", () => {
     const database = request.result;

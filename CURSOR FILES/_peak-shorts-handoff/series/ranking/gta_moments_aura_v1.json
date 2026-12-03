@@ -1,0 +1,181 @@
+{
+  "id": "gta_moments_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Funniest GTA Moments",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA",
+        "color": "cyan"
+      },
+      {
+        "text": "Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Funniest GTA Moments",
+  "youtube_description": "Ranking Funniest GTA Moments\n\nClips are from player gameplay only. No official trailers or leaks.\n\nSources:\n5. Crash Army - https://www.youtube.com/watch?v=dofsIUgt9A8\n4. GTA VI Insider - https://www.youtube.com/watch?v=vJmFmis6puU\n3. JEHINC. Game Vidz - https://www.youtube.com/watch?v=MkD9Ey7fx0w\n2. TheGamingRevolution - https://www.youtube.com/watch?v=2d0r-lna09M\n\n#GTA #GTAMoments #GTAFunny #PeakShorts #shorts",
+  "hashtags": [
+    "#GTA",
+    "#GTAMoments",
+    "#GTAFunny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "write off",
+      "emoji": "💥",
+      "file": "clips/gta_moments_aura_v1/write_off.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "dofsIUgt9A8",
+        "title": "How Many Crashes Does It Take to Destroy a Car in GTA 6?",
+        "page_url": "https://www.youtube.com/watch?v=dofsIUgt9A8",
+        "uploader": "Crash Army",
+        "channel_id": "UCKZuSU_3SU52heZFcQJ3ZKA",
+        "view_count": 2086,
+        "upload_date": "20261119",
+        "resolution": "1920x1080",
+        "notes": "Wrecked truck limps through an intersection, then crashes and hits Wasted. Window 189.50-196.50. Clean 1080p, in-game HUD only, no editor chrome."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "uber",
+      "emoji": "😂",
+      "file": "clips/gta_moments_aura_v1/uber.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "vJmFmis6puU",
+        "title": "GTA 6 Fighting Physics Are INSANE! Realistic Street Fight Gameplay",
+        "page_url": "https://www.youtube.com/watch?v=vJmFmis6puU",
+        "uploader": "GTA VI Insider",
+        "channel_id": "UCPaWdMNozXDjHB7DxQ_nuog",
+        "view_count": 25469,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Pickup and carry a ragdoll down the sidewalk. Window 13.50-20.20. Clean 1080p, in-game HUD only, no editor chrome."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "they saw me",
+      "emoji": "😬",
+      "file": "clips/gta_moments_aura_v1/they_saw_me.mp4",
+      "src_start": 0.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "MkD9Ey7fx0w",
+        "title": "GTA 5 PC Gameplay - Funny Mission Fail [1080p HD]",
+        "page_url": "https://www.youtube.com/watch?v=MkD9Ey7fx0w",
+        "uploader": "JEHINC. Game Vidz",
+        "channel_id": "UCJALWh7rTjVeusF1yu_DF8g",
+        "view_count": 13111141,
+        "upload_date": "20150415",
+        "resolution": "1920x1080",
+        "notes": "Tennis couple stealth fail, official Mission Failed card (The family was alerted). Window 150.50-157.50, cut before the retry. Clean 1080p, no editor chrome."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "free hug",
+      "emoji": "🐻",
+      "file": "clips/gta_moments_aura_v1/free_hug.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "2d0r-lna09M",
+        "title": "GTA 6 Animal Rights Activists Free Polar Bear Are Then Eaten by It (Grand Theft Auto 6)",
+        "page_url": "https://www.youtube.com/watch?v=2d0r-lna09M",
+        "uploader": "TheGamingRevolution",
+        "channel_id": "UCBrY2UkXYINiBW_-Zj-jsew",
+        "view_count": 30609,
+        "upload_date": "20261119",
+        "resolution": "1920x1080",
+        "notes": "Activists unload a polar bear onto the highway, love-you subtitle, bear on the road. Window 85.00-91.70. Clean 1080p, in-game HUD and subtitles only, cut before the attack. No editor chrome."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

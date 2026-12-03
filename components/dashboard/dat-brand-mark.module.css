@@ -1,0 +1,109 @@
+/* StatSnap: logo always stays; only wordmark opacity fades. */
+.root {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 2.5rem;
+  overflow: visible;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.glyphFrame {
+  position: relative;
+  display: grid;
+  flex: 0 0 auto;
+  /* Slightly above StatSnap 24px — cloud reads clearer on the rail */
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  transition: transform var(--duration-slow, 250ms)
+    var(--ease-out-strong, var(--ease-out));
+}
+
+/* 3px nudge — same as StatSnap — centres mark on the 62px rail with nav icons */
+.root[data-collapsed="true"] .glyphFrame {
+  transform: translateX(3px);
+}
+
+.root[data-instant="true"] .glyphFrame,
+.root[data-instant="true"] .wordmark {
+  transition: none;
+}
+
+.glyph {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.glyph[data-active="true"] {
+  opacity: 1;
+}
+
+/*
+  Flying Nimbus yellow — cloud hover only.
+  clip-path wipe = color taking over.
+*/
+.glyphNimbus {
+  position: absolute;
+  inset: 0;
+  background: #ffcc33;
+  pointer-events: none;
+  -webkit-mask: url("/brand/nimbus/nimbus-mark-white.svg") center / contain
+    no-repeat;
+  mask: url("/brand/nimbus/nimbus-mark-white.svg") center / contain no-repeat;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 560ms var(--ease-out-strong, var(--ease-out));
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .glyphFrame:hover .glyphNimbus {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.wordmark {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family:
+    var(--font-geist-sans), "GeistSans", ui-sans-serif, system-ui, sans-serif;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1;
+  color: var(--ink);
+  opacity: 1;
+  transition: opacity var(--duration-hover, 150ms)
+    var(--ease-out-strong, var(--ease-out));
+}
+
+.root[data-collapsed="true"] .wordmark {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glyphFrame,
+  .wordmark,
+  .glyphNimbus {
+    transition: none;
+  }
+
+  .root[data-collapsed="true"] .glyphFrame {
+    transform: none;
+  }
+
+  .glyphFrame:hover .glyphNimbus {
+    clip-path: inset(0 100% 0 0);
+  }
+}

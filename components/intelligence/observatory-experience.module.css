@@ -1,0 +1,33 @@
+.compileButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0 0.85rem;
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: var(--muted);
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+  font-weight: 550;
+  letter-spacing: var(--tracking-label);
+  cursor: pointer;
+  transition:
+    background-color var(--duration-press) var(--ease-out),
+    color var(--duration-press) var(--ease-out);
+}
+
+.compileButton:hover:not(:disabled) {
+  background: var(--panel-soft);
+  color: var(--ink);
+}
+
+.compileButton:focus-visible {
+  outline: 2px solid var(--ring-focus);
+  outline-offset: 2px;
+}
+
+.compileButton:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}

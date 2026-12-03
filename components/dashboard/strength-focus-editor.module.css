@@ -1,0 +1,165 @@
+.root {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+  padding: 0.85rem;
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 1rem;
+  background: #1c1c1e;
+  box-shadow: var(--shadow-control);
+}
+
+.header {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.header strong {
+  color: #f5f5f7;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.header span {
+  color: #98989d;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.list input,
+.addRow input {
+  width: 100%;
+  min-height: 2.15rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 0.7rem;
+  background-color: #3a3a3c;
+  color: #f5f5f7;
+  -webkit-text-fill-color: #f5f5f7;
+  caret-color: #f5f5f7;
+  color-scheme: dark;
+  font: inherit;
+  font-size: 0.85rem;
+  opacity: 1;
+}
+
+.list input::placeholder,
+.addRow input::placeholder {
+  color: #aeaeb2;
+  -webkit-text-fill-color: #aeaeb2;
+  opacity: 1;
+}
+
+.list input:focus,
+.addRow input:focus {
+  outline: none;
+  border-color: color-mix(in srgb, #5b4dff 55%, rgb(255 255 255 / 0.18));
+  box-shadow: var(--shadow-focus);
+}
+
+.list button,
+.addRow button {
+  min-height: 2.15rem;
+  padding: 0 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: 0.7rem;
+  background-color: #3a3a3c;
+  color: #f5f5f7;
+  -webkit-text-fill-color: #f5f5f7;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 650;
+  cursor: pointer;
+  opacity: 1;
+}
+
+.list button:hover:not(:disabled),
+.addRow button:hover {
+  background-color: #48484a;
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+}
+
+.list button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.addRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.45rem;
+}
+
+.addRow button {
+  background-color: color-mix(in srgb, #5b4dff 35%, #3a3a3c);
+  border-color: color-mix(in srgb, #5b4dff 50%, rgb(255 255 255 / 0.18));
+  color: #f5f5f7;
+  -webkit-text-fill-color: #f5f5f7;
+}
+
+:global(html[data-theme="light"]) .root {
+  border-color: rgb(9 9 11 / 0.12);
+  background: #ffffff;
+}
+
+:global(html[data-theme="light"]) .header strong {
+  color: #09090b;
+}
+
+:global(html[data-theme="light"]) .header span {
+  color: #71717a;
+}
+
+:global(html[data-theme="light"]) .list input,
+:global(html[data-theme="light"]) .addRow input {
+  border-color: rgb(9 9 11 / 0.14);
+  background-color: #f4f4f6;
+  color: #09090b;
+  -webkit-text-fill-color: #09090b;
+  caret-color: #09090b;
+  color-scheme: light;
+}
+
+:global(html[data-theme="light"]) .list input::placeholder,
+:global(html[data-theme="light"]) .addRow input::placeholder {
+  color: #71717a;
+  -webkit-text-fill-color: #71717a;
+}
+
+:global(html[data-theme="light"]) .list button,
+:global(html[data-theme="light"]) .addRow button {
+  border-color: rgb(9 9 11 / 0.14);
+  background-color: #f4f4f6;
+  color: #3f3f46;
+  -webkit-text-fill-color: #3f3f46;
+}
+
+:global(html[data-theme="light"]) .list button:hover:not(:disabled),
+:global(html[data-theme="light"]) .addRow button:hover {
+  background-color: #e4e4e7;
+  color: #09090b;
+  -webkit-text-fill-color: #09090b;
+}
+
+:global(html[data-theme="light"]) .addRow button {
+  background-color: color-mix(in srgb, #5b4dff 18%, #f4f4f6);
+  border-color: color-mix(in srgb, #5b4dff 40%, rgb(9 9 11 / 0.14));
+  color: #09090b;
+  -webkit-text-fill-color: #09090b;
+}

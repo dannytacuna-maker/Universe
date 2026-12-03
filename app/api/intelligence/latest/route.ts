@@ -12,6 +12,23 @@ const privateHeaders = {
   "Cache-Control": "private, no-store",
 } as const;
 
+/** Prefer analysed edition only when it is not older than the source feed. */
+function isAnalysisCurrent(
+  analysisGeneratedAtIso: string,
+  sourceGeneratedAt: string,
+) {
+  const analysisMs = Date.parse(analysisGeneratedAtIso);
+  const sourceMs = Date.parse(sourceGeneratedAt);
+
+  if (Number.isNaN(analysisMs) || Number.isNaN(sourceMs)) {
+    return false;
+  }
+
+  // Allow same-day lag (analysis may finish minutes after ingest).
+  const maxLagMs = 36 * 60 * 60 * 1_000;
+  return analysisMs + maxLagMs >= sourceMs;
+}
+
 export async function GET() {
   if (!isIntelligenceDatabaseConfigured()) {
     return Response.json(
@@ -24,31 +41,39 @@ export async function GET() {
 
   if (!authorization.authenticated) {
     return Response.json(
-      { error: "Google sign-in is required." },
+      { error: "Sign in required." },
       { headers: privateHeaders, status: 401 },
     );
   }
 
   if (authorization.owner === null) {
     return Response.json(
-      { error: "This Google account is not authorized for Mission Control." },
+      { error: "Sign in required." },
       { headers: privateHeaders, status: 403 },
     );
   }
 
   try {
-    const weeklyBriefing = await getLatestWeeklyIntelligenceBriefing();
+    const [weeklyBriefing, sourceBriefing] = await Promise.all([
+      getLatestWeeklyIntelligenceBriefing(),
+      getLatestIntelligenceBriefing(),
+    ]);
 
-    if (weeklyBriefing !== null) {
+    if (
+      weeklyBriefing !== null &&
+      (sourceBriefing === null ||
+        isAnalysisCurrent(
+          weeklyBriefing.generatedAtIso,
+          sourceBriefing.generatedAt,
+        ))
+    ) {
       return Response.json(
         { briefing: weeklyBriefing, kind: "daily" },
         { headers: privateHeaders },
       );
     }
 
-    const briefing = await getLatestIntelligenceBriefing();
-
-    if (briefing === null) {
+    if (sourceBriefing === null) {
       return Response.json(
         { briefing: null },
         { headers: privateHeaders, status: 404 },
@@ -56,7 +81,7 @@ export async function GET() {
     }
 
     return Response.json(
-      { briefing, kind: "source" },
+      { briefing: sourceBriefing, kind: "source" },
       { headers: privateHeaders },
     );
   } catch (error: unknown) {

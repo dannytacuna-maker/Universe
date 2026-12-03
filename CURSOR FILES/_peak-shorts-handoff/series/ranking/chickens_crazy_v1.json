@@ -1,0 +1,232 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 58.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.0,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "chickens_crazy_v1",
+  "title": "Ranking the Top 5 Craziest Chicken Moments",
+  "title_emoji": "🐔",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Craziest ",
+        "color": "white"
+      },
+      {
+        "text": "Chicken",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Craziest Chicken Moments",
+  "youtube_description": "Ranking the Top 5 Craziest Chicken Moments\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#chicken",
+    "#rooster",
+    "#animals",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Longest crow",
+      "emoji": "📣",
+      "file": "clips/chickens/longest_crow.mp4",
+      "src_start": 8.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 8.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "D9izSl9euRc",
+        "title": "Longest Rooster Crow Ever!",
+        "page_url": "https://www.youtube.com/watch?v=D9izSl9euRc",
+        "uploader": "VideoBase247",
+        "channel_id": "UCD1-XuhEnjHlVwdqkKTgcmA",
+        "view_count": 439233,
+        "upload_date": "20121024",
+        "resolution": "480x266"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Rooster vs cat",
+      "emoji": "🐱",
+      "file": "clips/chickens/rooster_vs_cat.mp4",
+      "src_start": 41.0,
+      "duration": 15.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 14.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "AnhaMuajCVU",
+        "title": "Rooster Vs Cat real fight",
+        "page_url": "https://www.youtube.com/watch?v=AnhaMuajCVU",
+        "uploader": "Explore The World",
+        "channel_id": "UC15JtKadQ3o5AkPz-s5xwgQ",
+        "view_count": 4019583,
+        "upload_date": "20201118",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Chases a man",
+      "emoji": "🏃",
+      "file": "clips/chickens/rooster_chase.mp4",
+      "src_start": 92.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 10.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ByNWgi-UwFI",
+        "title": "Angry Rooster Chasing People And Animals",
+        "page_url": "https://www.youtube.com/watch?v=ByNWgi-UwFI",
+        "uploader": "Fun and Positive TV",
+        "channel_id": "UCa7VEpIYtyC2COwvfIFz-nA",
+        "view_count": 594448,
+        "upload_date": "20180729",
+        "resolution": "854x474"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Attacks the truck",
+      "emoji": "🚚",
+      "file": "clips/chickens/rooster_vehicle.mp4",
+      "src_start": 120.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 12.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "2WxzmcZftNA",
+        "title": "Crazy Rooster Attacks Man When he Tries to Get Out of his Vehicle - 1215119",
+        "page_url": "https://www.youtube.com/watch?v=2WxzmcZftNA",
+        "uploader": "RM Videos",
+        "channel_id": "UCdAeRRjq6vjnAkxatZVxxxg",
+        "view_count": 611745,
+        "upload_date": "20210822",
+        "resolution": "360x638"
+      }
+    }
+  ]
+}

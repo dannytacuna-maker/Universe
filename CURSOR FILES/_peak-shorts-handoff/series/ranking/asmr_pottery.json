@@ -1,0 +1,248 @@
+{
+  "id": "asmr_pottery",
+  "title": "Ranking Most Satisfying Pottery ASMR",
+  "youtube_title": "Ranking Most Satisfying Pottery ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Pottery",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Centering the clay",
+      "emoji": "👐",
+      "duration": 11.0,
+      "src_start": 16.0,
+      "file": "clips/asmr_pottery/ingleton_vase.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "NnEUTYwTwI8",
+        "title": "Making / Throwing a Spherical shaped Pottery vase on the wheel",
+        "page_url": "https://www.youtube.com/watch?v=NnEUTYwTwI8",
+        "uploader": "Ingleton Pottery",
+        "channel_id": "UCjqCOLOIp8HKkBxBuiQFTdw",
+        "view_count": 3424455,
+        "upload_date": "20171110",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Foot trim",
+      "emoji": "✂️",
+      "duration": 11.0,
+      "src_start": 255.0,
+      "file": "clips/asmr_pottery/oldforge_cup.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "y32sMVJ1IY4",
+        "title": "Making a Pebble Cup from start to finish - Satisfying Pottery",
+        "page_url": "https://www.youtube.com/watch?v=y32sMVJ1IY4",
+        "uploader": "Old Forge Creations",
+        "channel_id": "UC2QnGlW7XopoTg7cUa7iM8w",
+        "view_count": 3451170,
+        "upload_date": "20200511",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "The tall pull",
+      "emoji": "🏺",
+      "duration": 11.0,
+      "src_start": 40.0,
+      "file": "clips/asmr_pottery/oldforge_planter.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "OEefa-jqXRs",
+        "title": "Throwing a Large Planter - Satisfying Pottery ASMR",
+        "page_url": "https://www.youtube.com/watch?v=OEefa-jqXRs",
+        "uploader": "Old Forge Creations",
+        "channel_id": "UC2QnGlW7XopoTg7cUa7iM8w",
+        "view_count": 8846,
+        "upload_date": "20201008",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Wire off the wheel",
+      "emoji": "🌀",
+      "duration": 11.0,
+      "src_start": 476.0,
+      "file": "clips/asmr_pottery/florian_bowl.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "1Gic5nYiAjM",
+        "title": "Throwing and Turning a Pottery Bowl with Cross-sections - ASMR Version",
+        "page_url": "https://www.youtube.com/watch?v=1Gic5nYiAjM",
+        "uploader": "Florian Gadsby",
+        "channel_id": "UCqZL_f4Jp8yHnv2KNvcsWeg",
+        "view_count": 9098709,
+        "upload_date": "20210811",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "Opening a big bowl",
+      "emoji": "🥣",
+      "duration": 11.0,
+      "src_start": 201.0,
+      "file": "clips/asmr_pottery/florian_large.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "JJyJq0L5elE",
+        "title": "Throwing and Trimming a Large, Indented Stoneware Bowl - ASMR Edition",
+        "page_url": "https://www.youtube.com/watch?v=JJyJq0L5elE",
+        "uploader": "Florian Gadsby",
+        "channel_id": "UCqZL_f4Jp8yHnv2KNvcsWeg",
+        "view_count": 4894716,
+        "upload_date": "20220323",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    }
+  ]
+}

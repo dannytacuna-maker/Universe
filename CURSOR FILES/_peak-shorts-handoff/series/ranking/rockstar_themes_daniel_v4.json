@@ -1,0 +1,213 @@
+{
+  "id": "rockstar_themes_daniel_v4",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": false,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": [
+    50.0,
+    57.0
+  ],
+  "hard_max_duration": 58.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "center_blur",
+  "title": "Ranking Iconic Rockstar Theme Songs",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Iconic",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "Rockstar",
+        "color": "cyan"
+      },
+      {
+        "text": "Theme Songs",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Iconic Rockstar Theme Songs",
+  "youtube_description": "Ranking Iconic Rockstar Theme Songs\n\nClips provided by Daniel. In-game themes and title footage only. No official trailers or leaks.\n\nSources:\n5. Vice City (clip provided by Daniel)\n4. Red Dead 2 (clip provided by Daniel)\n3. GTA V (clip provided by Daniel)\n2. San Andreas (clip provided by Daniel)\n1. GTA IV (clip provided by Daniel)\n\n#RockstarGames #GTA #RDR2 #PeakShorts #shorts",
+  "hashtags": [
+    "#RockstarGames",
+    "#GTA",
+    "#RDR2",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "name": "Vice City",
+      "emoji": "\ud83c\udf05",
+      "file": "../../work/themes_daniel/5_vice_city.mov",
+      "src_start": 0.2,
+      "duration": 10.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "frame_mode": "center_blur",
+      "source": {
+        "provider": "Local recording",
+        "license": "Provided by Daniel",
+        "attribution_required": false,
+        "id": "daniel_theme_vice_city_v2",
+        "title": "Vice City title theme (clip provided by Daniel)",
+        "page_url": "",
+        "uploader": "Daniel",
+        "channel_id": "",
+        "view_count": 0,
+        "upload_date": "20261128",
+        "resolution": "1180x1180",
+        "notes": "Window 0.20-10.20: Rockstar North card, official fade, palm sunset comes into focus, logo writes on, hold of the full Vice City title. Cuts before the 10.30 black and the cropped opening-credit typography."
+      }
+    },
+    {
+      "rank": 4,
+      "name": "Red Dead 2",
+      "emoji": "\ud83e\udd20",
+      "file": "../../work/themes_daniel/4_rdr2.mov",
+      "src_start": 0.1,
+      "duration": 11.4,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "frame_mode": "center_blur",
+      "source": {
+        "provider": "Local recording",
+        "license": "Provided by Daniel",
+        "attribution_required": false,
+        "id": "daniel_theme_rdr2_v2",
+        "title": "Red Dead 2 theme (clip provided by Daniel)",
+        "page_url": "",
+        "uploader": "Daniel",
+        "channel_id": "",
+        "view_count": 0,
+        "upload_date": "20261128",
+        "resolution": "1180x1180",
+        "notes": "Window 0.10-11.50 on the static official score artwork, covering the opening phrase, the mid-clip pause, the swell, and the return. Clip is 11.83 s so this uses nearly all of it."
+      }
+    },
+    {
+      "rank": 3,
+      "name": "GTA V",
+      "emoji": "\ud83c\udf06",
+      "file": "../../work/themes_daniel/3_gta_v.mov",
+      "src_start": 0.15,
+      "duration": 10.65,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "frame_mode": "center_blur",
+      "source": {
+        "provider": "Local recording",
+        "license": "Provided by Daniel",
+        "attribution_required": false,
+        "id": "daniel_theme_gta_v_v2",
+        "title": "GTA V theme (clip provided by Daniel)",
+        "page_url": "",
+        "uploader": "Daniel",
+        "channel_id": "",
+        "view_count": 0,
+        "upload_date": "20261128",
+        "resolution": "1180x1180",
+        "notes": "Window 0.15-10.80, nearly the full 10.92 s clip, over the official cover art (static)."
+      }
+    },
+    {
+      "rank": 2,
+      "name": "San Andreas",
+      "emoji": "\ud83c\udf34",
+      "file": "../../work/themes_daniel/2_san_andreas.mov",
+      "src_start": 0.2,
+      "duration": 11.6,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "frame_mode": "center_blur",
+      "source": {
+        "provider": "Local recording",
+        "license": "Provided by Daniel",
+        "attribution_required": false,
+        "id": "daniel_theme_san_andreas_v2",
+        "title": "San Andreas theme (clip provided by Daniel)",
+        "page_url": "",
+        "uploader": "Daniel",
+        "channel_id": "",
+        "view_count": 0,
+        "upload_date": "20261128",
+        "resolution": "1180x1180",
+        "notes": "Window 0.20-11.80: official CJ cover with the San Andreas logo, then CJ on the bike. Cuts before Big Smoke at 12.20."
+      }
+    },
+    {
+      "rank": 1,
+      "name": "GTA IV",
+      "emoji": "\ud83d\uddfd",
+      "file": "../../work/themes_daniel/1_gta_iv.mov",
+      "src_start": 0.25,
+      "duration": 12.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "frame_mode": "center_blur",
+      "source": {
+        "provider": "Local recording",
+        "license": "Provided by Daniel",
+        "attribution_required": false,
+        "id": "daniel_theme_gta_iv_v4",
+        "title": "GTA IV theme, original clip played as is (provided by Daniel)",
+        "page_url": "",
+        "uploader": "Daniel",
+        "channel_id": "",
+        "view_count": 0,
+        "upload_date": "20261128",
+        "resolution": "1180x1180",
+        "notes": "Original 1_gta_iv.mov played continuously from 0.25 to 12.25 with its own synced audio. No freeze, zoom, splice, or desynced audio. The window includes the official logo, the official black and silence, the theme hook returning, and the tracksuit portrait."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

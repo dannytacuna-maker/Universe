@@ -47,7 +47,7 @@ function statusAfterCheckIn(status: ReadingBookStatus): ReadingBookStatus {
   }
 }
 
-function assertReadingCheckIn(input: NewReadingSession, totalPages: number) {
+function assertReadingCheckIn(input: NewReadingSession) {
   const durationMinutes = Math.round(input.durationMinutes);
   const startPage = Math.round(input.startPage);
   const endPage = Math.round(input.endPage);
@@ -61,8 +61,7 @@ function assertReadingCheckIn(input: NewReadingSession, totalPages: number) {
     !Number.isInteger(startPage) ||
     !Number.isInteger(endPage) ||
     startPage < 0 ||
-    endPage < 0 ||
-    endPage > totalPages
+    endPage < 0
   ) {
     throw new Error("Enter a valid page and reading time.");
   }
@@ -70,6 +69,18 @@ function assertReadingCheckIn(input: NewReadingSession, totalPages: number) {
   if (!hasNote && !hasTime && !hasPages) {
     throw new Error("Add a page update, time, or note to record.");
   }
+}
+
+/** Grow total pages when check-in lands past a missing/stale page count. */
+function resolveTotalPagesAfterCheckIn(
+  existingTotalPages: number,
+  endPage: number,
+) {
+  const safeTotal = Math.max(0, Math.round(existingTotalPages));
+  const safeEnd = Math.max(0, Math.round(endPage));
+  if (safeTotal < 1) return Math.max(safeEnd, 1);
+  if (safeEnd > safeTotal) return safeEnd;
+  return safeTotal;
 }
 
 export async function listReadingLibraryData(): Promise<ReadingLibraryData> {
@@ -215,11 +226,12 @@ export async function saveReadingSession(input: NewReadingSession) {
       throw new Error("Choose a book that is still in your library.");
     }
 
-    assertReadingCheckIn(input, book.totalPages);
+    assertReadingCheckIn(input);
 
     const durationMinutes = Math.round(input.durationMinutes);
     const startPage = Math.round(input.startPage);
     const endPage = Math.round(input.endPage);
+    const totalPages = resolveTotalPagesAfterCheckIn(book.totalPages, endPage);
     const now = new Date().toISOString();
     const session: ReadingSession = {
       ...input,
@@ -234,8 +246,9 @@ export async function saveReadingSession(input: NewReadingSession) {
     };
     const updatedBook: ReadingBook = {
       ...book,
-      currentPage: Math.min(Math.max(endPage, 0), book.totalPages),
+      currentPage: Math.min(Math.max(endPage, 0), totalPages),
       status: statusAfterCheckIn(book.status),
+      totalPages,
       updatedAt: now,
     };
     const writeTransaction = database.transaction(
@@ -280,11 +293,12 @@ export async function updateReadingSession(input: ReadingSessionUpdate) {
       throw new Error("This reading session is no longer available.");
     }
 
-    assertReadingCheckIn(input, book.totalPages);
+    assertReadingCheckIn(input);
 
     const durationMinutes = Math.round(input.durationMinutes);
     const startPage = Math.round(input.startPage);
     const endPage = Math.round(input.endPage);
+    const totalPages = resolveTotalPagesAfterCheckIn(book.totalPages, endPage);
     const updated: ReadingSession = {
       ...existing,
       ...input,
@@ -295,9 +309,19 @@ export async function updateReadingSession(input: ReadingSessionUpdate) {
       startPage: Math.min(startPage, endPage),
       updatedAt: new Date().toISOString(),
     };
+    const updatedBook: ReadingBook = {
+      ...book,
+      currentPage: Math.min(Math.max(endPage, 0), totalPages),
+      totalPages,
+      updatedAt: updated.updatedAt,
+    };
     sessionStore.put(updated);
+    bookStore.put(updatedBook);
     await transactionComplete(transaction);
-    await queueMissionRecordUpsert(sessionStoreName, updated);
+    await Promise.all([
+      queueMissionRecordUpsert(sessionStoreName, updated),
+      queueMissionRecordUpsert(bookStoreName, updatedBook),
+    ]);
     return updated;
   } finally {
     database.close();

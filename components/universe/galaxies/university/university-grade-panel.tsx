@@ -114,7 +114,7 @@ export function UniversityGradePanel({
     >
       <header className={styles.sectionHeading}>
         <div>
-          <span>Grades</span>
+          <span>Scores · Canvas may be incomplete</span>
           <h3 id="university-grades-title">Trajectory</h3>
         </div>
         <strong className={styles.trajectoryValue}>

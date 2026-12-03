@@ -1,0 +1,176 @@
+{
+  "id": "rockstar_theme_songs_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Iconic Rockstar Theme Songs",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Iconic",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "Rockstar",
+        "color": "cyan"
+      },
+      {
+        "text": "Theme Songs",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Iconic Rockstar Theme Songs",
+  "youtube_description": "Ranking Iconic Rockstar Theme Songs\n\nClips use in-game opening themes and title cards from player uploads. No movie, TV, news, or label music.\n\nSources:\n5. JamesInDigital - https://www.youtube.com/watch?v=M4g9vf3gX5E\n4. PegaDrone - https://www.youtube.com/watch?v=v-Q2bYJJvO4\n3. DrumMagGames - https://www.youtube.com/watch?v=IX7KPUMbPDw\n2. REVIVAL - https://www.youtube.com/watch?v=z2PNEpS6cwI\n\n#RockstarGames #GTA #RDR2 #PeakShorts #shorts",
+  "hashtags": [
+    "#RockstarGames",
+    "#GTA",
+    "#RDR2",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "class clown",
+      "emoji": "🎒",
+      "file": "clips/rockstar_theme_songs_aura_v1/bully.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "M4g9vf3gX5E",
+        "title": "Bully Scholarship Edition Intro",
+        "page_url": "https://www.youtube.com/watch?v=M4g9vf3gX5E",
+        "uploader": "JamesInDigital",
+        "channel_id": "UCmHYYWodYBL0tQ5gHekrPRw",
+        "view_count": 93519,
+        "upload_date": "20130815",
+        "resolution": "1920x1080",
+        "notes": "Official Bully Scholarship Edition title card, then the intro cinematic continues. Window 33.80-40.50. Clean 1080p, no editor marks."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "gunslinger",
+      "emoji": "🤠",
+      "file": "clips/rockstar_theme_songs_aura_v1/rdr2.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "v-Q2bYJJvO4",
+        "title": "Red Dead Redemption II Opening Intro and Loading Screen PC",
+        "page_url": "https://www.youtube.com/watch?v=v-Q2bYJJvO4",
+        "uploader": "PegaDrone",
+        "channel_id": "UCS1Al4H7YjI0iu8xoAdhDbw",
+        "view_count": 3209,
+        "upload_date": "20221231",
+        "resolution": "1920x1080",
+        "notes": "Official RDR2 intro revolver close-up into the Rockstar mark. Window 6.00-12.70. Clean 1080p, avoided the later pause glitch."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "welcome home",
+      "emoji": "🌴",
+      "file": "clips/rockstar_theme_songs_aura_v1/gtav.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "IX7KPUMbPDw",
+        "title": "GTA V - Opening Credits (HD)",
+        "page_url": "https://www.youtube.com/watch?v=IX7KPUMbPDw",
+        "uploader": "DrumMagGames",
+        "channel_id": "UCQ_g8d6x5Cc1Ac101GX0YxA",
+        "view_count": 7492,
+        "upload_date": "20200421",
+        "resolution": "1920x1080",
+        "notes": "Official GTA V opening credits over Michael's intro, theme in the audio. Window 26.00-32.70. Clean 1080p, official credit names only."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "liberty nights",
+      "emoji": "🗽",
+      "file": "clips/rockstar_theme_songs_aura_v1/gtaiv.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.47,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "z2PNEpS6cwI",
+        "title": "Grand Theft Auto IV - Soviet Connection Intro",
+        "page_url": "https://www.youtube.com/watch?v=z2PNEpS6cwI",
+        "uploader": "REVIVAL",
+        "channel_id": "UC7oVYeHFVszBhLUs7pa7YVQ",
+        "view_count": 328392,
+        "upload_date": "20170330",
+        "resolution": "1280x720",
+        "notes": "Official GTA IV title logo slam over the Liberty City skyline. Window 107.00-113.70. Clean 720p, no editor marks."
+      }
+    }
+  ]
+}

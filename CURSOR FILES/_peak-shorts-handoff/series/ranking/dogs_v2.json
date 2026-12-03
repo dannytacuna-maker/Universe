@@ -1,0 +1,274 @@
+{
+  "id": "dogs_v2",
+  "title": "Ranking Funniest Dog Moments",
+  "youtube_title": "Ranking Funniest Dog Moments #Shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Dog",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "play_order": [
+    4,
+    6,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 21.6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "Peak Shorts",
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "I can explain",
+      "emoji": "\ud83d\ude0c",
+      "duration": 6.0,
+      "src_start": 1.0,
+      "focus_x": 0.52,
+      "focus_y": 0.55,
+      "zoom": 1.06,
+      "punch_at": 4.4,
+      "punch_zoom": 1.14,
+      "punch_shake": 1.0,
+      "cut_sfx": "whoosh",
+      "sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 0.3,
+          "volume": 0.5
+        },
+        {
+          "name": "oh_no",
+          "at": 4.4,
+          "volume": 0.82
+        },
+        {
+          "name": "punch_thud",
+          "at": 4.4,
+          "volume": 0.7
+        }
+      ],
+      "file": "clips/dogs_v2/guilty_mess.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "DH2DgD9Rdi0",
+        "title": "Golden Retriever Looks Guilty After Being Caught Making a Mess",
+        "page_url": "https://www.youtube.com/watch?v=DH2DgD9Rdi0",
+        "uploader": "Storyful Viral",
+        "channel_id": "UC5ovaFtNA0Jbq7mf0vdKYjg",
+        "view_count": 3447490,
+        "upload_date": "20190927",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "480x480"
+      }
+    },
+    {
+      "rank": 6,
+      "punchline": "Nail clippers",
+      "emoji": "\ud83d\udc80",
+      "duration": 3.4667,
+      "src_start": 2.7,
+      "src_crop": [
+        436,
+        100,
+        406,
+        510
+      ],
+      "focus_x": 0.58,
+      "focus_y": 0.55,
+      "zoom": 1.04,
+      "punch_at": 2.65,
+      "punch_zoom": 1.1,
+      "punch_shake": 1.15,
+      "cut_sfx": "whoosh",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 2.65,
+          "volume": 0.88
+        },
+        {
+          "name": "punch_thud",
+          "at": 2.65,
+          "volume": 0.72
+        }
+      ],
+      "file": "clips/dogs_v2/shiba_scream.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "5Ykf6nO9310",
+        "title": "Dramatic Shiba Inu Scream at Vet while Getting Nails Clipped",
+        "page_url": "https://www.youtube.com/watch?v=5Ykf6nO9310",
+        "uploader": "Pet On Tube",
+        "channel_id": "UCRUJowFWBnYEe4HT6cdp7hQ",
+        "view_count": 252487,
+        "upload_date": "20190311",
+        "note": "Repost of a Douyin/TikTok. Source watermark cropped.",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Learning to howl",
+      "emoji": "\ud83d\ude2d",
+      "duration": 3.6,
+      "src_start": 15.3,
+      "focus_x": 0.38,
+      "focus_y": 0.4,
+      "zoom": 1.18,
+      "punch_at": 3.1,
+      "punch_zoom": 1.13,
+      "punch_shake": 0.85,
+      "cut_sfx": "whoosh",
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 3.1,
+          "volume": 0.78
+        },
+        {
+          "name": "punch_thud",
+          "at": 3.1,
+          "volume": 0.65
+        }
+      ],
+      "file": "clips/dogs_v2/beagle_howl.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "PrAm5YVvXx8",
+        "title": "Beagle puppy learning to howl",
+        "page_url": "https://www.youtube.com/watch?v=PrAm5YVvXx8",
+        "uploader": "Mikael Cramer",
+        "channel_id": "UC0x5BzAyC-Tg_8qp0kCA58A",
+        "view_count": 19913489,
+        "upload_date": "20140310",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Bath time",
+      "emoji": "\ud83d\ude24",
+      "duration": 3.5333,
+      "src_start": 50.1,
+      "focus_x": 0.58,
+      "focus_y": 0.52,
+      "zoom": 1.04,
+      "punch_at": 0.95,
+      "punch_zoom": 1.1,
+      "punch_shake": 1.05,
+      "cut_sfx": "whoosh",
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 0.95,
+          "volume": 0.84
+        },
+        {
+          "name": "punch_thud",
+          "at": 0.95,
+          "volume": 0.68
+        }
+      ],
+      "file": "clips/dogs_v2/husky_tantrum.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "i82528KGDdo",
+        "title": "Siberian Husky temper tantrum",
+        "page_url": "https://www.youtube.com/watch?v=i82528KGDdo",
+        "uploader": "Zeus The Stubborn Husky",
+        "channel_id": "UC2DX6_xDPOh-SFP1-Zj_6kQ",
+        "view_count": 35736603,
+        "upload_date": "20160103",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "He said NO",
+      "emoji": "\ud83d\udde3\ufe0f",
+      "duration": 2.5,
+      "src_start": 16.7,
+      "focus_x": 0.6,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 1.5,
+      "punch_zoom": 1.08,
+      "punch_shake": 0.9,
+      "freeze_end": 2.5,
+      "cut_sfx": "whoosh",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 1.5,
+          "volume": 0.9
+        },
+        {
+          "name": "punch_thud",
+          "at": 1.5,
+          "volume": 0.72
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "record_scratch",
+          "volume": 0.8
+        },
+        {
+          "name": "dramatic_ding",
+          "volume": 0.78
+        },
+        {
+          "name": "aura",
+          "volume": 0.7
+        }
+      ],
+      "file": "clips/dogs_v2/mishka_no.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "gRw-lfXy_tQ",
+        "title": "Mishka are you stupid? \"NOOOOOOOOOO!\" - Husky Dog Talking",
+        "page_url": "https://www.youtube.com/watch?v=gRw-lfXy_tQ",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 33082200,
+        "upload_date": "20100126",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "788x480"
+      }
+    }
+  ]
+}

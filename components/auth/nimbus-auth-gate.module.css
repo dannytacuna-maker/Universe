@@ -1,0 +1,362 @@
+.gate {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 2.75rem 1.25rem;
+  overflow: hidden;
+  background:
+    radial-gradient(90% 70% at 50% 0%, #1a1730 0%, transparent 58%),
+    #07070a;
+  color: #f4f4f7;
+}
+
+.atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(42% 36% at 22% 18%, rgba(91, 77, 255, 0.28), transparent 70%),
+    radial-gradient(46% 40% at 88% 86%, rgba(42, 33, 88, 0.42), transparent 72%),
+    radial-gradient(34% 30% at 50% 48%, rgba(255, 255, 255, 0.05), transparent 72%);
+}
+
+.glowA,
+.glowB,
+.grain {
+  display: none;
+}
+
+.stage {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 26.5rem);
+}
+
+.cardStack {
+  position: relative;
+  padding-top: 5.25rem;
+}
+
+.perch {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: grid;
+  place-items: start center;
+  width: 8.5rem;
+  height: 8.5rem;
+  margin-inline: auto;
+  pointer-events: none;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 1.75rem;
+  background: #ffffff;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.65),
+    0 30px 84px rgba(0, 0, 0, 0.46),
+    0 10px 30px rgba(91, 77, 255, 0.12);
+  transition:
+    box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    min-height 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card[data-step="sign-in"] {
+  min-height: 36rem;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.8),
+      0 36px 96px rgba(0, 0, 0, 0.5),
+      0 14px 40px rgba(91, 77, 255, 0.16);
+  }
+}
+
+.card:focus-within {
+  box-shadow:
+    0 0 0 3px rgba(91, 77, 255, 0.22),
+    0 30px 84px rgba(0, 0, 0, 0.46),
+    0 10px 30px rgba(91, 77, 255, 0.14);
+}
+
+/* Hands sit on the stack rim so the card can use overflow:hidden for full rounding */
+.grips {
+  position: absolute;
+  z-index: 4;
+  top: 5.25rem;
+  left: 50%;
+  width: 5.6rem;
+  height: 1.35rem;
+  transform: translate(-50%, -62%);
+  pointer-events: none;
+}
+
+.hand {
+  position: absolute;
+  top: 0;
+  width: 1.45rem;
+  height: 1.05rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #b4a8ff 0%, #7a6af8 48%, #5344c8 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+.hand[data-side="left"] {
+  left: 0;
+  transform: rotate(-8deg);
+}
+
+.hand[data-side="right"] {
+  right: 0;
+  transform: rotate(8deg);
+}
+
+.brand {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  padding: 2.2rem 1.65rem 1.45rem;
+  text-align: center;
+  background: transparent;
+  box-shadow: inset 0 -1px 0 rgba(17, 16, 51, 0.06);
+  border-radius: 1.65rem 1.65rem 0 0;
+}
+
+.appIcon {
+  display: block;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 1.05rem;
+  object-fit: cover;
+  box-shadow:
+    0 10px 24px rgba(91, 77, 255, 0.18),
+    0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.wordmark {
+  margin: 0.35rem 0 0;
+  color: #111033;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.lede {
+  margin: 0.35rem 0 0;
+  max-width: 19.5rem;
+  color: #111033;
+  font-size: 1.08rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+
+.support {
+  margin: 0;
+  max-width: 21rem;
+  color: rgba(17, 16, 51, 0.55);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.panel {
+  position: relative;
+  display: grid;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 0 0 1.75rem 1.75rem;
+}
+
+.welcome {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 0.85rem 1.55rem 1.35rem;
+  overflow: hidden;
+}
+
+.form {
+  display: grid;
+  align-content: start;
+  gap: 1.05rem;
+  width: 100%;
+  padding: 1.35rem 1.55rem 1.7rem;
+  text-align: left;
+}
+
+.field {
+  display: grid;
+  gap: 0.42rem;
+}
+
+.field > span {
+  color: rgba(17, 16, 51, 0.5);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.field > input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.8rem 0.95rem;
+  border: 0;
+  border-radius: 0.9rem;
+  background: #f4f3f8;
+  color: #111033;
+  font: inherit;
+  font-size: 0.97rem;
+  box-shadow: inset 0 0 0 1px rgba(17, 16, 51, 0.08);
+  transition:
+    background-color 180ms ease-out,
+    box-shadow 180ms ease-out;
+}
+
+.field > input::placeholder {
+  color: transparent;
+  opacity: 0;
+}
+
+.field > input:hover {
+  background: #efedf5;
+}
+
+.field > input:focus-visible {
+  outline: none;
+  background: #fff;
+  box-shadow:
+    inset 0 0 0 1px rgba(91, 77, 255, 0.55),
+    0 0 0 4px rgba(91, 77, 255, 0.14);
+}
+
+.error {
+  margin: 0;
+  color: #c43b3b;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.submitRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.45rem;
+}
+
+.successButton {
+  position: relative;
+  display: block;
+  height: 3rem;
+  min-height: 3rem;
+  max-width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #8b7cff 0%, #5b4dff 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 10px 24px rgba(91, 77, 255, 0.28);
+}
+
+.successButton:disabled {
+  cursor: progress;
+}
+
+.successButton[data-phase="success"] {
+  cursor: default;
+}
+
+.submitLabel,
+.submitDone {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.submitDone {
+  color: #04140a;
+}
+
+.submitDone svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.submitSpin {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: -0.675rem 0 0 -0.675rem;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgba(255, 255, 255, 0) 0 10%,
+    #fff 85%,
+    rgba(255, 255, 255, 0) 85%
+  );
+  -webkit-mask: radial-gradient(circle closest-side, transparent 68%, #000 72%);
+  mask: radial-gradient(circle closest-side, transparent 68%, #000 72%);
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .successButton:hover:not(:disabled) {
+    filter: brightness(1.06);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.32),
+      0 12px 28px rgba(91, 77, 255, 0.34);
+  }
+}
+
+.successButton:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .field > input,
+  .successButton {
+    transition: none;
+  }
+
+  .successButton:not(:disabled):active {
+    transform: none;
+  }
+}

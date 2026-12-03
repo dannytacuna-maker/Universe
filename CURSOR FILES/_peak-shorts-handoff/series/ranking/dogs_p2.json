@@ -1,0 +1,249 @@
+{
+  "id": "dogs_p2",
+  "title": "Ranking Funniest Dog Moments Part 2",
+  "youtube_title": "Ranking Funniest Dog Moments Part 2 #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Dog",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments Pt 2",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#dogs",
+    "#animals"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.42,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "The glue test",
+      "emoji": "🧴",
+      "duration": 11.0,
+      "src_start": 18.0,
+      "file": "clips/dogs_p2/denver_cheese.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 5.0,
+          "volume": 0.48
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "Aw_1V1yguvE",
+        "title": "Denver the Guilty Dog gives the McCheesy",
+        "page_url": "https://www.youtube.com/watch?v=Aw_1V1yguvE",
+        "uploader": "Denver the Guilty Dog",
+        "channel_id": "UCb9FZWy5rKHYQh4jpwUS61Q",
+        "view_count": 7034466,
+        "upload_date": "20150711",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.3,
+      "focus_y": 0.62,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.62,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "He found the camera",
+      "emoji": "📷",
+      "duration": 11.0,
+      "src_start": 12.0,
+      "file": "clips/dogs_p2/puppy_cam.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 7.0,
+          "volume": 0.48
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "Dj5o17kMBDU",
+        "title": "Golden Retriever discovers his puppy cam...",
+        "page_url": "https://www.youtube.com/watch?v=Dj5o17kMBDU",
+        "uploader": "BVIRAL",
+        "channel_id": "UCBsL0f1FZylqqhuKs5jhXCQ",
+        "view_count": 10036341,
+        "upload_date": "20210908",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.42,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Playtime is over",
+      "emoji": "🐾",
+      "duration": 11.0,
+      "src_start": 5.0,
+      "file": "clips/dogs_p2/playtime_over.mp4",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 6.0,
+          "volume": 0.6
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "T5CAh-zen_M",
+        "title": "Golden Retriever Dad Tells Daughter Playtime is Over",
+        "page_url": "https://www.youtube.com/watch?v=T5CAh-zen_M",
+        "uploader": "Odin & Sassa",
+        "channel_id": "UC3VobmLQ8QKPghlcQKrwe5A",
+        "view_count": 26994384,
+        "upload_date": "20210422",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Snow tunnel",
+      "emoji": "❄️",
+      "duration": 11.0,
+      "src_start": 22.0,
+      "file": "clips/dogs_p2/corgi_tunnel.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 4.0,
+          "volume": 0.5
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "REM3sD7FatY",
+        "title": "Corgi Snow Tunnel",
+        "page_url": "https://www.youtube.com/watch?v=REM3sD7FatY",
+        "uploader": "J Drew",
+        "channel_id": "UCCmLjMi7dBIMVKBUqFLWGzw",
+        "view_count": 29814863,
+        "upload_date": "20101228",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "960x720"
+      }
+    },
+    {
+      "focus_x": 0.48,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "He figured it out",
+      "emoji": "🚗",
+      "duration": 11.0,
+      "src_start": 6.0,
+      "file": "clips/dog_vet/gsd_realizes.mp4",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 5.0,
+          "volume": 0.65
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "g49HOqVTbB4",
+        "title": "German Shepherd suddenly realizes he is at the vet",
+        "page_url": "https://www.youtube.com/watch?v=g49HOqVTbB4",
+        "uploader": "xDBA3x",
+        "channel_id": "UCeSjCyMNYiJq0J7ZZRxXCCQ",
+        "view_count": 50602913,
+        "upload_date": "20140911",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

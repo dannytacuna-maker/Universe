@@ -1,0 +1,227 @@
+{
+  "id": "donkeys",
+  "style": "ref_hardcut",
+  "title": "Ranking Funniest Donkey Moments",
+  "title_emoji": "🫏",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Donkey",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.1,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#animals",
+    "#donkeys",
+    "#pets"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Coming in hot",
+      "emoji": "🏃",
+      "file": "clips/donkeys/happy_to_see.mp4",
+      "src_start": 13.2,
+      "duration": 6.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "RJ-L831MBhc",
+        "title": "Donkey happy to see anyone (FUNNY)",
+        "page_url": "https://www.youtube.com/watch?v=RJ-L831MBhc",
+        "uploader": "thejc951",
+        "channel_id": "UCFgXZqkgE_7_T7lisOkRbFA",
+        "view_count": 3377558,
+        "upload_date": "20110605",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "480x360"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Hee haw",
+      "emoji": "📢",
+      "file": "clips/donkeys/donkey_sound.mp4",
+      "src_start": 2.2,
+      "duration": 6.4,
+      "focus_x": 0.45,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 1.3,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "NdCxHJIYz8I",
+        "title": "Donkey sound jackass noise",
+        "page_url": "https://www.youtube.com/watch?v=NdCxHJIYz8I",
+        "uploader": "Sound of Donkey Noise farm animal",
+        "channel_id": "UCi6lHnSZh_EXimO7hqm8H7A",
+        "view_count": 12633689,
+        "upload_date": "20170623",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "The laugh",
+      "emoji": "😂",
+      "file": "clips/donkeys/laughing_donkey.mp4",
+      "src_start": 0.2,
+      "duration": 6.2,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "0sbggLX4qKo",
+        "title": "Laughing Donkey",
+        "page_url": "https://www.youtube.com/watch?v=0sbggLX4qKo",
+        "uploader": "TheKayakingkid",
+        "channel_id": "UCQqIM5I23p_i4CaMsPGR4Ow",
+        "view_count": 876621,
+        "upload_date": "20140304",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Got your ear",
+      "emoji": "😘",
+      "file": "clips/donkeys/licks_face.mp4",
+      "src_start": 87.6,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "ZZnqLi0rSQg",
+        "title": "Donkey Starts Licking Owner's Face When He Questions Him About Breaking into Feed Shed - 1189217",
+        "page_url": "https://www.youtube.com/watch?v=ZZnqLi0rSQg",
+        "uploader": "RM Videos",
+        "channel_id": "UCdAeRRjq6vjnAkxatZVxxxg",
+        "view_count": 3580302,
+        "upload_date": "20210408",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "404x720"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "The toss",
+      "emoji": "🎯",
+      "file": "clips/donkeys/pirate_chicken.mp4",
+      "src_start": 80.5,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 4.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 4.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "NBdhNL8WFe4",
+        "title": "Donkey Goes Crazy for Peg-Legged Pirate Chicken || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=NBdhNL8WFe4",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 2852032,
+        "upload_date": "20240328",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "360x640"
+      }
+    }
+  ]
+}

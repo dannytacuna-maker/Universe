@@ -1,0 +1,264 @@
+{
+  "id": "explode_fast",
+  "title": "Ranking Funniest Exploding Food Moments",
+  "title_emoji": "\ud83e\udd23",
+  "youtube_title": "Ranking Funniest Exploding Food Moments \ud83e\udd23 #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Exploding Food",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "hook": "(#1 is the biggest boom)",
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 23.0,
+  "transition": "rgb_glitch",
+  "transition_duration": 0.25,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#fail",
+    "#food",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.55,
+      "rank": 5,
+      "punchline": "Mentos street geyser",
+      "emoji": "\ud83d\ude80",
+      "duration": 4.5,
+      "src_start": 26.8,
+      "punch_at": 4.2,
+      "file": "clips/explode_fast/weiss_rocket.mp4",
+      "sfx": [
+        {
+          "name": "piuw",
+          "at": 4.2,
+          "volume": 0.46,
+          "max_dur": 0.8
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "XfrGgdu2hN0",
+        "title": "DIET COKE & MENTOS ROCKET EXPERIMENT!",
+        "page_url": "https://www.youtube.com/watch?v=XfrGgdu2hN0",
+        "uploader": "THE WEISS LIFE",
+        "channel_id": "UC_0mlge_fLewbr5P8YEL2tA",
+        "view_count": 28373,
+        "upload_date": "20140714",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.52,
+      "rank": 4,
+      "punchline": "Microwave door blows",
+      "emoji": "\ud83d\udca5",
+      "duration": 4.0,
+      "src_start": 6.0,
+      "punch_at": 3.0,
+      "file": "clips/explode_fast/microwave_boom.mp4",
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 3.0,
+          "volume": 0.44,
+          "max_dur": 1.15
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "I3JqTbXt65g",
+        "title": "MICROWAVE EXPLOSION!! (Dangerious)",
+        "page_url": "https://www.youtube.com/watch?v=I3JqTbXt65g",
+        "uploader": "Microwave Guy",
+        "channel_id": "UC8qWouUUob3ljnaoj1okOgg",
+        "view_count": 490541,
+        "upload_date": "20160713",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.62,
+      "rank": 3,
+      "punchline": "Dog pops the balloon",
+      "emoji": "\ud83c\udf88",
+      "duration": 4.8,
+      "src_start": 16.6,
+      "punch_at": 4.2,
+      "file": "clips/scared_pets/water_balloon.mp4",
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 4.2,
+          "volume": 0.46
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "ukH-oGo5BW8",
+        "title": "Gigantic water balloon popped by a dog",
+        "page_url": "https://www.youtube.com/watch?v=ukH-oGo5BW8",
+        "uploader": "MPEC Gaming",
+        "channel_id": "UCcRW7ViiPb35Y7A9nAyrn5Q",
+        "view_count": 48581676,
+        "upload_date": "20130821",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.62,
+      "rank": 2,
+      "punchline": "Rubber-band watermelon",
+      "emoji": "\ud83c\udf49",
+      "duration": 4.0,
+      "src_start": 97.0,
+      "punch_at": 3.15,
+      "file": "clips/explode_fast/brandon_melon.mp4",
+      "sfx": [
+        {
+          "name": "metal_pipe_clang",
+          "at": 3.15,
+          "volume": 0.44,
+          "max_dur": 1.15
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "azA_zYYYy7I",
+        "title": "EXPLODING A WATERMELON WITH RUBBER BANDS!",
+        "page_url": "https://www.youtube.com/watch?v=azA_zYYYy7I",
+        "uploader": "Imbrandonfarris",
+        "channel_id": "UC3v6sjWuPxtW36jQ-if4OuA",
+        "view_count": 10114685,
+        "upload_date": "20200528",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "zoom": 1.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "focus_y": 0.52,
+      "rank": 1,
+      "punchline": "Mentos table launch",
+      "emoji": "\ud83c\udf7e",
+      "duration": 5.0,
+      "src_start": 24.0,
+      "punch_at": 4.0,
+      "file": "clips/explode_fast/uncle_rob_mentos.mp4",
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 4.0,
+          "volume": 0.46,
+          "max_dur": 1.2
+        },
+        {
+          "name": "faaah",
+          "at": 4.2,
+          "volume": 0.4,
+          "max_dur": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "ByqRK5JRkI8",
+        "title": "Largest Mentos and Cola Experiment",
+        "page_url": "https://www.youtube.com/watch?v=ByqRK5JRkI8",
+        "uploader": "Uncle Rob",
+        "channel_id": "UCPSfjD7o1CQZXzdAy56c8kg",
+        "view_count": 634693,
+        "upload_date": "20160305",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "dogcat",
+  "title": "Ranking Funniest Dog vs Cat Moments",
+  "youtube_title": "Ranking Funniest Dog vs Cat Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Dog vs Cat",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#cat",
+    "#dog",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Street brawl",
+      "emoji": "😼",
+      "duration": 11.0,
+      "src_start": 0.1,
+      "focus_x": 0.5,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 3.8,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.95,
+          "volume": 0.52
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.8,
+          "volume": 0.72
+        },
+        {
+          "name": "laugh_meme",
+          "at": 3.95,
+          "volume": 0.44,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/dogcat/dog_cat_fight.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "4UB482-nxC4",
+        "title": "Dog and cat fight",
+        "page_url": "https://www.youtube.com/watch?v=4UB482-nxC4",
+        "uploader": "Cecilie Andreassen",
+        "channel_id": "UCK4KWNVsVJwUSCCsuY8dPPg",
+        "view_count": 13303414,
+        "upload_date": "20131127",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "First meeting",
+      "emoji": "🐾",
+      "duration": 11.0,
+      "src_start": 82.5,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 3.7,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 2.9,
+          "volume": 0.52,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.7,
+          "volume": 0.72
+        },
+        {
+          "name": "wow",
+          "at": 3.85,
+          "volume": 0.5,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/dogcat/cat_reaction_puppies.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "XPGszel4E5w",
+        "title": "Funny Cat Reaction to Puppies [Kitty sees them for the First Time]",
+        "page_url": "https://www.youtube.com/watch?v=XPGszel4E5w",
+        "uploader": "The Fluffiest",
+        "channel_id": "UCIqXzQ2-SLOkD6-aMGYd8KA",
+        "view_count": 29116192,
+        "upload_date": "20211108",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "Husky got cooked",
+      "emoji": "😹",
+      "duration": 11.0,
+      "src_start": 82.0,
+      "focus_x": 0.58,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 4.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "oh_no",
+          "at": 2.95,
+          "volume": 0.5,
+          "align": false
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.0,
+          "volume": 0.74
+        },
+        {
+          "name": "bruh",
+          "at": 4.0,
+          "volume": 0.6
+        },
+        {
+          "name": "goofy_laugh",
+          "at": 4.25,
+          "volume": 0.44,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/dogcat/husky_bullied.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "5dDjJLdQ6Jo",
+        "title": "Husky gets bullied",
+        "page_url": "https://www.youtube.com/watch?v=5dDjJLdQ6Jo",
+        "uploader": "Keeb Cruz",
+        "channel_id": "UCx1uwwUac6EQ561nH3w4bjQ",
+        "view_count": 19472111,
+        "upload_date": "20170808",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Paw of justice",
+      "emoji": "✋",
+      "duration": 11.0,
+      "src_start": 4.5,
+      "focus_x": 0.42,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 3.7,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.9,
+          "volume": 0.52
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.7,
+          "volume": 0.74
+        },
+        {
+          "name": "punch_thud",
+          "at": 3.75,
+          "volume": 0.5,
+          "align": false
+        },
+        {
+          "name": "laugh_meme",
+          "at": 5.5,
+          "volume": 0.44,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/dogcat/fastest_slaps.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "8R_7KCtShkU",
+        "title": "Fastest cat slaps",
+        "page_url": "https://www.youtube.com/watch?v=8R_7KCtShkU",
+        "uploader": "JAVIER GUTIERREZ",
+        "channel_id": "UC-erAcC78FKIIKCuTWP9umA",
+        "view_count": 26731714,
+        "upload_date": "20160810",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "Still the champ",
+      "emoji": "🥊",
+      "duration": 11.0,
+      "src_start": 18.0,
+      "focus_x": 0.45,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "freeze_end": 2.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.95,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 5.5,
+          "volume": 0.76
+        },
+        {
+          "name": "rizz",
+          "at": 5.5,
+          "volume": 0.55,
+          "align": false
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "record_scratch",
+          "at": 11.0,
+          "volume": 0.72
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 11.0,
+          "volume": 0.6
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 11.1,
+          "volume": 0.48,
+          "align": false
+        },
+        {
+          "name": "short_boom",
+          "at": 11.45,
+          "volume": 0.58
+        },
+        {
+          "name": "airhorn",
+          "at": 12.05,
+          "volume": 0.44
+        },
+        {
+          "name": "vine_boom",
+          "at": 12.05,
+          "volume": 0.62
+        }
+      ],
+      "punches": [],
+      "flash_at": [
+        {
+          "at": 7.2,
+          "amount": 0.4
+        }
+      ],
+      "file": "clips/dogcat/cat_boxing.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "0mJAxq9toYQ",
+        "title": "Cat boxing dog. Who wins?",
+        "page_url": "https://www.youtube.com/watch?v=0mJAxq9toYQ",
+        "uploader": "Kyle Block",
+        "channel_id": "UCYeBU8cf0A6JbpGI29eKQxg",
+        "view_count": 10194857,
+        "upload_date": "20110620",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

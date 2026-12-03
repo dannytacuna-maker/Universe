@@ -1,15 +1,27 @@
 "use client";
 
-import { createContext, useContext, type ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useState,
+  type ReactNode,
+} from "react";
 
 export type DashboardChromeLayout = "overlay" | "page";
 
 type DashboardChromeValue = Readonly<{
   layout: DashboardChromeLayout;
+  /** Null means shell should use the section default title. */
+  trail: readonly string[] | null;
+  setTrail: (trail: readonly string[] | null) => void;
 }>;
 
 const DashboardChromeContext = createContext<DashboardChromeValue>({
   layout: "overlay",
+  trail: null,
+  setTrail: () => undefined,
 });
 
 type DashboardChromeProviderProps = Readonly<{
@@ -21,10 +33,20 @@ export function DashboardChromeProvider({
   children,
   layout = "page",
 }: DashboardChromeProviderProps) {
+  const [trail, setTrailState] = useState<readonly string[] | null>(null);
+  const setTrail = useCallback((next: readonly string[] | null) => {
+    setTrailState(next);
+  }, []);
+
+  const value = useMemo(
+    () => ({ layout, setTrail, trail }),
+    [layout, setTrail, trail],
+  );
+
   return (
-    <DashboardChromeContext value={{ layout }}>
+    <DashboardChromeContext.Provider value={value}>
       {children}
-    </DashboardChromeContext>
+    </DashboardChromeContext.Provider>
   );
 }
 

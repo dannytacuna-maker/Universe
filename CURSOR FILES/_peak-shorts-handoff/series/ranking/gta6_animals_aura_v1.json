@@ -1,0 +1,181 @@
+{
+  "id": "gta6_animals_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Funniest GTA 6 Animal Moments",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "Animal Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Funniest GTA 6 Animal Moments",
+  "youtube_description": "Ranking Funniest GTA 6 Animal Moments\n\nClips are from player gameplay and streamers only. No official trailers or leaks.\n\nSources:\n5. Banden - https://www.youtube.com/watch?v=WAD39i25hcY\n4. Dan Allen Gaming - https://www.youtube.com/watch?v=nDPhuZSZOMI\n3. Punish - https://www.youtube.com/watch?v=YZVNU6jIU6g\n2. Madd Carl - https://www.youtube.com/watch?v=i5xiwNrOX5I\n\n#GTA6 #GTA6Animals #GTA6Funny #PeakShorts #shorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6Animals",
+    "#GTA6Funny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "peekaboo",
+      "emoji": "\ud83d\udc31",
+      "file": "clips/gta6_animals_aura_v1/cat_car.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.52,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "WAD39i25hcY",
+        "title": "Attacked by a cat inside car in GTA 6 | Beware of Pet Owners!! (Grand Theft Auto VI)",
+        "page_url": "https://www.youtube.com/watch?v=WAD39i25hcY",
+        "uploader": "Banden",
+        "channel_id": "UCt4IJhr0lEpYCT6RHNnVRkQ",
+        "view_count": 6717,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Driver looks around, cat pops up in the passenger seat. Window 12.80-19.50. Clean 1080p, in-game HUD only."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "i know",
+      "emoji": "\ud83e\udd9c",
+      "file": "clips/gta6_animals_aura_v1/parrot.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.48,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "nDPhuZSZOMI",
+        "title": "GTA 6 - Jason Encounters a Talking Parrot (Funny Scene)",
+        "page_url": "https://www.youtube.com/watch?v=nDPhuZSZOMI",
+        "uploader": "Dan Allen Gaming",
+        "channel_id": "UCcTa20zpKM6CkcvocFXVe6A",
+        "view_count": 34806,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Jason at the cage, parrot says Cash I know I know. Window 122.00-128.70. Clean 1080p, in-game subtitles only."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "good boy",
+      "emoji": "\ud83d\udc15",
+      "file": "clips/gta6_animals_aura_v1/dog_jetski.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "YZVNU6jIU6g",
+        "title": "GTA 6 - Jason Gets Rescued By A Dog on A Jet Ski",
+        "page_url": "https://www.youtube.com/watch?v=YZVNU6jIU6g",
+        "uploader": "Punish",
+        "channel_id": "UCK3lXIiRVKKK7Y5dF3FH-QA",
+        "view_count": 9168,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Approach the jet ski, dog already onboard. Window 20.50-27.20. Clean 1080p, no editor chrome."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "snack time",
+      "emoji": "\ud83e\udd88",
+      "file": "clips/gta6_animals_aura_v1/shark.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "i5xiwNrOX5I",
+        "title": "GTA 6: Shark Attack",
+        "page_url": "https://www.youtube.com/watch?v=i5xiwNrOX5I",
+        "uploader": "Madd Carl",
+        "channel_id": "UCiLXzfmM3rI3fCfrg71ySow",
+        "view_count": 239138,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Underwater swim, shark closes in and bites. Window 90.00-96.70, cut before the Wasted card. Clean 1080p."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

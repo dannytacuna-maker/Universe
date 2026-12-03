@@ -1,0 +1,232 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 58.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.05,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "slime_satisfying_v1",
+  "title": "Ranking the Top 5 Most Satisfying Slime Moments",
+  "title_emoji": "\ud83e\udee7",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Satisfying ",
+        "color": "white"
+      },
+      {
+        "text": "Slime",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Most Satisfying Slime Moments",
+  "youtube_description": "Ranking the Top 5 Most Satisfying Slime Moments\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#slime",
+    "#satisfying",
+    "#oddlysatisfying"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Pickle slime",
+      "emoji": "\ud83e\udd52",
+      "file": "clips/asmr_slime/pickle_slime.mp4",
+      "src_start": 7.0,
+      "duration": 14.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "piuw",
+          "at": 10.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "2clgBF5j95w",
+        "title": "Making a Pretty Pickle Slime \ud83e\udd52",
+        "page_url": "https://www.youtube.com/watch?v=2clgBF5j95w",
+        "uploader": "Peachybbies",
+        "channel_id": "UCrv0rZSx_6LWaZVWHWQdnlQ",
+        "view_count": 33699031,
+        "upload_date": "20250903",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Fluff cream mix",
+      "emoji": "\ud83c\udf66",
+      "file": "clips/asmr_slime/fluff_shaving.mp4",
+      "src_start": 8.0,
+      "duration": 16.5,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 13.5,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "OxdlTa3jgP0",
+        "title": "The Fluffiest Shaving Cream Slime Ever!",
+        "page_url": "https://www.youtube.com/watch?v=OxdlTa3jgP0",
+        "uploader": "Peachybbies",
+        "channel_id": "UCrv0rZSx_6LWaZVWHWQdnlQ",
+        "view_count": 80549076,
+        "upload_date": "20221203",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Rainbow stretch",
+      "emoji": "\ud83c\udf08",
+      "file": "clips/asmr_slime/rainbow_clear.mp4",
+      "src_start": 14.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 12.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "0KFyTSLrT-w",
+        "title": "Rainbow and clear slime",
+        "page_url": "https://www.youtube.com/watch?v=0KFyTSLrT-w",
+        "uploader": "Just Ameerah",
+        "channel_id": "UCrVpMA8a0KP9io6ejOwhWbA",
+        "view_count": 37304651,
+        "upload_date": "20221013",
+        "resolution": "360x640"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Fluffiest slime",
+      "emoji": "\u2728",
+      "file": "clips/asmr_slime/fluffiest_josh.mp4",
+      "src_start": 20.0,
+      "duration": 16.0,
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 12.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "y1xSfTUGMO4",
+        "title": "Making the fluffiest slime #shorts",
+        "page_url": "https://www.youtube.com/watch?v=y1xSfTUGMO4",
+        "uploader": "josh ernst",
+        "channel_id": "UCTkOWqOi-BnsfPdSe4R1u7w",
+        "view_count": 220494769,
+        "upload_date": "20251028",
+        "resolution": "360x640"
+      }
+    }
+  ]
+}

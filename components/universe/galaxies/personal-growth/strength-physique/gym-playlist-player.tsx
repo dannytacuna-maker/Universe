@@ -1,11 +1,11 @@
 "use client";
 
 import {
-  MissionWorkspace,
+  NimbusWorkspace,
   useArrivalWorkspace,
   WorkspaceGrid,
   WorkspacePanel,
-} from "@/components/ui/mission-workspace";
+} from "@/components/ui/nimbus-workspace";
 
 const gymPlaylists = [
   {
@@ -36,8 +36,7 @@ export function GymPlaylistPlayer({ isVisible }: GymPlaylistPlayerProps) {
   }
 
   return (
-    <MissionWorkspace
-      accent="103 201 165"
+    <NimbusWorkspace
       description="Two training soundtracks, ready without leaving the planet."
       eyebrow="Training audio · Spotify"
       isOpen={isOpen}
@@ -76,6 +75,6 @@ export function GymPlaylistPlayer({ isVisible }: GymPlaylistPlayerProps) {
           </WorkspacePanel>
         ))}
       </WorkspaceGrid>
-    </MissionWorkspace>
+    </NimbusWorkspace>
   );
 }

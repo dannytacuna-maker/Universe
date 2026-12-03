@@ -1,0 +1,296 @@
+{
+  "id": "huskies_p2",
+  "title": "Ranking Funniest Talking Huskies Part 2",
+  "youtube_title": "Ranking Funniest Talking Huskies Part 2 #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Talking Huskies",
+        "color": "cyan"
+      },
+      {
+        "text": " Pt 2",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 51.4,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#husky",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Bed argument",
+      "emoji": "😤",
+      "duration": 11.0,
+      "src_start": 5.5,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 4.1,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.95,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.1,
+          "volume": 0.72
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies_p2/argument.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "h-L9eHVdfkM",
+        "title": "Husky Argument",
+        "page_url": "https://www.youtube.com/watch?v=h-L9eHVdfkM",
+        "uploader": "Jake Maddocks",
+        "channel_id": "UCpsemvMiucGbOFQGzWCMFow",
+        "view_count": 2921610,
+        "upload_date": "20180202",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "640x360"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "I love YouTube",
+      "emoji": "📺",
+      "duration": 11.0,
+      "src_start": 5.5,
+      "focus_x": 0.52,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 4.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.42,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.95,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.5,
+          "volume": 0.72
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies_p2/love_youtube.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "og_6TmTSRSQ",
+        "title": "Mishka says \"I love YouTube\" ! - Talking Husky Dog",
+        "page_url": "https://www.youtube.com/watch?v=og_6TmTSRSQ",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 870765,
+        "upload_date": "20100305",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "710x480"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "He said it",
+      "emoji": "🎤",
+      "duration": 7.86,
+      "src_start": 0.05,
+      "focus_x": 0.55,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 3.35,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 1.4,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.35,
+          "volume": 0.72
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies_p2/obama.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "M2GZWSqNviU",
+        "title": "Mishka the Husky says \"Obama\"! - Dog Talking",
+        "page_url": "https://www.youtube.com/watch?v=M2GZWSqNviU",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 5095684,
+        "upload_date": "20100128",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "He said Facebook",
+      "emoji": "📱",
+      "duration": 8.52,
+      "src_start": 0.05,
+      "focus_x": 0.48,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 3.15,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 1.4,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.15,
+          "volume": 0.72
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies_p2/facebook.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "2pvDrzUe8go",
+        "title": "Mishka says \"Facebook\" - Dog Talking",
+        "page_url": "https://www.youtube.com/watch?v=2pvDrzUe8go",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 6286858,
+        "upload_date": "20100627",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "Out out out",
+      "emoji": "🚪",
+      "duration": 11.0,
+      "src_start": 10.33,
+      "focus_x": 0.48,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 4.87,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.45,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 3.12,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.87,
+          "volume": 0.72
+        }
+      ],
+      "punches": [],
+      "file": "clips/huskies_p2/out_out.mp4",
+      "freeze_end": 2.0,
+      "source": {
+        "provider": "YouTube",
+        "id": "rm1bVeUdJF0",
+        "title": "Mishka says \"Out Out Out Oooooout!\" - Dog Talking",
+        "page_url": "https://www.youtube.com/watch?v=rm1bVeUdJF0",
+        "uploader": "gardea23",
+        "channel_id": "UCyP1SvkDY0EaCjDAJnNMLBw",
+        "view_count": 850150,
+        "upload_date": "20100411",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      },
+      "freeze_sfx": [
+        {
+          "name": "record_scratch",
+          "at": 11.0,
+          "volume": 0.55
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 11.0,
+          "volume": 0.62
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 11.1,
+          "volume": 0.48,
+          "align": false
+        },
+        {
+          "name": "short_boom",
+          "at": 11.2,
+          "volume": 0.55
+        },
+        {
+          "name": "airhorn",
+          "at": 11.85,
+          "volume": 0.45
+        }
+      ]
+    }
+  ]
+}

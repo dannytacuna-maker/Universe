@@ -16,6 +16,10 @@ export async function GET() {
     authenticated: authorization.authenticated,
     authorized: authorization.owner !== null,
     configured,
+    displayName: authorization.owner?.displayName ?? null,
     ownerEmail: authorization.owner?.email ?? null,
+    role: authorization.owner?.role ?? null,
+    userId: authorization.owner?.id ?? null,
+    username: authorization.owner?.username ?? null,
   });
 }

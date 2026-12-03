@@ -1,0 +1,280 @@
+{
+  "id": "goats",
+  "title": "Ranking Funniest Goat Moments",
+  "youtube_title": "Ranking Funniest Goat Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Goat",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.2,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#animals"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 6.25,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Herd on a trampoline",
+      "emoji": "🚜",
+      "duration": 11.0,
+      "src_start": 10.0,
+      "file": "clips/goats/six_trampoline.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 6.25,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 8.25,
+          "volume": 0.68
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "7NI880PgV5E",
+        "title": "6 Goats Jumping on a Trampoline",
+        "page_url": "https://www.youtube.com/watch?v=7NI880PgV5E",
+        "uploader": "Waggle TV",
+        "channel_id": "UChl6CG-V7LgqhfwkvbHH67Q",
+        "view_count": 720303,
+        "upload_date": "20151108",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.75,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Baby vs big dog",
+      "emoji": "🐶",
+      "duration": 11.0,
+      "src_start": 0.0,
+      "file": "clips/goats/play_with_dog.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 1.5,
+          "volume": 0.48
+        },
+        {
+          "name": "vine_boom",
+          "at": 7.75,
+          "volume": 0.68
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "fLFJFdAJIJw",
+        "title": "Tiny baby goats adorably play with Pyrenean Mountain Dog",
+        "page_url": "https://www.youtube.com/watch?v=fLFJFdAJIJw",
+        "uploader": "Rumble Viral",
+        "channel_id": "UCW3T8dQVEynwj6-_DArcM7w",
+        "view_count": 157760,
+        "upload_date": "20190515",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 8.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Trampoline time",
+      "emoji": "🤸",
+      "duration": 11.5,
+      "src_start": 2.0,
+      "file": "clips/goats/happy_trampoline.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 4.0,
+          "volume": 0.48
+        },
+        {
+          "name": "vine_boom",
+          "at": 8.5,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "oYSS7MlQ7o0",
+        "title": "Happy Goats on a Trampoline || ViralHog",
+        "page_url": "https://www.youtube.com/watch?v=oYSS7MlQ7o0",
+        "uploader": "ViralHog",
+        "channel_id": "UC3339WgBDKIcxTfywuSmG8w",
+        "view_count": 119493,
+        "upload_date": "20240520",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.75,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Baby bounce",
+      "emoji": "🐐",
+      "duration": 10.4,
+      "src_start": 0.0,
+      "file": "clips/goats/baby_trampoline.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.75,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 3.25,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "vOsxgKqbjIU",
+        "title": "Baby goats on a trampoline",
+        "page_url": "https://www.youtube.com/watch?v=vOsxgKqbjIU",
+        "uploader": "Daren Weatherby",
+        "channel_id": "UCWUdLgOmtKcjngLPHfK9KeA",
+        "view_count": 2103301,
+        "upload_date": "20150530",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 4.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "The scream",
+      "emoji": "😱",
+      "duration": 11.3,
+      "src_start": 4.0,
+      "file": "clips/goats/mad_goat.mp4",
+      "freeze_end": 0.0,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 4.5,
+          "volume": 0.52
+        },
+        {
+          "name": "vine_boom",
+          "at": 4.5,
+          "volume": 0.74
+        },
+        {
+          "name": "anime_wow",
+          "at": 8.5,
+          "volume": 0.48,
+          "align": false
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "KokBOdCQ0Is",
+        "title": "Mad Goat!",
+        "page_url": "https://www.youtube.com/watch?v=KokBOdCQ0Is",
+        "uploader": "Camelot Hills",
+        "channel_id": "UCwag3nWSC_V5EY2SeWj9kGA",
+        "view_count": 512446,
+        "upload_date": "20161004",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

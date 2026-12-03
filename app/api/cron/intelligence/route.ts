@@ -1,13 +1,11 @@
 import {
-  isIntelligenceDatabaseConfigured,
-  saveIntelligenceBriefing,
-  saveWeeklyIntelligenceBriefing,
-} from "@/lib/server/intelligence-database";
-import { analyzeDailyIntelligence } from "@/lib/server/intelligence-analysis";
-import { ingestIntelligenceFeeds } from "@/lib/server/intelligence-ingestion";
+  compileIntelligenceEdition,
+  IntelligenceIngestionUnavailableError,
+} from "@/lib/server/intelligence-compile";
+import { isIntelligenceDatabaseConfigured } from "@/lib/server/intelligence-database";
 
 export const dynamic = "force-dynamic";
-export const maxDuration = 60;
+export const maxDuration = 120;
 export const runtime = "nodejs";
 
 function hasValidCronAuthorization(request: Request) {
@@ -33,47 +31,23 @@ export async function GET(request: Request) {
   }
 
   try {
-    const result = await ingestIntelligenceFeeds();
-
-    if (result.briefing === null) {
+    const result = await compileIntelligenceEdition();
+    return Response.json(result);
+  } catch (error: unknown) {
+    if (error instanceof IntelligenceIngestionUnavailableError) {
       console.error(
         "Intelligence ingestion failed for every configured source.",
-        result.sources,
+        error.sources,
       );
       return Response.json(
         {
           error: "No monitored intelligence source was available.",
-          sources: result.sources,
+          sources: error.sources,
         },
         { status: 502 },
       );
     }
 
-    await saveIntelligenceBriefing(result.briefing);
-
-    let analysisPublished = false;
-
-    try {
-      const dailyBriefing = await analyzeDailyIntelligence(result.briefing);
-      await saveWeeklyIntelligenceBriefing(dailyBriefing);
-      analysisPublished = true;
-    } catch (analysisError: unknown) {
-      console.warn(
-        "Daily intelligence analysis was not published; the source briefing remains available.",
-        analysisError,
-      );
-    }
-
-    return Response.json({
-      analysisPublished,
-      briefingDate: result.briefing.briefingDate,
-      generatedAt: result.briefing.generatedAt,
-      itemCount: result.briefing.items.length,
-      ok: true,
-      partial: result.briefing.partial,
-      sources: result.briefing.sources,
-    });
-  } catch (error: unknown) {
     console.error("Daily intelligence ingestion failed.", error);
     const detail =
       process.env.NODE_ENV === "development" && error instanceof Error

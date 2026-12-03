@@ -1,0 +1,24 @@
+.root {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: baseline;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.viewport {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  max-width: 100%;
+  line-height: inherit;
+}
+
+.line {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: inherit;
+}

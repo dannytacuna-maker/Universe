@@ -1,0 +1,214 @@
+{
+  "id": "asmr_ice",
+  "style": "ref_hardcut",
+  "title": "Ranking Most Satisfying Ice Breaking ASMR",
+  "title_emoji": "❄️",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Ice Breaking",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.9,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying",
+    "#ice",
+    "#relaxing"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Boot cracks",
+      "emoji": "👢",
+      "file": "clips/asmr_ice/walking_ice.mp4",
+      "src_start": 5.0,
+      "duration": 6.6,
+      "focus_x": 0.5,
+      "focus_y": 0.62,
+      "zoom": 1.1,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "jubr9wWcNbs",
+        "title": "Walking on ice with water underneath 1 | ASMR | Rubber Boots | Cracking Breaking Splintering",
+        "page_url": "https://www.youtube.com/watch?v=jubr9wWcNbs",
+        "uploader": "Soundsofseasons",
+        "channel_id": "UCaQ0jU9SmH9eMwKigAi794g",
+        "view_count": 2562996,
+        "upload_date": "20190304",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Mallet weather",
+      "emoji": "🔨",
+      "file": "clips/asmr_ice/truck_mallet.mp4",
+      "src_start": 100.0,
+      "duration": 6.5,
+      "focus_x": 0.58,
+      "focus_y": 0.48,
+      "zoom": 1.12,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "ls6eKMJmGo8",
+        "title": "Freeing my Truck of thick ice from last night's storm using a rubber mallet. ASMR sounds!",
+        "page_url": "https://www.youtube.com/watch?v=ls6eKMJmGo8",
+        "uploader": "AshlandD",
+        "channel_id": "UC6VjFc0s3DQqK2hSwjFwUHQ",
+        "view_count": 20191132,
+        "upload_date": "20210214",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "640x360"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Pool shatter",
+      "emoji": "🧊",
+      "file": "clips/asmr_ice/lukas_ice.mp4",
+      "src_start": 157.5,
+      "duration": 6.8,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.1,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "FE7LyCZ3LS4",
+        "title": "ICE breaking - ASMR",
+        "page_url": "https://www.youtube.com/watch?v=FE7LyCZ3LS4",
+        "uploader": "Lukas Hlosta",
+        "channel_id": "UCsE3iCqXC7bnDYGpZWkxlFQ",
+        "view_count": 575828,
+        "upload_date": "20210328",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Sheet peel",
+      "emoji": "✋",
+      "file": "clips/asmr_ice/fastflo_cars.mp4",
+      "src_start": 124.0,
+      "duration": 7.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.1,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "QFfTx1qkSeU",
+        "title": "Sensory Stimulation Ice Cracking ASMR No Talking Hand Movements Frozen Cars Freezing Rain Ice Storm",
+        "page_url": "https://www.youtube.com/watch?v=QFfTx1qkSeU",
+        "uploader": "fastflo1",
+        "channel_id": "UC3orsYZEskMeFctOsFxqOJw",
+        "view_count": 214153,
+        "upload_date": "20210221",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "The big peel",
+      "emoji": "✨",
+      "file": "clips/asmr_ice/mushroom_ice.mp4",
+      "src_start": 292.0,
+      "duration": 7.0,
+      "focus_x": 0.42,
+      "focus_y": 0.48,
+      "zoom": 1.08,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [],
+      "source": {
+        "provider": "YouTube",
+        "id": "opaQmp4QDi4",
+        "title": "ASMR in the ice ❄️",
+        "page_url": "https://www.youtube.com/watch?v=opaQmp4QDi4",
+        "uploader": "Mushroom Asmr",
+        "channel_id": "UCBtLdmCppl_i2EZzmeXqk3Q",
+        "view_count": 409406,
+        "upload_date": "20240214",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

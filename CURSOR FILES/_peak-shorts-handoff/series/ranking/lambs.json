@@ -1,0 +1,241 @@
+{
+  "id": "lambs",
+  "title": "Ranking Funniest Lamb Moments",
+  "title_emoji": "😂",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Lamb",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 32.0,
+  "transition_duration": 0.5,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#animals",
+    "#lambs",
+    "#pets"
+  ],
+  "hook": "(#1 gets me every time)",
+  "test_short_30s": true,
+  "clips": [
+    {
+      "focus_x": 0.62,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 3.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "A very loud baa",
+      "emoji": "📢",
+      "duration": 6.0,
+      "src_start": 7.0,
+      "file": "clips/lambs/loud_baa.mp4",
+      "sfx": [],
+      "source": {
+        "id": "91yhjR4NG4k",
+        "title": "Cute baby lamb has a loud baa",
+        "uploader": "Cute and relaxing videos",
+        "channel_id": "UCXSuaH2KbN_KFiQF5W9yKzw",
+        "view_count": 6605116,
+        "upload_date": "20180514",
+        "resolution": "1280x720",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=91yhjR4NG4k"
+      }
+    },
+    {
+      "focus_x": 0.62,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 1.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Climbing for attention",
+      "emoji": "🧢",
+      "duration": 6.0,
+      "src_start": 7.0,
+      "file": "clips/lambs/wilbert_attention.mp4",
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 1.5,
+          "volume": 0.42
+        }
+      ],
+      "source": {
+        "id": "YDDv__R06QE",
+        "title": "Wilbert The Lamb Needs Attention",
+        "uploader": "Lee Walters",
+        "channel_id": "UCPwXm0-cMtWmp-5ZbcBvG0w",
+        "view_count": 566199,
+        "upload_date": "20210429",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=YDDv__R06QE"
+      }
+    },
+    {
+      "focus_x": 0.48,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Pinned by a lamb",
+      "emoji": "🐾",
+      "duration": 6.0,
+      "src_start": 31.0,
+      "file": "clips/lambs/lamb_friendship.mp4",
+      "sfx": [],
+      "source": {
+        "id": "rReb5hHbei4",
+        "title": "Cat And Lamb Friendship",
+        "uploader": "Lee Walters",
+        "channel_id": "UCPwXm0-cMtWmp-5ZbcBvG0w",
+        "view_count": 428971,
+        "upload_date": "20240810",
+        "resolution": "1280x720",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=rReb5hHbei4"
+      }
+    },
+    {
+      "focus_x": 0.36,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 5.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Get off my rock",
+      "emoji": "🪨",
+      "duration": 6.0,
+      "src_start": 56.0,
+      "file": "clips/lambs/cat_on_rock.mp4",
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 5.0,
+          "volume": 0.48
+        }
+      ],
+      "source": {
+        "id": "7tPuvNib3cI",
+        "title": "Lamb Doesn't Want Cat On Her Rock",
+        "uploader": "Lee Walters",
+        "channel_id": "UCPwXm0-cMtWmp-5ZbcBvG0w",
+        "view_count": 3105426,
+        "upload_date": "20250628",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=7tPuvNib3cI"
+      }
+    },
+    {
+      "focus_x": 0.38,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 4.8,
+      "punch_zoom": 1.06,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "Cat had enough",
+      "emoji": "😾",
+      "duration": 6.0,
+      "src_start": 42.0,
+      "file": "clips/lambs/cat_had_enough.mp4",
+      "sfx": [
+        {
+          "name": "vine_boom",
+          "at": 4.8,
+          "volume": 0.5
+        }
+      ],
+      "source": {
+        "id": "MuolRKK1XNI",
+        "title": "Cat Had Enough Of This Lamb",
+        "uploader": "Lee Walters",
+        "channel_id": "UCPwXm0-cMtWmp-5ZbcBvG0w",
+        "view_count": 1915414,
+        "upload_date": "20250524",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "page_url": "https://www.youtube.com/watch?v=MuolRKK1XNI"
+      }
+    }
+  ]
+}

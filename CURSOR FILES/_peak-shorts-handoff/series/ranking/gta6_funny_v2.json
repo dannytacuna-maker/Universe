@@ -1,0 +1,225 @@
+{
+  "id": "gta6_funny_v2",
+  "style": "ref_hardcut",
+  "title": "Ranking Funniest GTA 6 Moments",
+  "title_emoji": "🎮",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "play_order": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 50.0,
+  "hard_max_duration": 52.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#funny",
+    "#gaming"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "NPC street fight",
+      "emoji": "🥊",
+      "file": "clips/gta6_v2/speed_npcfight.mp4",
+      "src_start": 10.0,
+      "duration": 12.0,
+      "focus_x": 0.55,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 8.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "eep-t45Hyp4",
+        "title": "iShowSpeed FILMS A Road Rage Fight Between Two NPCs In GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=eep-t45Hyp4",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 94457,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Scooter wipeout",
+      "emoji": "🛴",
+      "file": "clips/gta6_v2/speed_scooter.mp4",
+      "src_start": 52.0,
+      "duration": 14.0,
+      "focus_x": 0.55,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "metal_pipe",
+          "at": 8.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Fs7Xgofy0ig",
+        "title": "iShowSpeed STEALS An Old Lady's Mobility Scooter In GTA 6 (GETS ARRESTED)",
+        "page_url": "https://www.youtube.com/watch?v=Fs7Xgofy0ig",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 58268,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "NPC food thief",
+      "emoji": "🍔",
+      "file": "clips/gta6_v2/speed_beggar.mp4",
+      "src_start": 10.0,
+      "duration": 12.0,
+      "focus_x": 0.52,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 6.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "3ZzZXhM_i2Q",
+        "title": "iShowSpeed's Food Gets STOLEN By A Beggar In GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=3ZzZXhM_i2Q",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 380630,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0.0,
+        0.18,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "rank": 1,
+      "punchline": "Cool Dog",
+      "emoji": "🐶",
+      "file": "clips/gta6_v2/cool_dog_hq.mp4",
+      "src_start": 2.0,
+      "duration": 12.0,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.0,
+      "punch_at": 4.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 4.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "cJhCSN6vsGc",
+        "title": "Dog's Can Ride Jetskis In GTA 6?!?!",
+        "page_url": "https://www.youtube.com/watch?v=cJhCSN6vsGc",
+        "uploader": "TGG",
+        "channel_id": "UC72PuhDwKtZ5MikpGNhPAtA",
+        "view_count": 67441,
+        "upload_date": "20261118",
+        "resolution": "1076x1920"
+      },
+      "src_crop": [
+        0.0,
+        0.385,
+        1.0,
+        0.615
+      ]
+    }
+  ]
+}

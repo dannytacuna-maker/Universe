@@ -1,0 +1,282 @@
+{
+  "id": "gta6_funny_v3",
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "title": "Ranking the Top 5 Funniest GTA 6 Moments",
+  "title_emoji": "🎮",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Funniest ",
+        "color": "white"
+      },
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Funniest GTA 6 Moments",
+  "youtube_description": "Ranking the Top 5 Funniest GTA 6 Moments\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "pinned_comment": "Comment what you think #1 is",
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 60.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#funny",
+    "#gaming"
+  ],
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Polar bear van",
+      "emoji": "🐻",
+      "file": "clips/gta6_v3/speed_polarbear.mp4",
+      "src_start": 70.0,
+      "duration": 18.0,
+      "focus_x": 0.53,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 10.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "FF5fhWMLkSg",
+        "title": "iShowSpeed GTA 6 polar bear van",
+        "page_url": "https://www.youtube.com/watch?v=FF5fhWMLkSg",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 98485,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0,
+        0,
+        1,
+        0.86
+      ],
+      "cam_pip": {
+        "crop": [
+          0.0375,
+          0.4296,
+          0.1458,
+          0.2074
+        ],
+        "width_frac": 0.38,
+        "border": 4,
+        "border_color": "0xF5C518",
+        "margin_x": 28,
+        "margin_bottom": 400,
+        "anchor": "lower_left"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "NPC steals food",
+      "emoji": "🍔",
+      "file": "clips/gta6_v2/speed_beggar.mp4",
+      "src_start": 10.0,
+      "duration": 12.0,
+      "focus_x": 0.55,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 6.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "3ZzZXhM_i2Q",
+        "title": "iShowSpeed GTA 6 NPC steals food",
+        "page_url": "https://www.youtube.com/watch?v=3ZzZXhM_i2Q",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 401000,
+        "upload_date": "20261119",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0,
+        0,
+        1,
+        0.815
+      ],
+      "cam_pip": {
+        "crop": [
+          0.0375,
+          0.4296,
+          0.1458,
+          0.2074
+        ],
+        "width_frac": 0.38,
+        "border": 4,
+        "border_color": "0xF5C518",
+        "margin_x": 28,
+        "margin_bottom": 400,
+        "anchor": "lower_right"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Cat in the car",
+      "emoji": "🐱",
+      "file": "clips/gta6_v3/blaze_detail.mp4",
+      "src_start": 18.0,
+      "duration": 16.0,
+      "focus_x": 0.38,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 10.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ftlPlAUe4d4",
+        "title": "GTA 6 cat in stolen car",
+        "page_url": "https://www.youtube.com/watch?v=ftlPlAUe4d4",
+        "uploader": "BlaZe 92",
+        "channel_id": "",
+        "view_count": 189937,
+        "upload_date": "20261118",
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0,
+        0,
+        1,
+        0.84
+      ]
+    },
+    {
+      "rank": 2,
+      "punchline": "Cool Dog",
+      "emoji": "🐶",
+      "file": "clips/gta6_v2/cool_dog_hq.mp4",
+      "src_start": 2.0,
+      "duration": 12.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 5.0,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "cJhCSN6vsGc",
+        "title": "Cool Dog GTA 6",
+        "page_url": "https://www.youtube.com/watch?v=cJhCSN6vsGc",
+        "uploader": "Typical Gamer",
+        "channel_id": "",
+        "view_count": 67441,
+        "upload_date": "20261119",
+        "resolution": "1076x1920"
+      },
+      "src_crop": [
+        0,
+        0.385,
+        1,
+        0.47
+      ]
+    }
+  ]
+}

@@ -3,11 +3,11 @@
 import { useState } from "react";
 
 import {
-  MissionWorkspace,
+  NimbusWorkspace,
   useArrivalWorkspace,
   WorkspaceGrid,
   WorkspacePanel,
-} from "@/components/ui/mission-workspace";
+} from "@/components/ui/nimbus-workspace";
 
 import { archivedTrainingProgram } from "./archived-training-program";
 
@@ -36,8 +36,7 @@ export function TrainingProgramArchive({
   );
 
   return (
-    <MissionWorkspace
-      accent="214 186 132"
+    <NimbusWorkspace
       actions={
         <a
           href={archivedTrainingProgram.originalDocumentPath}
@@ -117,6 +116,6 @@ export function TrainingProgramArchive({
           </ul>
         </WorkspacePanel>
       </WorkspaceGrid>
-    </MissionWorkspace>
+    </NimbusWorkspace>
   );
 }

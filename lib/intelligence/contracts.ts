@@ -1,5 +1,6 @@
 export type IntelligenceInstitutionId =
   | "bbc"
+  | "dylan-page"
   | "ecb"
   | "eurostat"
   | "federal-reserve"
@@ -10,6 +11,7 @@ export type IntelligenceSourceId =
   | "bbc-business"
   | "bbc-technology"
   | "bbc-world"
+  | "dylan-page-youtube"
   | "ecb-policy-and-media"
   | "eurostat-economy-and-finance"
   | "eurostat-international-trade"

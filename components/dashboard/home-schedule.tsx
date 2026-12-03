@@ -2,11 +2,16 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import { NimbusDatePopover } from "@/components/ui/nimbus-date-popover";
+import { NimbusModal } from "@/components/ui/nimbus-modal";
+import { NimbusTimePopover } from "@/components/ui/nimbus-time-popover";
+import { useNimbusToast } from "@/components/ui/nimbus-toast";
 import { PillSelect } from "@/components/ui/pill-select";
 import {
   addDays,
   buildCalendarWeek,
   calendarEventToneLabels,
+  scheduleToneOptions,
   eventsForDateKey,
   formatClock,
   resolveCalendarEventTone,
@@ -15,16 +20,18 @@ import {
   type CalendarEventTone,
   type CalendarScheduleEvent,
 } from "@/lib/calendar-schedule";
+import { mergeLocalAndFeedCalendarEvents } from "@/lib/calendar-event-merge";
 import {
-  getMissionCalendarRecord,
-  missionCalendarEventsAround,
+  formatCalendarTitle,
+  getNimbusCalendarRecord,
+  nimbusCalendarEventsAround,
   resolveRecordIdFromOccurrenceId,
-  type MissionCalendarDraft,
-  type MissionCalendarRecurrence,
-} from "@/lib/mission-calendar";
-
+  type NimbusCalendarDraft,
+  type NimbusCalendarRecurrence,
+} from "@/lib/nimbus-calendar";
 import styles from "./home-schedule.module.css";
-import { useMissionCalendar } from "./use-mission-calendar";
+import { useConnectedCalendarFeed } from "./use-connected-calendar-feed";
+import { useNimbusCalendar } from "./use-nimbus-calendar";
 
 type LaidOutEvent = Readonly<{
   column: number;
@@ -40,8 +47,8 @@ type LaidOutEvent = Readonly<{
 
 type EditorState =
   | Readonly<{ kind: "closed" }>
-  | Readonly<{ kind: "create"; draft: MissionCalendarDraft }>
-  | Readonly<{ kind: "edit"; draft: MissionCalendarDraft }>;
+  | Readonly<{ kind: "create"; draft: NimbusCalendarDraft }>
+  | Readonly<{ kind: "edit"; draft: NimbusCalendarDraft }>;
 
 const hourHeightPx = 32;
 const gridStartHour = 7;
@@ -50,16 +57,10 @@ const minEventHeightPx = 26;
 
 const categoryOptions = [
   { label: "All categories", value: "all" },
-  ...(
-    Object.entries(calendarEventToneLabels) as Array<
-      [CalendarEventTone, string]
-    >
-  ).map(([value, label]) => ({ label, value })),
+  ...scheduleToneOptions,
 ] as const;
 
-const toneOptions = (
-  Object.entries(calendarEventToneLabels) as Array<[CalendarEventTone, string]>
-).map(([value, label]) => ({ label, value }));
+const toneOptions = scheduleToneOptions;
 
 const weekdayOptions = [
   { label: "Sunday", value: "0" },
@@ -216,7 +217,7 @@ function formatSelectedDateLabel(date: Date) {
   }).format(date);
 }
 
-function createDraftForDay(day: Date): MissionCalendarDraft {
+function createDraftForDay(day: Date): NimbusCalendarDraft {
   const dateKey = toDateKey(day);
   return {
     dateKey,
@@ -233,9 +234,9 @@ function createDraftForDay(day: Date): MissionCalendarDraft {
 function draftFromRecordId(
   occurrenceId: string,
   fallbackDay: Date,
-): MissionCalendarDraft | null {
+): NimbusCalendarDraft | null {
   const recordId = resolveRecordIdFromOccurrenceId(occurrenceId);
-  const record = getMissionCalendarRecord(recordId);
+  const record = getNimbusCalendarRecord(recordId);
   if (!record) return null;
 
   return {
@@ -245,14 +246,15 @@ function draftFromRecordId(
     location: record.location ?? "",
     recurrence: record.recurrence,
     startTime: record.startTime,
-    title: record.title,
+    title: formatCalendarTitle(record.title),
     tone: record.tone,
     weekday: record.weekday ?? fallbackDay.getDay(),
   };
 }
 
 export function HomeSchedule() {
-  const { records, remove, save } = useMissionCalendar();
+  const { records, remove, restore, save } = useNimbusCalendar();
+  const toast = useNimbusToast();
   const [now] = useState(() => new Date());
   const [selectedDate, setSelectedDate] = useState(() =>
     startOfLocalDay(new Date()),
@@ -262,9 +264,15 @@ export function HomeSchedule() {
   const [editorError, setEditorError] = useState<string | null>(null);
   const gridShellRef = useRef<HTMLDivElement>(null);
 
+  const { feedConnected, feedEvents } = useConnectedCalendarFeed(true);
   const events = useMemo(
-    () => missionCalendarEventsAround(selectedDate, 8, records),
-    [records, selectedDate],
+    () =>
+      mergeLocalAndFeedCalendarEvents(
+        nimbusCalendarEventsAround(selectedDate, 8, records),
+        feedEvents,
+        feedConnected,
+      ),
+    [feedConnected, feedEvents, records, selectedDate],
   );
 
   const week = useMemo(
@@ -343,9 +351,9 @@ export function HomeSchedule() {
     setEditorError(null);
   };
 
-  const updateDraft = <K extends keyof MissionCalendarDraft>(
+  const updateDraft = <K extends keyof NimbusCalendarDraft>(
     key: K,
-    value: MissionCalendarDraft[K],
+    value: NimbusCalendarDraft[K],
   ) => {
     setEditor((current) => {
       if (current.kind === "closed") return current;
@@ -370,8 +378,23 @@ export function HomeSchedule() {
 
   const deleteEditorEvent = () => {
     if (editor.kind !== "edit" || !editor.draft.id) return;
-    remove(editor.draft.id);
+    const snapshot = getNimbusCalendarRecord(editor.draft.id);
+    if (!snapshot) return;
+    remove(snapshot.id);
     closeEditor();
+    toast.push({
+      title: "Event deleted",
+      detail: snapshot.title,
+      tone: "danger",
+      onUndo: () => {
+        restore(snapshot);
+        toast.push({
+          title: "Event restored",
+          detail: snapshot.title,
+          tone: "success",
+        });
+      },
+    });
   };
 
   return (
@@ -456,7 +479,7 @@ export function HomeSchedule() {
                 onClick={() => openEdit(event.id)}
                 type="button"
               >
-                {event.title}
+                {formatCalendarTitle(event.title)}
               </button>
             ))}
           </div>
@@ -511,12 +534,12 @@ export function HomeSchedule() {
                   }}
                   title={
                     item.event.location
-                      ? `${item.event.title} · ${item.event.location}`
-                      : item.event.title
+                      ? `${formatCalendarTitle(item.event.title)} · ${item.event.location}`
+                      : formatCalendarTitle(item.event.title)
                   }
                   type="button"
                 >
-                  <strong>{item.event.title}</strong>
+                  <strong>{formatCalendarTitle(item.event.title)}</strong>
                   <span>
                     {item.timeLabel}
                     {item.event.location ? ` · ${item.event.location}` : ""}
@@ -528,27 +551,15 @@ export function HomeSchedule() {
         </div>
       </div>
 
-      {editor.kind !== "closed" ? (
-        <div className={styles.editorBackdrop}>
-          <div
-            aria-labelledby="calendar-editor-title"
-            className={styles.editor}
-            role="dialog"
-          >
-            <div className={styles.editorHeader}>
-              <h3 id="calendar-editor-title">
-                {editor.kind === "create" ? "Add event" : "Edit event"}
-              </h3>
-              <button
-                className={styles.iconButton}
-                onClick={closeEditor}
-                type="button"
-                aria-label="Close"
-              >
-                ×
-              </button>
-            </div>
-
+      <NimbusModal
+        isOpen={editor.kind !== "closed"}
+        onClose={closeEditor}
+        size="md"
+        title={editor.kind === "create" ? "Add event" : "Edit event"}
+        titleId="calendar-editor-title"
+      >
+        {editor.kind === "closed" ? null : (
+          <div className={styles.editor}>
             <label className={styles.field}>
               <span>Title</span>
               <input
@@ -559,26 +570,16 @@ export function HomeSchedule() {
             </label>
 
             <div className={styles.fieldRow}>
-              <label className={styles.field}>
-                <span>Start</span>
-                <input
-                  onChange={(event) =>
-                    updateDraft("startTime", event.target.value)
-                  }
-                  placeholder="14:30"
-                  value={editor.draft.startTime}
-                />
-              </label>
-              <label className={styles.field}>
-                <span>End</span>
-                <input
-                  onChange={(event) =>
-                    updateDraft("endTime", event.target.value)
-                  }
-                  placeholder="16:30"
-                  value={editor.draft.endTime}
-                />
-              </label>
+              <NimbusTimePopover
+                label="Start"
+                onChange={(time) => updateDraft("startTime", time)}
+                value={editor.draft.startTime}
+              />
+              <NimbusTimePopover
+                label="End"
+                onChange={(time) => updateDraft("endTime", time)}
+                value={editor.draft.endTime}
+              />
             </div>
 
             <label className={styles.field}>
@@ -609,7 +610,7 @@ export function HomeSchedule() {
                   onChange={(value) =>
                     updateDraft(
                       "recurrence",
-                      value as MissionCalendarRecurrence,
+                      value as NimbusCalendarRecurrence,
                     )
                   }
                   options={[...recurrenceOptions]}
@@ -617,6 +618,18 @@ export function HomeSchedule() {
                 />
               </div>
             </div>
+
+            <NimbusDatePopover
+              label="Date"
+              onChange={(dateKey) => {
+                updateDraft("dateKey", dateKey);
+                updateDraft(
+                  "weekday",
+                  new Date(`${dateKey}T12:00:00`).getDay(),
+                );
+              }}
+              value={editor.draft.dateKey}
+            />
 
             {editor.draft.recurrence === "weekly" ? (
               <div className={styles.field}>
@@ -627,18 +640,7 @@ export function HomeSchedule() {
                   value={String(editor.draft.weekday)}
                 />
               </div>
-            ) : (
-              <label className={styles.field}>
-                <span>Date</span>
-                <input
-                  onChange={(event) =>
-                    updateDraft("dateKey", event.target.value)
-                  }
-                  type="date"
-                  value={editor.draft.dateKey}
-                />
-              </label>
-            )}
+            ) : null}
 
             {editorError ? (
               <p className={styles.editorError} role="alert">
@@ -676,8 +678,8 @@ export function HomeSchedule() {
               </div>
             </div>
           </div>
-        </div>
-      ) : null}
+        )}
+      </NimbusModal>
     </section>
   );
 }

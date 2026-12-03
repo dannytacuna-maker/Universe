@@ -6,7 +6,9 @@ import {
   applyMissionRecordMutations,
   isMissionDatabaseConfigured,
   listMissionRecords,
+  clearMistakenLegacyCopyForOwner,
   migrateMissionRecordOwner,
+  purgeNonAdminLegacyMigrations,
 } from "@/lib/server/mission-record-database";
 import {
   getMissionAuthorization,
@@ -57,17 +59,10 @@ export async function POST(request: Request) {
 
   const authorization = await getMissionAuthorization();
 
-  if (!authorization.authenticated) {
+  if (!authorization.authenticated || authorization.owner === null) {
     return Response.json(
-      { error: "Google sign-in is required." },
+      { error: "Sign in required." },
       { status: 401 },
-    );
-  }
-
-  if (authorization.owner === null) {
-    return Response.json(
-      { error: "This Google account is not authorized for Mission Control." },
-      { status: 403 },
     );
   }
 
@@ -92,7 +87,14 @@ export async function POST(request: Request) {
 
   try {
     const ownerId = authorization.owner.id;
-    await migrateMissionRecordOwner(legacyMissionOwnerId, ownerId);
+    // Legacy pre-auth rows lived under "daniel". Copy them only into the
+    // admin account — never into every member who syncs.
+    if (authorization.owner.role === "admin") {
+      await purgeNonAdminLegacyMigrations(ownerId);
+      await migrateMissionRecordOwner(legacyMissionOwnerId, ownerId);
+    } else {
+      await clearMistakenLegacyCopyForOwner(ownerId);
+    }
     await applyMissionRecordMutations(
       ownerId,
       mutations as MissionRecordMutation[],
@@ -101,14 +103,14 @@ export async function POST(request: Request) {
 
     return Response.json({ collections, syncedAt: new Date().toISOString() });
   } catch (error: unknown) {
-    console.error("Mission record synchronization failed.", error);
+    console.error("Nimbus record synchronization failed.", error);
     const detail =
       process.env.NODE_ENV === "development" && error instanceof Error
         ? ` ${error.message}`
         : "";
 
     return Response.json(
-      { error: `Mission record synchronization failed.${detail}` },
+      { error: `Nimbus record synchronization failed.${detail}` },
       { status: 500 },
     );
   }

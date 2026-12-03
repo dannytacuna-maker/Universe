@@ -1,36 +1,27 @@
-# Mission Control architecture
+# Nimbus architecture
 
-Mission Control is a server-rendered Next.js application with a sidebar dashboard
-shell. Domain data stays local-first (IndexedDB) with optional Neon cloud sync.
-Observatory intelligence remains a server/cron pipeline.
+Nimbus is Daniel’s personal command center — a
+server-rendered Next.js app with calendar, tasks, reminders, notes, and
+Observatory intelligence in one workspace. Domain data stays local-first
+(IndexedDB) with optional Neon cloud sync. Observatory intelligence remains a
+server/cron pipeline.
 
 ## Directory responsibilities
 
-```text
-app/                     Routes, layouts, route metadata, and global CSS
+```
+app/                     Routes + API handlers
 components/
-  dashboard/             App shell, section routing, Home status
-  ui/                    Shared presentation primitives (MissionWorkspace, etc.)
-  universe/galaxies/     Domain workspaces, repositories, and hooks
-  intelligence/          Observatory briefing UI
-  mission-control/       Cloud sync hook (deck UI removed)
-  auth/                  Clerk gates and account control
-lib/                     Shared logic, sync, intelligence, auth
-store/                   Dashboard navigation store
-types/                   Shared type-level utilities
-public/                  Static files
+  auth/                  Native session login + account control
+  brand/                 Nimbus character + empty states
+  dashboard/             Shell, Home, Schedule, Notes, admin Control
+  intelligence/          Observatory UI
+  mission-control/       Cloud sync hook
+  universe/              Personal growth + university domains
+lib/
+  server/                Neon auth, sync, calendar, intelligence
+  nimbus-character.ts    Character asset helpers
+public/brand/nimbus/     Marks, logos, character kit
 ```
 
-## Navigation
-
-Authenticated entry is `app/page.tsx` → `DashboardApp` inside
-`DashboardNavigationStoreProvider`. Sections use `?section=` (legacy
-`?destination=` is migrated). Grouped sidebar: University, Personal Growth,
-plus Home and Observatory.
-
-## Data
-
-IndexedDB database `mission-control` and `/api/mission/sync` sync domain
-collections under `components/universe/galaxies/**`. Home schedule reads a
-private Google Calendar iCal feed (`/api/calendar/schedule`) — no OAuth calendar
-scopes. Mission-operating IndexedDB stores remain inert for compatibility.
+IndexedDB is scoped per user (`mission-control` for admin, `mission-control.{id}`
+for members). `/api/mission/sync` keeps cloud collections aligned by `owner_id`.

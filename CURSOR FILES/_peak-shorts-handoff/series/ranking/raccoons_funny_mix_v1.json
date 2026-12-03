@@ -1,0 +1,319 @@
+{
+  "style": "mix_v1",
+  "bait_mode": false,
+  "ranks": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": [
+    15.0,
+    25.0
+  ],
+  "hard_max_duration": 25.5,
+  "full_bleed": true,
+  "header_style": "mix_v1",
+  "header_height": 220,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "(the last one is crazy)",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "cover",
+  "id": "raccoons_funny_mix_v1",
+  "title": "Ranking the Top 5 Funniest Raccoon Moments",
+  "title_emoji": "\ud83e\udd9d",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking the ",
+        "color": "white"
+      },
+      {
+        "text": "Top 5",
+        "color": "white"
+      }
+    ],
+    [
+      {
+        "text": "Funniest ",
+        "color": "yellow"
+      },
+      {
+        "text": "Raccoon Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking the Top 5 Funniest Raccoon Moments",
+  "youtube_description": "Ranking the Top 5 Funniest Raccoon Moments\n\nWe counted down from #5 to #1.",
+  "hashtags": [
+    "#shorts",
+    "#raccoon",
+    "#animals",
+    "#funny",
+    "#wildlife"
+  ],
+  "pinned_comment": "Which clip was your #1?",
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Washes a phone",
+      "emoji": "\ud83d\udcf1",
+      "file": "clips/raccoons/washes_phone.mp4",
+      "src_start": 40.0,
+      "duration": 3.2,
+      "focus_x": 0.4,
+      "focus_y": 0.4,
+      "zoom": 1.0,
+      "punch_at": 1.6,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Wash",
+        "cycle"
+      ],
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 1.6,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "M0_0Atfuo8w",
+        "title": "Raccoon decides to wash and rinse owner's smartphone",
+        "page_url": "https://www.youtube.com/watch?v=M0_0Atfuo8w",
+        "uploader": "Rumble Viral",
+        "channel_id": "UCW3T8dQVEynwj6-_DArcM7w",
+        "view_count": 98541,
+        "upload_date": "20180212",
+        "resolution": "1280x720"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 620,
+        "y": 1000,
+        "angle": -15,
+        "at": 1.5
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Caught in the snow",
+      "emoji": "\u2744\ufe0f",
+      "file": "clips/raccoons/catch_snow.mp4",
+      "src_start": 12.0,
+      "duration": 3.5,
+      "focus_x": 0.55,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 1.6,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Snow",
+        "wipeout"
+      ],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 1.6,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "jfd9CDbB548",
+        "title": "a raccoon tries to catch falling snow",
+        "page_url": "https://www.youtube.com/watch?v=jfd9CDbB548",
+        "uploader": "Timothy Ellis (The Tim)",
+        "channel_id": "UCBNRYage2pulFFa29GbtvIA",
+        "view_count": 4226617,
+        "upload_date": "20221220",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 700,
+        "y": 1100,
+        "angle": -30,
+        "at": 1.5
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Out of grapes",
+      "emoji": "\ud83c\udf47",
+      "file": "clips/raccoons/grapes_reaction.mp4",
+      "src_start": 43.5,
+      "duration": 3.4,
+      "focus_x": 0.5,
+      "focus_y": 0.4,
+      "zoom": 1.0,
+      "punch_at": 2.6,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "All",
+        "gone"
+      ],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 2.6,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "d7TVXZx3JNo",
+        "title": "This raccoon's reaction when it runs out of grapes is just priceless",
+        "page_url": "https://www.youtube.com/watch?v=d7TVXZx3JNo",
+        "uploader": "Rumble Viral",
+        "channel_id": "UCW3T8dQVEynwj6-_DArcM7w",
+        "view_count": 6611845,
+        "upload_date": "20200622",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 680,
+        "y": 980,
+        "angle": -18,
+        "at": 2.5
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Steals a donut",
+      "emoji": "\ud83c\udf69",
+      "file": "clips/raccoons/steals_donut.mp4",
+      "src_start": 22.0,
+      "duration": 3.8,
+      "focus_x": 0.55,
+      "focus_y": 0.35,
+      "zoom": 1.0,
+      "punch_at": 2.8,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "Donut",
+        "heist"
+      ],
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 2.8,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "A1MkBNoCnfc",
+        "title": "Raccoon Steals Donut",
+        "page_url": "https://www.youtube.com/watch?v=A1MkBNoCnfc",
+        "uploader": "Peter",
+        "channel_id": "UCO2POgPXKFwl2YNDcxFdX_g",
+        "view_count": 2082548,
+        "upload_date": "20151229",
+        "resolution": "1920x1080"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 700,
+        "y": 900,
+        "angle": -22,
+        "at": 2.6
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Runs on two legs",
+      "emoji": "\ud83c\udfc3",
+      "file": "clips/raccoons/two_legs.mp4",
+      "src_start": 69.5,
+      "duration": 3.5,
+      "focus_x": 0.52,
+      "focus_y": 0.35,
+      "zoom": 1.0,
+      "punch_at": 1.8,
+      "punch_zoom": 1.16,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "captions": [
+        "On two",
+        "legs"
+      ],
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 1.8,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "Iu0XA53WQeM",
+        "title": "Raccoon steals cat food then runs away on 2 legs",
+        "page_url": "https://www.youtube.com/watch?v=Iu0XA53WQeM",
+        "uploader": "TheFunnyVideoFeed",
+        "channel_id": "UCHUwJ0d0-weHivNdJS2Q-gg",
+        "view_count": 471806,
+        "upload_date": "20130720",
+        "resolution": "1280x720"
+      },
+      "volume": 1.0,
+      "arrow": {
+        "x": 720,
+        "y": 980,
+        "angle": -20,
+        "at": 1.6
+      }
+    }
+  ]
+}

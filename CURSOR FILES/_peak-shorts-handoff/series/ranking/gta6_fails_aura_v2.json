@@ -1,0 +1,181 @@
+{
+  "id": "gta6_fails_aura_v2",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "leave_one_empty": true,
+  "target_duration": [
+    24.0,
+    32.0
+  ],
+  "hard_max_duration": 34.0,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1.0,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "cover",
+  "title": "Ranking Craziest GTA 6 Fails",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Craziest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA 6",
+        "color": "cyan"
+      },
+      {
+        "text": "Fails",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Craziest GTA 6 Fails",
+  "youtube_description": "Ranking Craziest GTA 6 Fails\n\nClips are from player gameplay only. No official trailers or leaks.\n\nSources:\n5. Crash Army - https://www.youtube.com/watch?v=uCmnJkT3kQI\n4. Dan Allen Gaming - https://www.youtube.com/watch?v=NfIW-glaImU\n3. Runner Unknown - https://www.youtube.com/watch?v=gF1KCd7F98o\n2. bigheadlindo - https://www.youtube.com/watch?v=sQFX9rrDIsE\n\n#GTA6 #GTA6Fails #PeakShorts",
+  "hashtags": [
+    "#GTA6",
+    "#GTA6Fails",
+    "#GTA6Funny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "my bad",
+      "emoji": "\ud83d\udc80",
+      "file": "clips/gta6_fails_aura_v2/moto_ferrari.mp4",
+      "src_start": 0.0,
+      "duration": 6.0,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "uCmnJkT3kQI",
+        "title": "GTA 6 Funny Lucia Parkour Fails/Ragdolls Physics Ep.2",
+        "page_url": "https://www.youtube.com/watch?v=uCmnJkT3kQI",
+        "uploader": "Crash Army",
+        "channel_id": "UCKZuSU_3SU52heZFcQJ3ZKA",
+        "view_count": 10874,
+        "upload_date": "20261121",
+        "resolution": "1920x1080",
+        "notes": "Lucia rides a bike into a parked Ferrari, cinematic flip. Window 37.20-43.20. Clean 1080p, no editor chrome. Hard cut while Ferrari is still in the 9:16 crop."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "night over",
+      "emoji": "\ud83d\ude94",
+      "file": "clips/gta6_fails_aura_v2/busted.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "NfIW-glaImU",
+        "title": "GTA 6 - Getting Arrested & Tased by the Police (Busted)",
+        "page_url": "https://www.youtube.com/watch?v=NfIW-glaImU",
+        "uploader": "Dan Allen Gaming",
+        "channel_id": "UCcTa20zpKM6CkcvocFXVe6A",
+        "view_count": 201137,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Cop pins the player, official BUSTED card. Window 84.40-91.10. Clean 1080p, no editor chrome. Cut before fade to black."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "lane change",
+      "emoji": "\ud83d\udca5",
+      "file": "clips/gta6_fails_aura_v2/bridge_crash.mp4",
+      "src_start": 0.0,
+      "duration": 6.7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "gF1KCd7F98o",
+        "title": "GTA 6 Crash Physics are INSANE (+ New Crash Cam)",
+        "page_url": "https://www.youtube.com/watch?v=gF1KCd7F98o",
+        "uploader": "Runner Unknown",
+        "channel_id": "UCzhncBC961mlSlDOMgXnZpw",
+        "view_count": 132599,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Bridge approach, crash-cam pileup, debris. Window 3.60-10.30. Clean 1080p, no editor chrome."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "no ramp",
+      "emoji": "\ud83c\udf0a",
+      "file": "clips/gta6_fails_aura_v2/pier_jump.mp4",
+      "src_start": 0.0,
+      "duration": 6.25,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "volume": 1.0,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "sQFX9rrDIsE",
+        "title": "Gta 6 crash physics",
+        "page_url": "https://www.youtube.com/watch?v=sQFX9rrDIsE",
+        "uploader": "bigheadlindo",
+        "channel_id": "UCzEG-gjrjx5yESWcCqEH2Yw",
+        "view_count": 25492,
+        "upload_date": "20261118",
+        "resolution": "1920x1080",
+        "notes": "Red convertible on a broken pier, cinematic mid-air jump. Window 128.80-135.05. Clean 1080p, no editor chrome. Hard cut mid-air before landing."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

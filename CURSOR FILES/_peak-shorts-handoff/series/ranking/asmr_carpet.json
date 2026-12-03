@@ -1,0 +1,262 @@
+{
+  "id": "asmr_carpet",
+  "title": "Ranking Most Satisfying Carpet Cleaning ASMR",
+  "youtube_title": "Ranking Most Satisfying Carpet Cleaning ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Carpet Clean",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.5,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "Mud rug",
+      "emoji": "🪣",
+      "duration": 11.0,
+      "src_start": 20.0,
+      "focus_x": 0.5,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_carpet/dirtiest_rug.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "IVlaAxFIi8s",
+        "title": "I Cleaned The World's DIRTIEST Rug Ever!",
+        "page_url": "https://www.youtube.com/watch?v=IVlaAxFIi8s",
+        "uploader": "Cleaning The Dirtiest",
+        "channel_id": "UClNwztERQAfHAb9zKWuelAg",
+        "view_count": 4392190,
+        "upload_date": "20241101",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 5,
+      "punchline": "The soak",
+      "emoji": "🌊",
+      "duration": 11.0,
+      "src_start": 194.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 6.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_carpet/dirtiest_rug.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "IVlaAxFIi8s",
+        "title": "I Cleaned The World's DIRTIEST Rug Ever!",
+        "page_url": "https://www.youtube.com/watch?v=IVlaAxFIi8s",
+        "uploader": "Cleaning The Dirtiest",
+        "channel_id": "UClNwztERQAfHAb9zKWuelAg",
+        "view_count": 4392190,
+        "upload_date": "20241101",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 3,
+      "punchline": "Agitate",
+      "emoji": "🧹",
+      "duration": 11.5,
+      "src_start": 238.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_carpet/dirtiest_rug.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "IVlaAxFIi8s",
+        "title": "I Cleaned The World's DIRTIEST Rug Ever!",
+        "page_url": "https://www.youtube.com/watch?v=IVlaAxFIi8s",
+        "uploader": "Cleaning The Dirtiest",
+        "channel_id": "UClNwztERQAfHAb9zKWuelAg",
+        "view_count": 4392190,
+        "upload_date": "20241101",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 2,
+      "punchline": "Color back",
+      "emoji": "🖤",
+      "duration": 11.0,
+      "src_start": 338.5,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1.0,
+      "punch_at": 8.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.52,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_carpet/dirtiest_rug.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "IVlaAxFIi8s",
+        "title": "I Cleaned The World's DIRTIEST Rug Ever!",
+        "page_url": "https://www.youtube.com/watch?v=IVlaAxFIi8s",
+        "uploader": "Cleaning The Dirtiest",
+        "channel_id": "UClNwztERQAfHAb9zKWuelAg",
+        "view_count": 4392190,
+        "upload_date": "20241101",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "flash": 0,
+      "flash_at": []
+    },
+    {
+      "rank": 1,
+      "punchline": "Final rinse",
+      "emoji": "✨",
+      "duration": 11.0,
+      "src_start": 493.0,
+      "focus_x": 0.5,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.55,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr_carpet/dirtiest_rug.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "IVlaAxFIi8s",
+        "title": "I Cleaned The World's DIRTIEST Rug Ever!",
+        "page_url": "https://www.youtube.com/watch?v=IVlaAxFIi8s",
+        "uploader": "Cleaning The Dirtiest",
+        "channel_id": "UClNwztERQAfHAb9zKWuelAg",
+        "view_count": 4392190,
+        "upload_date": "20241101",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 2.0,
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 11.0,
+          "volume": 0.42
+        },
+        {
+          "name": "aura",
+          "at": 11.05,
+          "volume": 0.32,
+          "align": false
+        }
+      ],
+      "flash": 0,
+      "flash_at": []
+    }
+  ]
+}

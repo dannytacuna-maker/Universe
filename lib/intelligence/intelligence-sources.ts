@@ -2,6 +2,18 @@ import type { IntelligenceSourceDefinition } from "@/lib/intelligence/contracts"
 
 export const intelligenceSources = [
   {
+    feedFormat: "atom",
+    feedUrl:
+      "https://www.youtube.com/feeds/videos.xml?channel_id=UCzPpbeK8ANcNKg5aoMB0miw",
+    homepageUrl: "https://www.instagram.com/dylanpage.ning/",
+    id: "dylan-page-youtube",
+    institution: "dylan-page",
+    kind: "journalism",
+    name: "Dylan Page",
+    priority: 5,
+    topic: "geopolitics",
+  },
+  {
     feedFormat: "rss",
     feedUrl: "https://feeds.bbci.co.uk/news/world/rss.xml",
     homepageUrl: "https://www.bbc.com/news/world",

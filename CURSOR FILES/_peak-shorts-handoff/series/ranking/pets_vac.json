@@ -1,0 +1,297 @@
+{
+  "id": "pets_vac",
+  "title": "Ranking Funniest Pet vs Vacuum Moments",
+  "youtube_title": "Ranking Funniest Pet vs Vacuum Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Pet vs Vacuum",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.4,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.1,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#funny",
+    "#pets"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.25,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Kitten vs vacuum",
+      "emoji": "🙀",
+      "duration": 11.4,
+      "src_start": 0.0,
+      "file": "clips/pets_vac/kitten_reacts.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.75,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 7.25,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "KCvGKVNJn3s",
+        "title": "Cute Kitten Reacts to scary vacuum cleaner!",
+        "page_url": "https://www.youtube.com/watch?v=KCvGKVNJn3s",
+        "uploader": "TheHolidayHangout",
+        "channel_id": "UCQrYvYIFbwr1xMe9QrZnumw",
+        "view_count": 81672,
+        "upload_date": "20120417",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.25,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Tail stuck",
+      "emoji": "🐕",
+      "duration": 11.0,
+      "src_start": 12.0,
+      "file": "clips/pets_vac/tail_stuck.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.5,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 7.25,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "tda8ZjycIMg",
+        "title": "DOG GETS TAIL STUCK IN ROOMBA! (Pet Fails)",
+        "page_url": "https://www.youtube.com/watch?v=tda8ZjycIMg",
+        "uploader": "Caters Clips",
+        "channel_id": "UCcR4cyQyAF-guvk7Wm5Lbqg",
+        "view_count": 32341,
+        "upload_date": "20220510",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.25,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Under the couch",
+      "emoji": "🛋️",
+      "duration": 11.0,
+      "src_start": 20.0,
+      "file": "clips/pets_vac/pushes_under_couch.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 3.75,
+          "volume": 0.48
+        },
+        {
+          "name": "vine_boom",
+          "at": 5.25,
+          "volume": 0.7
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "LTDs7U8u5wU",
+        "title": "Robot Vacuum Pushes Cat Under Couch!",
+        "page_url": "https://www.youtube.com/watch?v=LTDs7U8u5wU",
+        "uploader": "walter santi",
+        "channel_id": "UC8P4HIRzjjnxU-MQX0QHLUw",
+        "view_count": 2202534,
+        "upload_date": "20240618",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Cats vs robot",
+      "emoji": "😹",
+      "duration": 11.0,
+      "src_start": 10.0,
+      "file": "clips/pets_vac/cats_scared_robot.mp4",
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 2.0,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 7.0,
+          "volume": 0.68
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "SjQeciaoAwA",
+        "title": "Cats scared by cleaning robot",
+        "page_url": "https://www.youtube.com/watch?v=SjQeciaoAwA",
+        "uploader": "RM Videos",
+        "channel_id": "UCdAeRRjq6vjnAkxatZVxxxg",
+        "view_count": 991369,
+        "upload_date": "20170503",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 8.25,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "Cat swats the dog",
+      "emoji": "😼",
+      "duration": 9.0,
+      "src_start": 15.0,
+      "file": "clips/pets_vac/cat_swats_dog.mp4",
+      "freeze_end": 2.0,
+      "sfx": [
+        {
+          "name": "wow",
+          "at": 1.75,
+          "volume": 0.5
+        },
+        {
+          "name": "vine_boom",
+          "at": 8.25,
+          "volume": 0.74
+        },
+        {
+          "name": "bruh",
+          "at": 8.25,
+          "volume": 0.55
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 11.0,
+          "volume": 0.7
+        },
+        {
+          "name": "vine_dramatic",
+          "at": 11.0,
+          "volume": 0.55
+        },
+        {
+          "name": "risitas_laugh",
+          "at": 11.1,
+          "volume": 0.44,
+          "align": false
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "vf9wHkkNGUU",
+        "title": "Cat on Roomba Swats Dog PitBull Sharky. Cat VS Dog I TexasGirly1979",
+        "page_url": "https://www.youtube.com/watch?v=vf9wHkkNGUU",
+        "uploader": "TexasGirly1979",
+        "channel_id": "UCelj3wPr_BtEa04zeZFBOFA",
+        "view_count": 8282225,
+        "upload_date": "20091123",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

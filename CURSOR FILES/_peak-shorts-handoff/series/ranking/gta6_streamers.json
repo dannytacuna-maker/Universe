@@ -1,0 +1,251 @@
+{
+  "id": "gta6_streamers",
+  "style": "ref_hardcut",
+  "title": "Ranking GTA 6 Streamer Reactions",
+  "title_emoji": "\ud83c\udfa5",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "GTA 6",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Streamer",
+        "color": "cyan"
+      },
+      {
+        "text": " Reactions",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.0,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#streamers",
+    "#funny"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "Boat in the yard",
+      "emoji": "\ud83d\udea4",
+      "file": "clips/gta6_streamers/xqc_what.mp4",
+      "src_start": 48.5,
+      "duration": 6.5,
+      "focus_x": 0.18,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 3.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 3.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "wMsR4TJe1T8",
+        "title": "Literally WHAT is GOING ON in GTA 6?? | xQc GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=wMsR4TJe1T8",
+        "uploader": "xQc Clips",
+        "channel_id": "UCGmOuk25_FgwkH2HRAJIfqQ",
+        "view_count": 151766,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "Radio host",
+      "emoji": "\ud83d\udcfb",
+      "file": "clips/gta6_streamers/xqc_radio_cte.mp4",
+      "src_start": 91.0,
+      "duration": 6.5,
+      "focus_x": 0.18,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 1.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 1.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "gyaed6claKA",
+        "title": "xQc CRIES LAUGHING over GTA 6 Radio host MALDING OVER CTE IN FOOTBALL | xQc GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=gyaed6claKA",
+        "uploader": "xQc Clips",
+        "channel_id": "UCGmOuk25_FgwkH2HRAJIfqQ",
+        "view_count": 167255,
+        "upload_date": "20261119",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "Fatal crash",
+      "emoji": "\ud83d\udca5",
+      "file": "clips/gta6_streamers/xqc_car_crash.mp4",
+      "src_start": 14.0,
+      "duration": 6.5,
+      "focus_x": 0.18,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 2.8,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 2.8,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "LphAOQ6wMm4",
+        "title": "xQc gets into a FATAL CAR CRASH IN GTA 6 | xQc GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=LphAOQ6wMm4",
+        "uploader": "xQc Clips",
+        "channel_id": "UCGmOuk25_FgwkH2HRAJIfqQ",
+        "view_count": 57505,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "Dock landing",
+      "emoji": "\u2708\ufe0f",
+      "file": "clips/gta6_streamers/xqc_deck_explode.mp4",
+      "src_start": 65.5,
+      "duration": 7.0,
+      "focus_x": 0.18,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 2.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "metal_pipe",
+          "at": 2.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "B_naze79ydA",
+        "title": "xQc flies HEAD FIRST into a deck and EXPLODES in GTA 6 | xQc GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=B_naze79ydA",
+        "uploader": "xQc Clips",
+        "channel_id": "UCGmOuk25_FgwkH2HRAJIfqQ",
+        "view_count": 28805,
+        "upload_date": "20261118",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "rank": 1,
+      "punchline": "Iguana toss",
+      "emoji": "\ud83e\udd8e",
+      "file": "clips/gta6_streamers/speed_iguana.mp4",
+      "src_start": 44.5,
+      "duration": 6.5,
+      "focus_x": 0.24,
+      "focus_y": 0.55,
+      "zoom": 1.0,
+      "punch_at": 5.5,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 5.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "_YAkBSyYKww",
+        "title": "iShowSpeed Watches An Iguana Get RUN OVER In GTA 6 \ud83d\ude2c\ud83d\udc80 (THROWS IT AT AN NPC)",
+        "page_url": "https://www.youtube.com/watch?v=_YAkBSyYKww",
+        "uploader": "Speedy Boykins",
+        "channel_id": "UCd09ztChTkJ9dlY6RLawSog",
+        "view_count": 94057,
+        "upload_date": "20261119",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    }
+  ]
+}

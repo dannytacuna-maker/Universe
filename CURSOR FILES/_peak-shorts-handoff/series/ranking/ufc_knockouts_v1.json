@@ -1,0 +1,228 @@
+{
+  "style": "ref_hardcut",
+  "bait_mode": true,
+  "ranks": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": 56.0,
+  "hard_max_duration": 66.0,
+  "test_short_30s": false,
+  "full_bleed": true,
+  "header_style": "overlay_slim",
+  "header_height": 200,
+  "header_opacity": 0.6,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "frame_mode": "fit_blur",
+  "fit_zoom": 1.0,
+  "end_card": {
+    "duration": 1.8,
+    "title": "#1 ?",
+    "subtitle": "Comment what you think #1 is"
+  },
+  "pinned_comment": "Comment what you think #1 is",
+  "id": "ufc_knockouts_v1",
+  "title": "Top 5 Craziest UFC Knockouts",
+  "title_emoji": "🥊",
+  "title_lines": [
+    [
+      {
+        "text": "Top 5 ",
+        "color": "red"
+      },
+      {
+        "text": "Craziest",
+        "color": "white"
+      }
+    ],
+    [
+      {
+        "text": "UFC ",
+        "color": "cyan"
+      },
+      {
+        "text": "Knockouts",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Top 5 Craziest UFC Knockouts #shorts",
+  "youtube_description": "Top 5 Craziest UFC Knockouts\n\nWe counted down from #5 to #2. Comment what you think #1 is.",
+  "hashtags": [
+    "#shorts",
+    "#ufc",
+    "#mma",
+    "#knockout",
+    "#sports"
+  ],
+  "clips": [
+    {
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "Di Chirico KO",
+      "emoji": "💥",
+      "file": "clips/ufc/8uoZbKmwNls.mp4",
+      "src_start": 0.6,
+      "duration": 8.0,
+      "sfx": [
+        {
+          "name": "metal_pipe",
+          "at": 3.6,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "8uoZbKmwNls",
+        "title": "Joaquin Buckley gets knocked out by Di Chirico",
+        "page_url": "https://www.youtube.com/watch?v=8uoZbKmwNls",
+        "uploader": "Avramont",
+        "channel_id": "UCPVIE3G-8vMGjyS_JZ87PHA",
+        "view_count": 1868,
+        "upload_date": "20210119",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Malott drops Buckley",
+      "emoji": "🥊",
+      "file": "clips/ufc/vxWXgAAGASs.mp4",
+      "src_start": 0.5,
+      "duration": 11.5,
+      "sfx": [
+        {
+          "name": "bruh",
+          "at": 7.5,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "vxWXgAAGASs",
+        "title": "Mike Malott vs Joaquin Buckley | UFC Fight Night",
+        "page_url": "https://www.youtube.com/watch?v=vxWXgAAGASs",
+        "uploader": "MMA Office",
+        "channel_id": "UCdd6BzxnzYLzNSPC7A25cdg",
+        "view_count": 4873,
+        "upload_date": "20261018",
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Johnson KO",
+      "emoji": "⚡",
+      "file": "clips/ufc/lW9hC8DN1xI.mp4",
+      "src_start": 14.0,
+      "duration": 15.0,
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 10.2,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "lW9hC8DN1xI",
+        "title": "Johnson knocks out Van! #ufcvegas114",
+        "page_url": "https://www.youtube.com/watch?v=lW9hC8DN1xI",
+        "uploader": "UFC",
+        "channel_id": "UCvgfXK4nTYKudb0rFR6noLA",
+        "view_count": 2865507,
+        "upload_date": "20260310",
+        "resolution": "608x1080"
+      }
+    },
+    {
+      "focus_x": 1.0,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": null,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Jumping knee KO",
+      "emoji": "🚀",
+      "file": "clips/ufc/ShRqDehQRzY.mp4",
+      "src_start": 24.0,
+      "duration": 17.5,
+      "sfx": [
+        {
+          "name": "capcut_explosion",
+          "at": 12.5,
+          "volume": 1.0
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "ShRqDehQRzY",
+        "title": "HE JUMPED AND LANDED THE KNEE! 💥 Vinicius Oliveira scores a brutal knockout! #UFCVegas113 #UFC",
+        "page_url": "https://www.youtube.com/watch?v=ShRqDehQRzY",
+        "uploader": "UFC India",
+        "channel_id": "UCEq0KM_11rCTFee-ummB3Vw",
+        "view_count": 20455,
+        "upload_date": "20260205",
+        "resolution": "608x1080"
+      }
+    }
+  ]
+}

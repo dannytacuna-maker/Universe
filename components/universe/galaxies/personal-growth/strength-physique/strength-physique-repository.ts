@@ -31,9 +31,31 @@ export type StrengthPhysiqueData = Readonly<{
 
 const sessionStoreName = personalGrowthStoreNames.strengthSessions;
 
+const maxPhotoDataUrlBytes = 1_500_000;
+
+function normalizeTrainingSession(
+  session: StrengthTrainingSession,
+): StrengthTrainingSession {
+  return {
+    ...session,
+    exercises: session.exercises ?? [],
+    mobilityWork: session.mobilityWork ?? false,
+    notes: session.notes ?? "",
+    perceivedExertion: session.perceivedExertion ?? null,
+    photoDataUrl: session.photoDataUrl ?? null,
+    physiqueNotes: session.physiqueNotes ?? "",
+    recoveryWork: session.recoveryWork ?? false,
+    reflection: session.reflection ?? "",
+  };
+}
+
 function validateTrainingSession(input: NewStrengthTrainingSession) {
   if (Number.isNaN(Date.parse(input.occurredOn))) {
     throw new Error("Choose a valid training date.");
+  }
+
+  if (typeof input.focus !== "string" || input.focus.trim().length === 0) {
+    throw new Error("Choose a workout focus.");
   }
 
   if (
@@ -43,8 +65,11 @@ function validateTrainingSession(input: NewStrengthTrainingSession) {
     throw new Error("Perceived exertion must be between one and ten.");
   }
 
-  if (input.exercises.length === 0) {
-    throw new Error("Record at least one exercise before saving.");
+  if (
+    input.photoDataUrl !== null &&
+    input.photoDataUrl.length > maxPhotoDataUrlBytes
+  ) {
+    throw new Error("Photo is too large. Try a smaller image.");
   }
 
   for (const exercise of input.exercises) {
@@ -118,9 +143,11 @@ export async function listStrengthPhysiqueData(): Promise<StrengthPhysiqueData> 
         second.achievedOn.localeCompare(first.achievedOn),
       ),
       personalRecords,
-      sessions: sessions.toSorted((first, second) =>
-        second.occurredOn.localeCompare(first.occurredOn),
-      ),
+      sessions: sessions
+        .map(normalizeTrainingSession)
+        .toSorted((first, second) =>
+          second.occurredOn.localeCompare(first.occurredOn),
+        ),
     };
   } finally {
     database.close();
@@ -296,6 +323,7 @@ export async function saveStrengthTrainingSession(
     })),
     id: crypto.randomUUID(),
     notes: input.notes.trim(),
+    photoDataUrl: input.photoDataUrl,
     physiqueNotes: input.physiqueNotes.trim(),
     reflection: input.reflection.trim(),
     updatedAt: now,
@@ -338,6 +366,7 @@ export async function updateStrengthTrainingSession(
         name: exercise.name.trim(),
       })),
       notes: input.notes.trim(),
+      photoDataUrl: input.photoDataUrl,
       physiqueNotes: input.physiqueNotes.trim(),
       reflection: input.reflection.trim(),
       updatedAt: new Date().toISOString(),

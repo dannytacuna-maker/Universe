@@ -1,0 +1,263 @@
+{
+  "id": "gta_reallife",
+  "style": "ref_hardcut",
+  "title": "Ranking Real-Life GTA Moments",
+  "title_emoji": "\ud83d\ude93",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Real-Life",
+        "color": "cyan"
+      }
+    ],
+    [
+      {
+        "text": "GTA",
+        "color": "red"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 33.0,
+  "test_short_30s": true,
+  "transition": "cut",
+  "transition_duration": 0.0,
+  "hook": "",
+  "chrome_delay_frames": 6,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "full",
+  "hashtags": [
+    "#shorts",
+    "#gta6",
+    "#gtavi",
+    "#dashcam",
+    "#policechase"
+  ],
+  "clips": [
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "140 mph",
+      "emoji": "\ud83d\udca8",
+      "file": "clips/gta_reallife/bmw_140.mp4",
+      "src_start": 131.0,
+      "duration": 3.8,
+      "focus_x": 0.52,
+      "focus_y": 0.4,
+      "zoom": 1.4,
+      "punch_at": 1.0,
+      "sfx": [
+        {
+          "name": "piuw",
+          "at": 1.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "Q2TNEikG7BA",
+        "title": "I wouldn't say it was dangerous. 140MPH BMW driver claims he DIDN'T KNOW how fast he was going",
+        "page_url": "https://www.youtube.com/watch?v=Q2TNEikG7BA",
+        "uploader": "Durham Constabulary",
+        "channel_id": "UCYNVEK7fg7_vz7HT3tVfXIQ",
+        "view_count": 197661,
+        "upload_date": "20240903",
+        "license": "Official police release (reuse risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "src_crop": [
+        0,
+        0,
+        1920,
+        930
+      ]
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "Cone run",
+      "emoji": "\ud83d\udea7",
+      "file": "clips/gta_reallife/golf_sting.mp4",
+      "src_start": 47.0,
+      "duration": 6.8,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.2,
+      "punch_at": 4.5,
+      "sfx": [
+        {
+          "name": "rizz",
+          "at": 4.5,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "Nr0djupsons",
+        "title": "VW Golf tries to escape police, gets STUNG by motorcycle cop | Police Pursuit Dashcam and Arrest",
+        "page_url": "https://www.youtube.com/watch?v=Nr0djupsons",
+        "uploader": "Durham Constabulary",
+        "channel_id": "UCYNVEK7fg7_vz7HT3tVfXIQ",
+        "view_count": 862627,
+        "upload_date": "20241118",
+        "license": "Official police release (reuse risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Night chase",
+      "emoji": "\ud83d\udea8",
+      "file": "clips/gta_reallife/essex_chase.mp4",
+      "src_start": 165.0,
+      "duration": 6.8,
+      "focus_x": 0.5,
+      "focus_y": 0.42,
+      "zoom": 1.2,
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "anime_wow",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "2gIZ_OQu6vA",
+        "title": "Disqualified driver flees collision leading police on dangerous chase",
+        "page_url": "https://www.youtube.com/watch?v=2gIZ_OQu6vA",
+        "uploader": "Essex Police",
+        "channel_id": "UC2vYM--OklVcgOSb5SkuY4g",
+        "view_count": 964203,
+        "upload_date": "20250528",
+        "license": "Official police release (reuse risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "Booze heist",
+      "emoji": "\ud83d\ude9a",
+      "file": "clips/gta_reallife/wmp_heist.mp4",
+      "src_start": 87.0,
+      "duration": 6.2,
+      "focus_x": 0.55,
+      "focus_y": 0.6,
+      "zoom": 1.1,
+      "punch_at": 3.0,
+      "sfx": [
+        {
+          "name": "anime_ahh",
+          "at": 3.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "5qcE1vP35zo",
+        "title": "Five jailed after booze heist and police chase",
+        "page_url": "https://www.youtube.com/watch?v=5qcE1vP35zo",
+        "uploader": "West Midlands Police",
+        "channel_id": "UCX4ZHRgrnJxLoxFZJHwueMA",
+        "view_count": 78903,
+        "upload_date": "20240229",
+        "license": "Official police release (reuse risk accepted)",
+        "attribution_required": false,
+        "resolution": "1080x1080"
+      }
+    },
+    {
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "",
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "Wrong car",
+      "emoji": "\ud83d\ude93",
+      "file": "clips/gta_reallife/wm_undertake.mp4",
+      "src_start": 9.0,
+      "duration": 6.8,
+      "focus_x": 0.62,
+      "focus_y": 0.5,
+      "zoom": 1.5,
+      "punch_at": 2.0,
+      "sfx": [
+        {
+          "name": "faaah",
+          "at": 2.0,
+          "volume": 0.45
+        }
+      ],
+      "source": {
+        "provider": "YouTube",
+        "id": "74K2Ss-joCg",
+        "title": "#FAIL. Drug dealers unwittingly undertake police car - and get caught with \u00a3500k of cocaine",
+        "page_url": "https://www.youtube.com/watch?v=74K2Ss-joCg",
+        "uploader": "West Midlands Police",
+        "channel_id": "UCX4ZHRgrnJxLoxFZJHwueMA",
+        "view_count": 8154698,
+        "upload_date": "20210603",
+        "license": "Official police release (reuse risk accepted)",
+        "attribution_required": false,
+        "resolution": "1080x1080"
+      },
+      "src_crop": [
+        0,
+        80,
+        1080,
+        820
+      ]
+    }
+  ]
+}

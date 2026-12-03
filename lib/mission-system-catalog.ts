@@ -4,13 +4,13 @@ export const missionSystemCatalog = [
     galaxyId: "university",
     id: "university",
     label: "University",
-    records: ["assignment", "grade", "note", "reflection"],
+    records: ["assignment", "final", "midterm", "note", "presentation"],
   },
   {
     cadence: "weekly",
     galaxyId: "personal-growth",
     id: "french",
-    label: "French",
+    label: "Language",
     records: ["profile", "progress", "session", "reflection"],
   },
   {

@@ -1,0 +1,256 @@
+{
+  "id": "asmr",
+  "title": "Ranking Most Satisfying ASMR Moments",
+  "youtube_title": "Ranking Most Satisfying ASMR Moments #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "ASMR",
+        "color": "cyan"
+      },
+      {
+        "text": " Moments",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    4,
+    5,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 50.8,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying"
+  ],
+  "clips": [
+    {
+      "rank": 4,
+      "punchline": "The unwrap",
+      "emoji": "🧼",
+      "duration": 4.8,
+      "src_start": 0.05,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 2.8,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.1,
+          "volume": 0.28
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr/soap_opening.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "C-A9e4ixcKQ",
+        "title": "Soap Opening | Noise ASMR | Satisfying Video | ASMR No talking 🧼🩷 #meditation #Relax #asmr",
+        "page_url": "https://www.youtube.com/watch?v=C-A9e4ixcKQ",
+        "uploader": "Jabón Relajante ASMR",
+        "channel_id": "UCBslT1yYRZhDcm_6tSGvopg",
+        "view_count": 9607270,
+        "upload_date": "20250708",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 5,
+      "punchline": "Cube smash",
+      "emoji": "🧊",
+      "duration": 11.0,
+      "src_start": 3.7,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 4.9,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 4.9,
+          "volume": 0.3
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr/sand_cubes.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "bUfweP--DMc",
+        "title": "Very Satisfying Cubes Drop and Squish Kinetic Sand ASMR #shorts",
+        "page_url": "https://www.youtube.com/watch?v=bUfweP--DMc",
+        "uploader": "Sand Tagious",
+        "channel_id": "UCMlSf7BCzfdRsIGAIpCnrXA",
+        "view_count": 519849,
+        "upload_date": "20231107",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "608x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 3,
+      "punchline": "Color mix",
+      "emoji": "🌈",
+      "duration": 11.0,
+      "src_start": 0.05,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 7.05,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 7.05,
+          "volume": 0.3
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr/sand_colors.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "gDzOVp5CX8w",
+        "title": "Do Kinetic Sand colors mix?? (part 2) #satisfying #kineticsand #tapping #tappingsounds#asmrart",
+        "page_url": "https://www.youtube.com/watch?v=gDzOVp5CX8w",
+        "uploader": "Joshua Java",
+        "channel_id": "UCadFeKQDpNpZ3NJHjsEBiKw",
+        "view_count": 3685857,
+        "upload_date": "20231116",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "608x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 2,
+      "punchline": "Deep clean",
+      "emoji": "💦",
+      "duration": 11.0,
+      "src_start": 7.3,
+      "focus_x": 0.52,
+      "focus_y": 0.38,
+      "zoom": 1.0,
+      "punch_at": 4.8,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.36,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.7,
+          "volume": 0.26
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr/pressure_wash_2019.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "7yh7PF_QhEA",
+        "title": "Pressure Washing 2019",
+        "page_url": "https://www.youtube.com/watch?v=7yh7PF_QhEA",
+        "uploader": "Highland AC Sales and Service",
+        "channel_id": "UCMGvVSw2lngwePQKBw8tgWw",
+        "view_count": 4759803,
+        "upload_date": "20190402",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1920x1080"
+      },
+      "freeze_end": 0
+    },
+    {
+      "rank": 1,
+      "punchline": "Soap peel",
+      "emoji": "✨",
+      "duration": 11.0,
+      "src_start": 21.1,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 5.7,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "freeze_end": 2.0,
+      "punch_anchor_y": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 2.65,
+          "volume": 0.26
+        }
+      ],
+      "freeze_sfx": [
+        {
+          "name": "dramatic_ding",
+          "at": 11.0,
+          "volume": 0.42
+        },
+        {
+          "name": "aura",
+          "at": 11.05,
+          "volume": 0.32,
+          "align": false
+        }
+      ],
+      "punches": [],
+      "file": "clips/asmr/soap_carving.mp4",
+      "source": {
+        "provider": "YouTube",
+        "id": "pEQJjCrVI8M",
+        "title": "Soap Carving ASMR ! Relaxing Sounds ! Satisfying ASMR Video | P96",
+        "page_url": "https://www.youtube.com/watch?v=pEQJjCrVI8M",
+        "uploader": "Sunflower 89",
+        "channel_id": "UCUyeu2g_jtVwZp8DpknkoBA",
+        "view_count": 79329848,
+        "upload_date": "20191124",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "resolution": "1280x720"
+      }
+    }
+  ]
+}

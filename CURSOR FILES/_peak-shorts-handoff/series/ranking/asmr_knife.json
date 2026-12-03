@@ -1,0 +1,256 @@
+{
+  "id": "asmr_knife",
+  "title": "Ranking Most Satisfying Knife Sharpening ASMR",
+  "youtube_title": "Ranking Most Satisfying Knife Sharpening ASMR #shorts",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking ",
+        "color": "white"
+      },
+      {
+        "text": "Satisfying",
+        "color": "red"
+      }
+    ],
+    [
+      {
+        "text": "Knife",
+        "color": "cyan"
+      },
+      {
+        "text": " ASMR",
+        "color": "white"
+      }
+    ]
+  ],
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "target_duration": 57.0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0.0,
+  "watermark": "@PeakShortsRanked",
+  "sfx_intensity": "soft",
+  "hashtags": [
+    "#shorts",
+    "#asmr",
+    "#satisfying",
+    "#knife"
+  ],
+  "clips": [
+    {
+      "focus_x": 0.52,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 5,
+      "punchline": "The oil stone",
+      "emoji": "💧",
+      "duration": 12.0,
+      "src_start": 260.0,
+      "file": "clips/asmr_knife/relaxing_sharpen.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "id": "lB9YR3lw_2k",
+        "title": "ASMR Knife Sharpening",
+        "page_url": "https://www.youtube.com/watch?v=lB9YR3lw_2k",
+        "uploader": "RelaxingASMR",
+        "channel_id": "UCLkpnHm-KEmEACcYHX6cX5w",
+        "view_count": 532838,
+        "upload_date": "20120627",
+        "resolution": "1280x720",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 4,
+      "punchline": "The guided stones",
+      "emoji": "⚙️",
+      "duration": 9.0,
+      "src_start": 400.0,
+      "file": "clips/asmr_knife/drt_sharpest.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "id": "mKwl8S5kbsI",
+        "title": "The Sharpest ASMR In Town",
+        "page_url": "https://www.youtube.com/watch?v=mKwl8S5kbsI",
+        "uploader": "Dr. T ASMR",
+        "channel_id": "UCgGhVPf9JH9S41mJwJwgNbg",
+        "view_count": 235423,
+        "upload_date": "20191016",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false
+      }
+    },
+    {
+      "focus_x": 0.4,
+      "focus_y": 0.45,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 3,
+      "punchline": "Razor on the stone",
+      "emoji": "🔪",
+      "duration": 11.0,
+      "src_start": 406.0,
+      "file": "clips/asmr_knife/pedro_razor.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "id": "GqdO9ohlEZM",
+        "title": "ASMR | Straight Razor Honing | Revisor 8/8 on Japanese Stones",
+        "page_url": "https://www.youtube.com/watch?v=GqdO9ohlEZM",
+        "uploader": "Pedro Carvalho",
+        "channel_id": "UChrgziD_D8h4fYnUejdxN2Q",
+        "view_count": 43079,
+        "upload_date": "20190304",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false
+      }
+    },
+    {
+      "focus_x": 0.42,
+      "focus_y": 0.5,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 2,
+      "punchline": "The purple cut",
+      "emoji": "💜",
+      "duration": 11.0,
+      "src_start": 640.0,
+      "file": "clips/asmr_knife/purpleheart_knife.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "id": "L4PZlQIIkaE",
+        "title": "Knife Restoration [Purpleheart Handle With Violet Epoxyd Liner]",
+        "page_url": "https://www.youtube.com/watch?v=L4PZlQIIkaE",
+        "uploader": "Forgotten Shine Restoration",
+        "channel_id": "UCwBnXlOxxt2MC5tZhyr2JQw",
+        "view_count": 3531311,
+        "upload_date": "20230922",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false
+      }
+    },
+    {
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1.0,
+      "punch_at": 6.0,
+      "punch_zoom": 1.0,
+      "punch_shake": 0.0,
+      "cut_sfx": "whoosh_clean",
+      "punch_anchor_y": 0.48,
+      "punches": [],
+      "flash": 0,
+      "flash_at": [],
+      "rank": 1,
+      "punchline": "The long stroke",
+      "emoji": "✨",
+      "duration": 12.0,
+      "src_start": 320.0,
+      "file": "clips/asmr_knife/asmrsurge_sharpen.mp4",
+      "sfx": [
+        {
+          "name": "whoosh_clean",
+          "at": 0.15,
+          "volume": 0.28
+        }
+      ],
+      "source": {
+        "id": "HIGbPnvfXFI",
+        "title": "ASMR Knife sharpening",
+        "page_url": "https://www.youtube.com/watch?v=HIGbPnvfXFI",
+        "uploader": "ASMRSurge",
+        "channel_id": "UCIKOy_q2VWDv1vzeoi7KgNw",
+        "view_count": 1405621,
+        "upload_date": "20170902",
+        "resolution": "1920x1080",
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false
+      },
+      "src_crop": [
+        0,
+        60,
+        1920,
+        960
+      ]
+    }
+  ],
+  "hook": "(#1 is pure satisfaction)"
+}

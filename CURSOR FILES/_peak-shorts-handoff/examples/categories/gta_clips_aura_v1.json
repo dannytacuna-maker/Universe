@@ -1,0 +1,177 @@
+{
+  "id": "gta_clips_aura_v1",
+  "style": "aura_v1",
+  "bait_mode": false,
+  "leave_one_empty": true,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "play_order": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "target_duration": [
+    24,
+    32
+  ],
+  "hard_max_duration": 34,
+  "full_bleed": false,
+  "header_style": "aura_v1",
+  "header_height": 324,
+  "header_opacity": 1,
+  "transition": "cut",
+  "transition_duration": 0,
+  "hook": "",
+  "chrome_delay_frames": 0,
+  "chrome_fade_frames": 0,
+  "music": "monkeys-spinning-monkeys",
+  "music_volume": 0,
+  "watermark": "@PeakShortsRanked",
+  "frame_mode": "center_blur",
+  "title": "Ranking Funniest GTA Clips",
+  "title_emoji": "",
+  "title_lines": [
+    [
+      {
+        "text": "Ranking",
+        "color": "white"
+      },
+      {
+        "text": "Funniest",
+        "color": "yellow"
+      }
+    ],
+    [
+      {
+        "text": "GTA",
+        "color": "cyan"
+      },
+      {
+        "text": "Clips",
+        "color": "white"
+      }
+    ]
+  ],
+  "youtube_title": "Ranking Funniest GTA Clips #shorts",
+  "youtube_description": "Ranking Funniest GTA Clips\n\nClips are from player gameplay only. No official trailers or leaks.\n\nSources:\n5. DiigitalApex - https://www.youtube.com/watch?v=OeUUTqtyvkA\n4. Dan Allen Gaming - https://www.youtube.com/watch?v=eEtM_s_YxEo\n3. TTN - https://www.youtube.com/watch?v=BxkLqv-e7fs\n2. Dan Allen Gaming - https://www.youtube.com/watch?v=BXxbC9zvR24\n\n#GTA #GTAClips #GTAFunny #PeakShorts #shorts",
+  "hashtags": [
+    "#GTA",
+    "#GTAClips",
+    "#GTAFunny",
+    "#PeakShorts",
+    "#shorts"
+  ],
+  "clips": [
+    {
+      "rank": 5,
+      "punchline": "yeeted",
+      "emoji": "💀",
+      "file": "clips/gta_clips_aura_v1/yeeted.mp4",
+      "src_start": 0,
+      "duration": 7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1,
+      "volume": 1,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "OeUUTqtyvkA",
+        "title": "GTA6 - Ragdoll Physics Showcase 2 - (Grand Theft Auto 6)",
+        "page_url": "https://www.youtube.com/watch?v=OeUUTqtyvkA",
+        "uploader": "DiigitalApex",
+        "channel_id": "UCr7u50G90EfWniM8p-6hl4Q",
+        "view_count": 48861,
+        "resolution": "1920x1080",
+        "notes": "Bike crash ragdoll on a bridge. Window 2.50-9.50. Clean 1080p, in-game HUD only, first segment before the compilation cut."
+      }
+    },
+    {
+      "rank": 4,
+      "punchline": "she's mad",
+      "emoji": "😤",
+      "file": "clips/gta_clips_aura_v1/shes_mad.mp4",
+      "src_start": 0,
+      "duration": 7,
+      "focus_x": 0.5,
+      "focus_y": 0.5,
+      "zoom": 1,
+      "volume": 1,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "eEtM_s_YxEo",
+        "title": "GTA 6 - Lucia Finds Out About Mandy and Goes Crazy",
+        "page_url": "https://www.youtube.com/watch?v=eEtM_s_YxEo",
+        "uploader": "Dan Allen Gaming",
+        "channel_id": "UCcTa20zpKM6CkcvocFXVe6A",
+        "view_count": 278965,
+        "resolution": "1920x1080",
+        "notes": "Lucia runs up on a cop and starts a fight. Window 37.50-44.50. Clean 1080p, in-game HUD only, trimmed before the thanks-for-watching end card."
+      }
+    },
+    {
+      "rank": 3,
+      "punchline": "nice try",
+      "emoji": "😂",
+      "file": "clips/gta_clips_aura_v1/nice_try.mp4",
+      "src_start": 0,
+      "duration": 7,
+      "focus_x": 0.5,
+      "focus_y": 0.52,
+      "zoom": 1,
+      "volume": 1,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "BxkLqv-e7fs",
+        "title": "Robber Got Robbed in GTA 6 - Funny Random Encounter GTA VI",
+        "page_url": "https://www.youtube.com/watch?v=BxkLqv-e7fs",
+        "uploader": "TTN",
+        "channel_id": "UCNKcavV4wx1SAVROXm2FiRw",
+        "view_count": 105,
+        "resolution": "1920x1072",
+        "notes": "Random-encounter robber gets taken down at a fireworks stand. Window 36.00-43.00. Clean 1080p-class, in-game HUD only."
+      }
+    },
+    {
+      "rank": 2,
+      "punchline": "look hot",
+      "emoji": "📸",
+      "file": "clips/gta_clips_aura_v1/look_hot.mp4",
+      "src_start": 0,
+      "duration": 7,
+      "focus_x": 0.5,
+      "focus_y": 0.48,
+      "zoom": 1,
+      "volume": 1,
+      "source": {
+        "provider": "YouTube",
+        "license": "UGC (repost risk accepted)",
+        "attribution_required": false,
+        "id": "BXxbC9zvR24",
+        "title": "GTA 6 - Streamer Risks His Life for Clout (Random Encounter)",
+        "page_url": "https://www.youtube.com/watch?v=BXxbC9zvR24",
+        "uploader": "Dan Allen Gaming",
+        "channel_id": "UCcTa20zpKM6CkcvocFXVe6A",
+        "view_count": 7539,
+        "resolution": "1920x1080",
+        "notes": "IRL streamer NPC hangs off an overpass and begs for a pic. Window 41.00-48.00, includes in-game camera UI. Clean 1080p, in-game HUD only."
+      }
+    }
+  ],
+  "end_card": {
+    "duration": 0,
+    "title": "",
+    "subtitle": ""
+  }
+}

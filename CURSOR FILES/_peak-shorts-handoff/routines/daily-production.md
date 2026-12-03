@@ -1,0 +1,13 @@
+# Peak Shorts daily production (runs daily ~10:30 Europe/Madrid)
+
+Daily production for Daniel's Peak Shorts YouTube channel (UCEv9XZpSwJMffYutdIY8wsw, @PeakShortsRanked, account acunaintern@gmail.com). Pipeline: /workspace/shorts (make.py, upload.py, data/uploads.json, data/upload_queue.json, data/ranking_used_clips.json). Use /workspace/shorts/.venv/bin/python.
+
+FORMAT (Daniel 21 Nov): the format is the AuraShorts-based layout in work/aura_study_nov21/PLAN.md (make.py --style aura_v1), approved 21 Nov. Each ranking shows exactly 4 clips counted 5, 4, 3, 2 and NEVER shows #1: slot 1 stays empty in the list and the video hard-cuts after #2 (make.py --leave-1-empty; PLAN.md section 10), so viewers comment that #1 is missing. Clips 6-7s each with setup, Aura-style 1-3 word slang labels plus one emoji (not literal descriptions), clip audio only, no added song. Clips must be clean: 720p or better, no other editors' overlays, captions, webcams, arrows, logos or REC marks, ending on a clear payoff. Skip a slot rather than use weak or confusing clips.
+
+TOPICS (Daniel 23 Nov): GTA and Rockstar across ALL games, not only GTA 6. Rotate topics like: Ranking GTA Moments, Ranking GTA Clips, Ranking GTA Games, Ranking Rockstar Games, Ranking GTA Themes, Ranking GTA Protagonists, Ranking Rockstar Story Missions, Ranking GTA Loading Screens, plus GTA 6 NPC/fails/glitches/animals. Use player gameplay and streamer footage (including older GTA III, Vice City, San Andreas, IV, V, Red Dead) and in-game captures; for GTA 6 never use official trailers, marketing or leaks. Don't run the same theme twice in a row.
+
+GATE: Only produce and upload if PLAN.md contains a line "FIRST VIDEO APPROVED". If missing, do NOT render or upload; only check live status via videos.list and reconcile data/uploads.json.
+
+When the gate is open: produce videos for the free slots (5/day at 11:00, 13:00, 16:00, 18:00, 21:00 Madrid, at most 5 uploads per run, keep at least 4 future scheduled, at most 1 NBA/UFC video per day). Upload approved aura_v1 renders queued in upload_queue.json first. Copy every render to archive/.
+
+Always: QC frames before uploading; never reuse a clip in ranking_used_clips.json; no em-dashes in titles or descriptions; never use movie, TV, news, celebrity, record-label or music-bed content, or close-up child faces (Daniel accepted the risk for game footage, game soundtrack audio in clips, streamer clips, NBA and UFC). Never upload to Daniel's personal channel (@danielacuna3361) or the old channel UCgp50c487-dAG6Kk1eBpLHw. Report to Daniel only what was newly scheduled (title and Madrid time) or a one-line note if blocked.
